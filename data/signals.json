@@ -1,12 +1,28 @@
 {
-  "updated_at": "2026-11-27T15:03:51.075642+00:00",
+  "updated_at": "2026-11-30T16:53:45.302709+00:00",
   "feed_successes": 21,
   "daily_target": 40,
   "method": "Gemini headline-only extraction, exact company-name evidence check; all leads unverified",
   "ai_status": "ok",
-  "ai_batches": 3,
+  "ai_batches": 2,
   "ai_errors": 0,
   "signals": [
+    {
+      "id": "2851c15f582ce80062",
+      "title": "Emiratisation Recruitment Agency in Dubai: How to Hire Emiratis Without the Last-Minute Rush - oneworldnews.com",
+      "headline": "Emiratisation Recruitment Agency in Dubai: How to Hire Emiratis Without the Last-Minute Rush",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOamx6eTJTU0tuc1pRTFZZUWtjQzFFaTV2T1ZVRjdickJWZjhDUVd2SjVycW1QWU5ZODRrSEhESmwwTU9KZDdxY3J0dnctWUhHRUhxTjJDN0dfMkhxNnJaZTAzTkZKTVV4T1ZqMlc4dGFZX1Bzbm9kVndUc2RwQjIzYkxJemRfUXRZZHZlWGVERVVOYmlw?oc=5",
+      "published": "2026-11-30T09:06:24+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "42be2179937da460f3",
+      "title": "Dubai's Next Infrastructure Expansion - Business News This Week",
+      "headline": "Dubai's Next Infrastructure Expansion",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdC1vRjVXLVYzZFBMNWFoNk5MUURWeEM2OF9ISGRNMHpsTmlPa0diNHpXTlNOTE5KU2I1RkFDNU9QSlVLQm1JN0VkQXFEWF9IWnlGMWVJZU96czdQMm51S0NxS1RQd1JqQzI4amRZZmktTmZuLU1pY2xXZ0FnMnNORVlJZENPRmJQMk5WVDlkM0p6cENDcGkwTzRUc1ZYQnNtWlozaFVKRmR1QnVOdkZZMHBQZnA5TWJURm5ZLS12MS0xVEFSYVNVQjFqMVhxcVQzempWTi1zY0kwdzFBWms1cEVLMG43a0ZTX2JIQTk0Q0tDRWNCVG50ckxn?oc=5",
+      "published": "2026-11-27T09:44:08+00:00",
+      "type": "unverified_news_signal"
+    },
     {
       "id": "88b3817a1b8a481041",
       "title": "UAE: Wynn Al Marjan Island draws 280,000 job applicants as September 2027 opening nears - Gulf News",
@@ -44,7 +60,7 @@
       "title": "Dubai’s Sooner Raises $20M To Expand Homebuyer Financing Platform - Forbes Middle East",
       "headline": "Dubai’s Sooner Raises $20M To Expand Homebuyer Financing Platform",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaTBSbjRaMHJiVENBRDJicGhjaXVFcEhyYXYwdkcxYWdmbkYwLWt5N2M3Q2wxYTBVVnF5MVQzRHZ4Smk1SVhkWFItRnNLeTlkaWtOUDFEN0Jnb0taeUNodWVCNWxDMjRuRzFiVmFXS2ZadjhYdER6OTFkSjRiWHdHVHZFRVhqNHJVZDh0Q1hacU9QQ1o2RV9rUk5fWGMwU3Q5bF81STNwY0JOeFowa0JhLW1TYk9BSXFRbW9hMzZ3?oc=5",
-      "published": "2026-11-25T10:26:58+00:00",
+      "published": "2026-11-25T10:09:06+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -140,7 +156,7 @@
       "title": "New hiring rules: Canada, Australia, Saudi Arabia and UAE update work policies - Tuko News",
       "headline": "New hiring rules: Canada, Australia, Saudi Arabia and UAE update work policies",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZmZkSng1N0s0R0ZBOWxTcnp6c2tGUHpEUi12S3ZDU19yQmhSMExod3VCaDlad2dFcVVlYlk4OXY3RWZkRktTLUFWLUNja3JfM0VTWHRHb2JEbldFaHFtaHppNVRqVGttSzJ4ZVJNa3ZVdG5tTFRBZ3hxTTk4UFRMSDR5WThVQkZIQTdBMFd3NU5EcGxEM0NvU253ZkdvVjhjY19zTU5yM1NDU1ZW?oc=5",
-      "published": "2026-11-20T08:10:43+00:00",
+      "published": "2026-11-20T08:00:00+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -187,7 +203,7 @@
       "title": "Sokin expands in the UAE with DFSA license, local AED payment rails and accounts - Macau Business",
       "headline": "Sokin expands in the UAE with DFSA license, local AED payment rails and accounts",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRFAxMllFa2o4Q004OXQ1ZmtwZFIxNHdwUXZiWk1VdzB5Ukg5bkZ1V1g5VFBkLW1xTWZjZjZsWWZ1cmtMdnlKcm4wdm5yMy0xWm5OdmJTalMzWDl4SE9CRlNuSWZFTmVTR1dOTWx3RWZaMjZUSGRVUi0wTWNldTV4R01qcjNqUzdEV0NKczVRcHhoNDgxdGJJT21tLVBwSXpGdEVaX1NlNHV5Zw?oc=5",
-      "published": "2026-11-18T13:30:38+00:00",
+      "published": "2026-11-18T08:00:00+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -195,7 +211,7 @@
       "title": "$35bn Al Maktoum Airport Expansion Mobilizes 100,000 Workers for Dubai’s Aviation Megaproject - Construction Review",
       "headline": "$35bn Al Maktoum Airport Expansion Mobilizes 100,000 Workers for Dubai’s Aviation Megaproject",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaXM1bWFoaUNNako1aWRoTmFta19GLVV6aWg5YVJGTFpKWkxzTzBGWlhacmFVekY5VUNiaE4tZm5ibmpNSGwtT001UW90eUI3UUJReVN3bTJVZFUtM2FVUE5EWlBQc3Z6eVFEcGxnWjhWcnc0bEp6bU5RRmdHOXRyVlVLdTZKVzJPYUNNN2dqeGFjXzRFdXJlMHhLMkUtSkExT3doOFROMVVYTnpXeWZOVFBXUDZpcDJlMzZRMVVrd3lUM1Z1WEVB?oc=5",
-      "published": "2026-11-18T10:47:35+00:00",
+      "published": "2026-11-18T08:00:00+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -203,7 +219,15 @@
       "title": "DMW and DataFlow Collaborate to launch Dubai’s DREAM Platform - intlbm",
       "headline": "DMW and DataFlow Collaborate to launch Dubai’s DREAM Platform",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSUo5UFJUVURwMnd3MzYySEFtNkozX2gwNHliWDdHeXRld1VwSURFd3QzX2NvWkdWV2o5WXBmSTZCazFfX3U4MU5lMG42NVk5cU9XZS1LZXlTd0hTelJjamVvV0FoTFllVzdFT2pPbzNDOEVfX1ZPZHJ1d2NobzZwMlFPOWhydnF2RW1JUFh5QndDSUZhMmc?oc=5",
-      "published": "2026-11-17T07:41:59+00:00",
+      "published": "2026-11-17T08:00:00+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "bcbd571358499c8e38",
+      "title": "MTN Group Hiring: Associate – Demand Planning and Working Capital Management in Dubai, United Arab Emirates: Apply By 17 November 2026 - Global South Opportunities",
+      "headline": "MTN Group Hiring: Associate – Demand Planning and Working Capital Management in Dubai, United Arab Emirates: Apply By 17 November 2026",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlTnlWQW42N1NFYnNFdHhMWWtkVkZQOVdzM185V3puVktGQUQzRUgyYkpFMkFPa2tjOFhhRS10Q0plRTlpa2g5RmdWYkVXZk1zOVg3NTFmdEt3UEx3c0E3dHJDUkk4MV9MQmc?oc=5",
+      "published": "2026-11-17T08:00:00+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -243,6 +267,14 @@
       "title": "UAE salaries forecast to rise 2.8% in 2027 as hiring outlook improves - ARN News Centre",
       "headline": "UAE salaries forecast to rise 2.8% in 2027 as hiring outlook improves",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbWxSam1Ec3I3TnE3ajB3SDFCMm56elpZVHBIM09QeXByR3ZXQXZKaU5BVU1WTXZFRC14Z2JwbVZHS2pzWVFiUmxUV0Z0R1NwZnppZmFQc1BPTlR1NjJLRGJyR1VWTHpkNExqNXFfQnE5VFBxYnNVVXZLRmV1dW9mbVEtWTI4YU5lOFdQMjQtUm0wREFWVFFTYW43QTBhUFdCbGVZdDRoUUR6WXpxSm1IWlBB?oc=5",
+      "published": "2026-11-16T08:00:00+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "481a09f41dbb7a3316",
+      "title": "Pay hikes in 2027: UAE private sector employees to get more raises - Khaleej Times",
+      "headline": "Pay hikes in 2027: UAE private sector employees to get more raises",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSlB0a2FGSDhBelNtcktkQ05UZjBVcHdJWFNZVXkwMklac2hkTUpTWmVtaWNZNHNnZ1J5N01DMUhVeEhpV3YtN2ZZX2FtM0QzSmI1X1ZtZ3J4Sm9iVGl3b3ZmMHZFZXNxdG5xSF80MGtwZktseE9XMjFjWjZ4bkZLRVdTT3FxSE9qNGxMaHVmMW5hd1dqMEFmRFlBZjNtOGs1dE9QUGRB?oc=5",
       "published": "2026-11-16T08:00:00+00:00",
       "type": "unverified_news_signal"
     },
@@ -341,48 +373,7 @@
       "published": "2026-11-11T19:06:37+00:00",
       "query": "\"UAE\" (company OR employer) (\"hiring\" OR \"recruiting\") when:14d",
       "type": "unverified_news_signal"
-    },
-    {
-      "id": "94af851198c53b3ff0",
-      "title": "UAE jobs: Aster DM Healthcare to hire up to 2,500 staff a year across region as it expands network - Khaleej Times",
-      "headline": "UAE jobs: Aster DM Healthcare to hire up to 2,500 staff a year across region as it expands network",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM1gwNFVsT0hHMHpreUgyU0NJNkIzbGs1dTc1UkJIYjBUZmM5TmN1dFphZ3JYVWFuRmlKVXFzTVNUYTZ4dnpDdUdFNi1kbHV1R1hXdWhiWk1tM3VydnJMdllxTHlTaTRIazFZUVpsVXFGNDN1MEpEZU9UWDRvYllPWWdOSGFOMV96Zkxqa3J3Nl9vTXhsWXhfNWZrT3g1V0NMbldHZFZtR3FpREZYRTBCcDdFOVE1S05la01SOdIBxAFBVV95cUxPbkMyVjNhTTlkR05jRzljME5YZ1hxZlJhay1aTVYtRG5NRHpSaEg0SDJjTndSLTFtM3ZLd2xIZEI1VXAtTkpiOHdsYXVqNVJBaENSaDJxR1dqM09kN1lLWkVxM0drZ2p5RHhwU3dCb2xTcmVwX1F4enJvNlZFaXI0N293VTlnaHBVVzBIblp0YVBBN1pncGRzcFdVSG5fd1lxdF8teUQzbTNqYVEzT1FQQy1pbWVsSVF0RTJVa0hhOWlVUm50?oc=5",
-      "published": "2026-11-09T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "d68c1bb6f7f1d36a15",
-      "title": "DMW launches pilot digital accreditation system for UAE employers - Daily Tribune",
-      "headline": "DMW launches pilot digital accreditation system for UAE employers",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGRYSHF1UjRETkt1Z0tGRUI0Q0JFZTVQSWRyOXlEZUExSzBubm5ZQ2EyZ0o4YVR3UkxteVZJWXJ1SExuN01fNWVjd1ZTdHZHbkRKNXpCUW11VzVvMHdST2wyU1RZUmlETHRna0hyUFRjU1FjSjZGUlNmbGRxRWN3ZlJQeldraGUyTnBVN3FBX0liRS1md01nMDlNWk5kS3hs?oc=5",
-      "published": "2026-11-09T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "04b35a4da85e0c2bc9",
-      "title": "Dubai’s Museum of the Future gets 20,000 job applications in 48 hours with skills-first hiring drive - Gulf Business",
-      "headline": "Dubai’s Museum of the Future gets 20,000 job applications in 48 hours with skills-first hiring drive",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNekdlM0R2c29jeEItTlNlZG5jN2I2WklPZ0xpYjhBTWFyY2VFbXNtR3NQT1RSaEhyLTZLWGMzZkdCbE11dWxBbnNESGQwVkItLUhBdEhLcUFMQVVxdVgyS2pVYmtDRXRTQ2ViSWhud1ZzdUNIOVlfWklydm1xQ0FBb3Q2YkFqZlkydGVoZUJ4c0RJc0FuNnpSWldoR1p4bFBqQUJwcmZBbjdOT1JHNkhNTnVPRjBmZU9udFpRVnNpVmZrOUJ2YUd4ZFdrdTQyc05ZaXZYczJRaWprYTA?oc=5",
-      "published": "2026-11-07T21:36:46+00:00",
-      "type": "unverified_news_signal"
     }
   ],
-  "prospects": [
-    {
-      "id": "57792376eef4f32b",
-      "name": "Aster DM Healthcare",
-      "emirate": "UAE — emirate unverified",
-      "score": 90,
-      "confidence": "AI-screened headline; employer and UAE payroll relevance require verification",
-      "extraction_method": "gemini",
-      "event": "hiring",
-      "evidence": [
-        {
-          "title": "UAE jobs: Aster DM Healthcare to hire up to 2,500 staff a year across region as it expands network - Khaleej Times",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM1gwNFVsT0hHMHpreUgyU0NJNkIzbGs1dTc1UkJIYjBUZmM5TmN1dFphZ3JYVWFuRmlKVXFzTVNUYTZ4dnpDdUdFNi1kbHV1R1hXdWhiWk1tM3VydnJMdllxTHlTaTRIazFZUVpsVXFGNDN1MEpEZU9UWDRvYllPWWdOSGFOMV96Zkxqa3J3Nl9vTXhsWXhfNWZrT3g1V0NMbldHZFZtR3FpREZYRTBCcDdFOVE1S05la01SOdIBxAFBVV95cUxPbkMyVjNhTTlkR05jRzljME5YZ1hxZlJhay1aTVYtRG5NRHpSaEg0SDJjTndSLTFtM3ZLd2xIZEI1VXAtTkpiOHdsYXVqNVJBaENSaDJxR1dqM09kN1lLWkVxM0drZ2p5RHhwU3dCb2xTcmVwX1F4enJvNlZFaXI0N293VTlnaHBVVzBIblp0YVBBN1pncGRzcFdVSG5fd1lxdF8teUQzbTNqYVEzT1FQQy1pbWVsSVF0RTJVa0hhOWlVUm50?oc=5",
-          "published": "2026-11-09T08:00:00+00:00"
-        }
-      ]
-    }
-  ]
+  "prospects": []
 }
