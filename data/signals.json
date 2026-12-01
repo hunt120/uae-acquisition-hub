@@ -1,12 +1,20 @@
 {
-  "updated_at": "2026-11-30T16:53:45.302709+00:00",
+  "updated_at": "2026-12-01T23:52:10.089190+00:00",
   "feed_successes": 21,
   "daily_target": 40,
   "method": "Gemini headline-only extraction, exact company-name evidence check; all leads unverified",
   "ai_status": "ok",
-  "ai_batches": 2,
+  "ai_batches": 3,
   "ai_errors": 0,
   "signals": [
+    {
+      "id": "091c77944064ba3107",
+      "title": "GEMS Education to recruit more than 100 Emiratis over the next three years - Fast Company Middle East",
+      "headline": "GEMS Education to recruit more than 100 Emiratis over the next three years",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMF9JNkhOZ3VyR0tadmpqanIxWk8xTTdXU0VNN1pTVnBPck5CUVlBd3NfWkNySFlZQlBPcXVURzg4b1JzYTZTYS1IV0s5NncxNFB1VW4xMjRDN3dJWUtTZ29ZWHZiODRfWWdqMDJwa2VOWXhPaXJiMjN1WmxXZFptUDlxVlZVQ1lqRzJ1aXNpeF9kWnNtR3Bzb2tOOTRNMXNPbkYteW5mV29vQQ?oc=5",
+      "published": "2026-12-01T11:14:30+00:00",
+      "type": "unverified_news_signal"
+    },
     {
       "id": "2851c15f582ce80062",
       "title": "Emiratisation Recruitment Agency in Dubai: How to Hire Emiratis Without the Last-Minute Rush - oneworldnews.com",
@@ -45,6 +53,14 @@
       "headline": "Ansar-VDP opens new horizon in overseas employment, DG launches recruitment for Dubai",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONUdIYThldm9GVXhzdDBNZG1NSG9WaGZZV2NoWm9pZlhrdmM0eWRmRzhCRmhia0poQnVxa2dNZHRSZU1qSDZGSFlEVHRfMTNubUprZmtQZGlvUVkwUDNvRGVoSHFrdl9URElUb0FLRmJaSDQ0Q1lrMnhETW1FZ0MwZThFVlF6MDhXNEREZ3lUQjRxRGU2NjNYcjVIbkEtV1hETlBQX05BQmlCZk5PbGFaRzF3U1IzZ0VubHdoTzc0YWw?oc=5",
       "published": "2026-11-25T14:59:41+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "ac507163ede57cdbb8",
+      "title": "Ansar-VDP opens new overseas job opportunities for 100 members in Dubai - The Daily Tribunal",
+      "headline": "Ansar-VDP opens new overseas job opportunities for 100 members in Dubai",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcGtZYVhIM3pLMGRpa0ZuUDlrRno1cy11VDktcHItc2d2ZlVFckNMTDU3ZzVSZzNWakJXTVRXc2l6cnBDSDlRT3B5QjdnSTE4bkd1RGlrNnpsSHJGOE1HSHVNMU9QakxMeU5tM0d3eklZeFV6YjhmbGRLdkFKYjh2bGRKLXEteEd6WjFxRzF0cDVVenlObkZuSHd1cnNmSFB4WXNEbFV3?oc=5",
+      "published": "2026-11-25T12:44:37+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -319,6 +335,14 @@
       "type": "unverified_news_signal"
     },
     {
+      "id": "848512d1ed747e1877",
+      "title": "Spinneys revenue reaches $746m as UAE supermarket chain plans Kuwait and Philippines expansion - Arabian Business",
+      "headline": "Spinneys revenue reaches $746m as UAE supermarket chain plans Kuwait and Philippines expansion",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcTdER29OTDAwY0VWZFlyQ0hCd2FCajVOblgxZlVKRkpJVm9zczVlY04zbmMyLS1udUJDS1loZGt4OHlfWHAwNnhMRGlGMXVjbElKMjA5bnNza0drTkxSc2pzdDByNzMtb0hmc3F4cWEwcFZweTJUVFUwVHBlUUF2OVlwQVFTb3BkUHBxUjBCd0RpeVlIeVE?oc=5",
+      "published": "2026-11-14T08:00:00+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
       "id": "7ff9eaf83f54752722",
       "title": "UAE hiring boom: The sectors creating the biggest opportunities - Arabian Business",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRFdOT3JFamZQUUtlWkZhTEdTQnZNXzVvckJCS20xRU85SmtCWDJ6OTd3QmZzbGxwcGN3QkhYclpmVThsYkRZZ19wUXN4M0lJYmRhdjVqMkRIQU5LbWp4YUV0RS0zSkE2eWZXV2VBT2xHNTJ0QVUzeHZ2aFBnNi1vbzFqRGYySXR1X2JnWTNaeDNSQmQ5YVhEUVdFN201V2UxM2c4?oc=5",
@@ -375,5 +399,22 @@
       "type": "unverified_news_signal"
     }
   ],
-  "prospects": []
+  "prospects": [
+    {
+      "id": "c26598b369563708",
+      "name": "GEMS Education",
+      "emirate": "UAE — emirate unverified",
+      "score": 65,
+      "confidence": "AI-screened headline; employer and UAE payroll relevance require verification",
+      "extraction_method": "gemini",
+      "event": "hiring",
+      "evidence": [
+        {
+          "title": "GEMS Education to recruit more than 100 Emiratis over the next three years - Fast Company Middle East",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMF9JNkhOZ3VyR0tadmpqanIxWk8xTTdXU0VNN1pTVnBPck5CUVlBd3NfWkNySFlZQlBPcXVURzg4b1JzYTZTYS1IV0s5NncxNFB1VW4xMjRDN3dJWUtTZ29ZWHZiODRfWWdqMDJwa2VOWXhPaXJiMjN1WmxXZFptUDlxVlZVQ1lqRzJ1aXNpeF9kWnNtR3Bzb2tOOTRNMXNPbkYteW5mV29vQQ?oc=5",
+          "published": "2026-12-01T11:14:30+00:00"
+        }
+      ]
+    }
+  ]
 }
