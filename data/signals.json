@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T23:52:10.089190+00:00",
+  "updated_at": "2026-12-03T04:59:45.803312+00:00",
   "feed_successes": 21,
   "daily_target": 40,
   "method": "Gemini headline-only extraction, exact company-name evidence check; all leads unverified",
@@ -299,7 +299,7 @@
       "title": "Dubai Taxi Company to train 400 employees in AI under new DIFC partnership - Gulf Business",
       "headline": "Dubai Taxi Company to train 400 employees in AI under new DIFC partnership",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPck9KSmZCcmtMWjlyLVV4SC1aUzBPNHIxU3ZWUTJtRHUxdDFlUGZSVUx3aFNrRmtUUHNPbzR1N3RyRXpIak5tNjdrVzgyUjZRdDR0dGxQcGNoN2lvNGFhNkw4aER0Uzh0M1NNRnd0cnNGeUkxdHlnUm1wSEhSVy1WbmhVdzVGcmktRXlNUVA1QXNsVXB2Nmp5cnFMUXBLZHlvQ3E3cXBJMEVKQmdZZUZsRG9UeW1PVkVDazdQT0g2bGtjaDBPMC12ZzJDSlU?oc=5",
-      "published": "2026-11-16T07:48:53+00:00",
+      "published": "2026-11-16T08:00:00+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -307,7 +307,7 @@
       "title": "Why British entrepreneurs are looking south of central Dubai for global expansion - London Business News",
       "headline": "Why British entrepreneurs are looking south of central Dubai for global expansion",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObkYxLXdSaXdKZ0J1ajdkODQxcGtPNzg0NHlJc3BUeURTcjdCVkhmb0JtR2xYUm5jM2cwWmQtV000cTU2ZC1HNjJReENRQlRNNjZkQUMybV9MQkhzZzhTRU50QmZYTWd4aVlVNVpoUEh3WGJ5azBQNHBjX1pBV3lybXZqV0w0dlpycmg2TC1pZUdsdkhsWnM1S1B5LXg3YlkxSE8xbGFkWENoR0hWbkFyMWRXQUc?oc=5",
-      "published": "2026-11-15T12:58:59+00:00",
+      "published": "2026-11-15T08:00:00+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -388,14 +388,6 @@
       "headline": "India-UAE corridor is open. Crossing it is a cultural job, not copy paste",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOXZPLTNtaUs2QjZUeU1XM2I4RjJZam5JQ1haT1IzUjZ2RXJ5ZzVsUjdiVm8xRk51VWVuOERsUHQ1ZjVRc0Q0X0lUbzhFcXBWVkhXUm5NamwxTHhCWDZoQWNBbDdnRnFqQktCdjY0SlcxNXdJTDBKdnVmNkxXd3ptRFlsaGlHakxJWW1tWXRXQVZOcEowc0pzVnZoeE5QSXQtT0UtNHZOTmRmdw?oc=5",
       "published": "2026-11-12T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "c2b7e2de285aa4ea4f",
-      "title": "UAE jobs: Hiring rebounds as demand for AED10,000 roles jumps and nationality preferences shift - Arabian Business",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WSkxhQ09RZ1EzR2FyRVFhMnpRLVZSLUQyZkxPVmFacEpGdXJ1V25LRHEzX3RQME5Td1pDSFBEYTQwU3ZBT2lXSENqZ1J3czJjTl9GTi1HYXVHTDh5SWZ6WmNhR01mZlppTUI2RFVGNF9wY2M?oc=5",
-      "published": "2026-11-11T19:06:37+00:00",
-      "query": "\"UAE\" (company OR employer) (\"hiring\" OR \"recruiting\") when:14d",
       "type": "unverified_news_signal"
     }
   ],
