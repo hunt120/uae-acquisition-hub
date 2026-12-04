@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-03T04:59:45.803312+00:00",
+  "updated_at": "2026-12-04T05:56:25.899142+00:00",
   "feed_successes": 21,
   "daily_target": 40,
   "method": "Gemini headline-only extraction, exact company-name evidence check; all leads unverified",
   "ai_status": "ok",
-  "ai_batches": 3,
+  "ai_batches": 2,
   "ai_errors": 0,
   "signals": [
     {
@@ -356,38 +356,6 @@
       "headline": "Sokin bets big on Dubai with 100-hire expansion and new office as payment services take off",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQemlCc1FYQVlhQWxacC1XM1pxSlA2MTI0WkMtMUFSdURTRGp4WjhZYmJyNE9OOHZqdHVfdFY5V0phOWVIRDZwRjh1RTRQYjBiY05fbVJfLWZvMW5NUVo0a2pZenN1RjFsb0hkN0hkZG4yakdoME1oX3R4MzZPQUg1bC00WDJOMmNPSU82c2dWZFVjQ1p0LUIyNWlocExjTDAzN3ZveElTdzB1Z2NrNHE2N1R1RWZUdDBGUWpTbFJMN0VjQTItdEV6YjViRWZnRW9DeGJQM0dn?oc=5",
       "published": "2026-11-13T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "bf005a83d92fdf3767",
-      "title": "Blackstone Expands Gulf Presence With New Dubai Office - Forbes Middle East",
-      "headline": "Blackstone Expands Gulf Presence With New Dubai Office",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWUdaQ2RPazBuR1ZZMjd0cW5hTmFhSzdSRkk2UF9KdXExOVhiV0NzQ3BHMHh1Rk5jZm10Q0lHdnZCbkwwRHJFZXZJR0w5OU4tUkc3V0NhRzZHWFJsVG81MnRBWHl0UEIxcjh2VjRtYmZnT1dqYWFlYmNFY3NSeUhJc0Fwa0pwZ1cwMHJCdkhibm1MVHV5VDBxUFBxVGd2UUJDUUVDTlRYbTcxYnB2MkF0b0k0YzVxSGd2cFVsa19SbURaWHh6X2lnUXRYM1dkMHhYSWJRZA?oc=5",
-      "published": "2026-11-12T11:30:35+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "4b191d03314540b99d",
-      "title": "Looking for a job in the UAE? These industries are on a hiring spree - Arabian Business",
-      "headline": "Looking for a job in the UAE? These industries are on a hiring spree",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXpNRW95bVJkdWVKOVB4cmpELVYyUUNlV1FrT18zem9JZ1QwWk5uNV9YLVNPTFZtN085dFNHRzVpcWw3Vl83clF2dl9fbTlMY0pPQXh5cmxTMWVvNURON1M4NkFFa0t1TF9hV2V0ZWdKdk1CTWZDTzBmY282N1BvY3hZWktsZVhsbXlPay1EZzRDbXFoSW12czhtV3p0X1ZOd1QxWllMcXFEUQ?oc=5",
-      "published": "2026-11-12T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "4b634d360fc0d56593",
-      "title": "UAE hiring up 16% as jobs paying up to Dh10,000 lead the recovery - Khaleej Times",
-      "headline": "UAE hiring up 16% as jobs paying up to Dh10,000 lead the recovery",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSklUTWQybmdta0djQ05DTXo5a3FtVkNxeW9aVVRPcndHREN2d3Q5R1J6dVV4YTRKaVhla1RPWUlCZ1FDaXlqaGtZVEZsU1A4VUUySEd2cmZPRFJSamNNc1RuaTdXNWVFRXJtVDlGODg2NWRoLVJBNWxfdEROdHBZVGFKYzlSZWtWMXRFLXhkaGNTZHkxRmpBYzhjQkQtS1FDZEM00gGrAUFVX3lxTE1yMUFkMi1RMzd5QU1BaVFWZUsxajBJSjNrdUNWaUVCeEZsWEQ0NjFoRndBazNxQUZCRXhnMVlpcDExNlFhTTNLeFd4eHdjTmNCa1ZiVEJKMUljUmkzc0FpLUFLWWRoLUtDdE54c2xVSG4yRTd1TWNTLXhtT0hnTjl5MHBEd2l0UVhkVC1oMkVqT09MX0xpMGs4U3VGeDRqUWJNdFIzQy1jMDVLYw?oc=5",
-      "published": "2026-11-12T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "8c019e2d696dd90e04",
-      "title": "India-UAE corridor is open. Crossing it is a cultural job, not copy paste - Adgully",
-      "headline": "India-UAE corridor is open. Crossing it is a cultural job, not copy paste",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOXZPLTNtaUs2QjZUeU1XM2I4RjJZam5JQ1haT1IzUjZ2RXJ5ZzVsUjdiVm8xRk51VWVuOERsUHQ1ZjVRc0Q0X0lUbzhFcXBWVkhXUm5NamwxTHhCWDZoQWNBbDdnRnFqQktCdjY0SlcxNXdJTDBKdnVmNkxXd3ptRFlsaGlHakxJWW1tWXRXQVZOcEowc0pzVnZoeE5QSXQtT0UtNHZOTmRmdw?oc=5",
-      "published": "2026-11-12T08:00:00+00:00",
       "type": "unverified_news_signal"
     }
   ],
