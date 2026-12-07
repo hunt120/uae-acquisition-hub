@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T05:56:25.899142+00:00",
+  "updated_at": "2026-12-07T16:58:18.233996+00:00",
   "feed_successes": 21,
   "daily_target": 40,
   "method": "Gemini headline-only extraction, exact company-name evidence check; all leads unverified",
@@ -7,6 +7,54 @@
   "ai_batches": 2,
   "ai_errors": 0,
   "signals": [
+    {
+      "id": "d72a091cf10da00147",
+      "title": "Emaar Staff Who Leave Won't Be Replaced as AI Agents Run 45-Minute Job Interviews - Metaintro",
+      "headline": "Emaar Staff Who Leave Won't Be Replaced as AI Agents Run 45-Minute Job Interviews",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWDVyV2dwUFBnLVNPZkdSWXNDSzhSTl9OQXdVcXBDRlRWTkNpRWtrd1ZCNzhVYnhVVlhSYjJHczAyMjlxNEd2N1FlRURtT2pGRi03dlBZbG50ZzFDU1huZ3lySWRQVldNTnNxSHZfSWtmX3RPTmZqTTdjNml6N2pTZHp0YkE2aG1vRTQ5aThoSXh6VGZxNU4xQnJqUDZGQXM?oc=5",
+      "published": "2026-12-07T12:39:57+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "22790e91f1b9b3ce70",
+      "title": "UAE jobs: AI vacancies surge 86% as overall job advertisements fall 10% - Arabian Business",
+      "headline": "UAE jobs: AI vacancies surge 86% as overall job advertisements fall 10%",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY2xZU29MM0phSnhiUWxzYUtfb0k2TVVuUThudWhDcWxTdzRzNEVWSlg1VWkyR2tyQ1ZmRzF6U2NFOFdraUdNbWhGdTg1ZEJCNU13MVdzcXBTQlYya1ZuOHVmU1FESm1abTBUT3pQdjNIWFhEVmlFTkN5aDdWdHoxbHJKY1otQ3Q3LVJmUkkzZ3NIY3JMSDVpaDFKLVZEbDBJZGY2b0xKamwzTHl1RXc?oc=5",
+      "published": "2026-12-06T06:00:00+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "2680931d43641bf1c6",
+      "title": "Jobs in RAK’s Free Zone: Where to Look and How Hiring Works - WOW-RAK",
+      "headline": "Jobs in RAK’s Free Zone: Where to Look and How Hiring Works",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTR05tbWdiSDJnbmhUa1hhM2lLZFowdTBsYkdacjhnTHltbVJrakRYVEJzZlM3eWF2Y3hpMjRVN2dXdHpIMFhVWWVYVW9jVHVF?oc=5",
+      "published": "2026-12-06T02:57:56+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "0b12cd7e8d9ada3b93",
+      "title": "The Top 10 Best Recruitment Agencies In Dubai 2026: - Nubia Magazine!",
+      "headline": "The Top 10 Best Recruitment Agencies In Dubai 2026:",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NWXR1Z0Iwb2pic3JHeW9tQUxDRi1EQ1NiYS1oN0h4SmpnNGNkTjhJeGpGcTJ4V1l2VW5qQW5zOUFwUnFaOFhiZVZiblZLMWFRNHdrV1FGaFB6YzBiV1VkY2x2RTdIRFpjTG5iM0lXaVNTUQ?oc=5",
+      "published": "2026-12-04T11:23:00+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "b02a42d3c60e521374",
+      "title": "UBL Now Hiring a Head of Operational Risk After UAE Disaster - ProPakistani",
+      "headline": "UBL Now Hiring a Head of Operational Risk After UAE Disaster",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNVBlWHBIM3FOODY3UVI5RTQ5ajI4a0pMS2xJaEpoZ19oaDkyMWVEZzVKZzJBTmp6NzBCSDJtSElmdWhHYl93bXFQME10Nk0xZzJ3OEdUYXVKUnZyMmxZRGlfcEdTaFBabmZQUDRPNjNuU29Mb2VidVhDSVo0b3lseUQxdHF1NlM3TmtGbWpaTVB3YzNHallrOFpzY0XSAaIBQVVfeXFMT1FBVkNwb1FuZG5uVEdENEpraHZoSlJ5aS1PbXBYcWlLR0lfTXhKSDhzTHdPYU84aHU3Y0tWNFRRWTdtQV9TUEg4MEdjU2N1UWhSNnBUSG40ZzRFSVEzY3ktbEVtekNsWnltTFBLZE1zbTljVlJWSnFyQVdnYjdJWW5Ib0s1emFSWFoyWjlHUmFEcTVJTDJmcHRvTEVWYUQwOEJ3?oc=5",
+      "published": "2026-12-04T08:59:29+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "3d7f032ed2fa6258a9",
+      "title": "Nestlé to invest another Dh50 million to expand chocolate production in Dubai - Gulf News",
+      "headline": "Nestlé to invest another Dh50 million to expand chocolate production in Dubai",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc2ZpRnVpd1NuNGlHb0VGQXZwakZwdXBQN29Yd05UT0YtZkRoZTBGOXpSbVFDVDM1N1gtOTNoY1JNNURBMkFna2xudkFQU2NlcWhrdWNFSzhFcE8zSzkxV1pFajVLOVNyeE81TUlRLWVBWXI2dmgtSWZYMGpMWXNoTXZidkFxNkVWZUs4eC1tV29PUUtOd2p3a2o5bzlZbE1tNkZYTkp2SzVxazJySFREa2VtSm5CdXJ6dnVjeW5QWEdGTjdSN2RoUHBlc9IB3gFBVV95cUxNaVNZM1BVUDR5aHlTQmMxOVZtZ1N2TUFRS1dWX1pQVVpMYlZnYUFoQjI3bVJIVVVHTnVrM1ExVjJUa0xmSUduMFBPS0J4SlVBaDMzdUpBYWtIVXRJTS1ZMlNobkhubFltT3dHak5nU2VYZTJSTnFLa0h2Ny1ub1lxQUhIWnBDS2RlT0xRdUpTNElYVXY5OTBRaVVOQURrRHpmVjlibUx3c0hLLWktQ3BaUkJHQ0hOVHdpTFJ1a3RCZDJrS0dQaFNoN01DQ3hGRFl2TWp2NGtZb2U5U2VEd0E?oc=5",
+      "published": "2026-12-03T18:12:54+00:00",
+      "type": "unverified_news_signal"
+    },
     {
       "id": "091c77944064ba3107",
       "title": "GEMS Education to recruit more than 100 Emiratis over the next three years - Fast Company Middle East",
@@ -36,7 +84,7 @@
       "title": "UAE: Wynn Al Marjan Island draws 280,000 job applicants as September 2027 opening nears - Gulf News",
       "headline": "UAE: Wynn Al Marjan Island draws 280,000 job applicants as September 2027 opening nears",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZkQ2MlptNjRldTFrVDkyTUJleTJISkJXSlQ0OVJONjNrd0tMZEhWeFpLckdVNk52UkJoSHJIZzRiVGU1VFhfTnk1ZkJiRDB4TlFGbU5tTGFBTlRWWW1BZ3RET24zNHJEVjVXMkduQUQ0eVBhN3g0djYzMEFlSTJpUzlTRXFMUkViY2JxUjFZV19uRHFJZmFxR0xWdkN1Mm9mOWU1dWxwQm9fMXh6WG1QU195UWR6UGJoVG1MZkRkMEJhMkw3X0Rkanozdk9ncVRZ0gHjAUFVX3lxTFBXMWoxYllLLXc5bElmaWVBdzNtd3kxZjVCSFd2UkhEOWJTMnFVY25VQmJPSzNpbEtsdDU0bHNJMnl0R2lyLV9PWm5nSVU5WEtVb1lDRlNwNE5McVVpV0h6TWNaUkM0bkxfYlA0OXFMa3Utb1pVZzZFU1IxMDc3NmRfeWdOSWtJNVdhOVo3YWs2SExNUUVRV0ZuSGtCYXFXdDlkZW9KdnEtMVZ6TjJwWkRXazdCOUVpRGFtTFVmN0l2WUJjRDJnZjN0NGprUFR3akZpUHdvMDRpejNaMEhvQWt1TWs4?oc=5",
-      "published": "2026-11-27T05:53:38+00:00",
+      "published": "2026-11-27T08:00:00+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -252,110 +300,6 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTGthMjMtUUg2OTZrZzlLZDY4LVFWMnNoTC1HbUg4N1lMZGt0cXNfVjAxYW1kV3g3amNOT0hWRnNZRU1HN05EdGs5TUtvbG5GYnJJNnNBUWo1eldZVzJncnVrd1dzdGZQblFWa1lvbXVCcDV0SXdEalNCdmU4V1c3LU1zd0IwdS1wdUtWdC1DX0Zvb0dHc3ROeg?oc=5",
       "published": "2026-11-16T21:31:48+00:00",
       "query": "\"UAE\" (company OR employer) (\"hiring\" OR \"recruiting\") when:14d",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "4bf6186cf20bb2f03e",
-      "title": "DMW and DataFlow Group sign agreement to launch DREAM platform in Dubai - Zawya",
-      "headline": "DMW and DataFlow Group sign agreement to launch DREAM platform in Dubai",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWFVHWEthLUJMLU1UcFBhdmd2Ylc1MDJsVUdaRnhUel9DMzd5VWNLQmxuM255bjk1MC1pU2hwb2F3OWVUbGVka1A0aDVZdnkxazBSNkhpQ1Q3b3k1Y29jWThhX1lWcEZ6THVkczBVRTdmbUU3Zk1qUGUzVHo5NXJFMG94b3o1QURULU9GN1Vhb2FEYlJlTnlCd2gzS3Jrd0x3V211czdjNFVVbU9vT21mSW8xZDB3ZVR3Undmc3FHOFlzQmdZbFNMVFR1Ung3dw?oc=5",
-      "published": "2026-11-16T14:08:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "e95a232906d359b89b",
-      "title": "Cheaper workforce housing can cost Dubai workers up to three hours a day, says ServHub CEO - Gulf Business",
-      "headline": "Cheaper workforce housing can cost Dubai workers up to three hours a day, says ServHub CEO",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcVNMcThjdmJpSEx5NzJKUkdHLTNxU3ZJUzRXazlYYV8zZkVGbUhKcmhXNWVCREJwdE5qU1lodTVUTWNmMXplUmQyZ3ZsWkctNE9IQUdnM0NJZ3RCb2hfTm5EUlNzRG8xSlEyUVFEMzNxS0VYNExWeWotV1NEbDRHMVY4VXZnUUNtbTJYOU90amppWWpoQ216aEJFZ3BVaE9nREhUZFVOZHNOa2JDRVdGYXUya3hUUDFXZVJGTm1La01FeDEweW5LXzQ5WTB2RUU?oc=5",
-      "published": "2026-11-16T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "2c254da0b2bfe2c89b",
-      "title": "UAE employers plan 2.8% pay rises in 2027, but hiring appetite cools - Khaleej Times",
-      "headline": "UAE employers plan 2.8% pay rises in 2027, but hiring appetite cools",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSlB0a2FGSDhBelNtcktkQ05UZjBVcHdJWFNZVXkwMklac2hkTUpTWmVtaWNZNHNnZ1J5N01DMUhVeEhpV3YtN2ZZX2FtM0QzSmI1X1ZtZ3J4Sm9iVGl3b3ZmMHZFZXNxdG5xSF80MGtwZktseE9XMjFjWjZ4bkZLRVdTT3FxSE9qNGxMaHVmMW5hd1dqMEFmRFlBZjNtOGs1dE9QUGRB0gGuAUFVX3lxTE9UR2NEM0ctNHpnT1RBZTF0ZFBRM19oZDN3S3pYd3V1a1IxX2hQdmRKNS11SFV4NWUzbk0ydUdiZV9qYXZxcENYOFZHNDY1Z0RnN2VBbEpmc2dsaXUtWlBMNENocjBPWTBZTnBFUy03dWliTVRTblE4eXJiSTRsR29LRzc0Y0gzb1BqTFg3YVZ2bTJQTlBJcmV0S3o5enlaeWNHQ192RGdscWphVTMwdw?oc=5",
-      "published": "2026-11-16T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "4b97f113d9d5ab0ded",
-      "title": "UAE salaries forecast to rise 2.8% in 2027 as hiring outlook improves - ARN News Centre",
-      "headline": "UAE salaries forecast to rise 2.8% in 2027 as hiring outlook improves",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbWxSam1Ec3I3TnE3ajB3SDFCMm56elpZVHBIM09QeXByR3ZXQXZKaU5BVU1WTXZFRC14Z2JwbVZHS2pzWVFiUmxUV0Z0R1NwZnppZmFQc1BPTlR1NjJLRGJyR1VWTHpkNExqNXFfQnE5VFBxYnNVVXZLRmV1dW9mbVEtWTI4YU5lOFdQMjQtUm0wREFWVFFTYW43QTBhUFdCbGVZdDRoUUR6WXpxSm1IWlBB?oc=5",
-      "published": "2026-11-16T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "481a09f41dbb7a3316",
-      "title": "Pay hikes in 2027: UAE private sector employees to get more raises - Khaleej Times",
-      "headline": "Pay hikes in 2027: UAE private sector employees to get more raises",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSlB0a2FGSDhBelNtcktkQ05UZjBVcHdJWFNZVXkwMklac2hkTUpTWmVtaWNZNHNnZ1J5N01DMUhVeEhpV3YtN2ZZX2FtM0QzSmI1X1ZtZ3J4Sm9iVGl3b3ZmMHZFZXNxdG5xSF80MGtwZktseE9XMjFjWjZ4bkZLRVdTT3FxSE9qNGxMaHVmMW5hd1dqMEFmRFlBZjNtOGs1dE9QUGRB?oc=5",
-      "published": "2026-11-16T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "e357041557095aeaf6",
-      "title": "Dubai Taxi Company to train 400 employees in AI under new DIFC partnership - Gulf Business",
-      "headline": "Dubai Taxi Company to train 400 employees in AI under new DIFC partnership",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPck9KSmZCcmtMWjlyLVV4SC1aUzBPNHIxU3ZWUTJtRHUxdDFlUGZSVUx3aFNrRmtUUHNPbzR1N3RyRXpIak5tNjdrVzgyUjZRdDR0dGxQcGNoN2lvNGFhNkw4aER0Uzh0M1NNRnd0cnNGeUkxdHlnUm1wSEhSVy1WbmhVdzVGcmktRXlNUVA1QXNsVXB2Nmp5cnFMUXBLZHlvQ3E3cXBJMEVKQmdZZUZsRG9UeW1PVkVDazdQT0g2bGtjaDBPMC12ZzJDSlU?oc=5",
-      "published": "2026-11-16T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "661db88fa885213504",
-      "title": "Why British entrepreneurs are looking south of central Dubai for global expansion - London Business News",
-      "headline": "Why British entrepreneurs are looking south of central Dubai for global expansion",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObkYxLXdSaXdKZ0J1ajdkODQxcGtPNzg0NHlJc3BUeURTcjdCVkhmb0JtR2xYUm5jM2cwWmQtV000cTU2ZC1HNjJReENRQlRNNjZkQUMybV9MQkhzZzhTRU50QmZYTWd4aVlVNVpoUEh3WGJ5azBQNHBjX1pBV3lybXZqV0w0dlpycmg2TC1pZUdsdkhsWnM1S1B5LXg3YlkxSE8xbGFkWENoR0hWbkFyMWRXQUc?oc=5",
-      "published": "2026-11-15T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "e855f09205ab79990b",
-      "title": "Dubai Walk In Interview 2026 | 15+ Companies Hiring Freshers | Free Visa & Accommodation - YouTube",
-      "headline": "Dubai Walk In Interview 2026 | 15+ Companies Hiring Freshers | Free Visa & Accommodation",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ZWlVVbEFVU2l3YThrc00wYzZyY3puOElkMkN4WGxNZGdaVElaVERGRWxGRkloMWFDQmQzOUpHVTNpZw?oc=5",
-      "published": "2026-11-14T12:59:15+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "0fd4139edf54ac1a36",
-      "title": "YYForce secures major UAE luxury hotel contracts, boosting Middle East expansion with Egypt talent support. - Pluang",
-      "headline": "YYForce secures major UAE luxury hotel contracts, boosting Middle East expansion with Egypt talent support.",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVDNoTGtqQmFBOGFidzRTeHh6eVphTm91NmtQNzNmVWpYcVJUaHB0MXZOTEozdzNJNkExVnVOS2Jzcjc0dnVMWlRZQzA3N0pYaVZrTUoyN3ZPQTAwS2hiRnFtWllGc2xOVWxvMGhuazNGTjlrSjgxUEFFTVB5NXhta01WRVZKcVFBdnlsMVhTUnU4UjdlRWt0WG80NV9fTmtLQVo4?oc=5",
-      "published": "2026-11-14T11:30:21+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "1c753301a62b213c07",
-      "title": "Sokin gets DFSA licence, to grow UAE team to 100 staff - Gulf News",
-      "headline": "Sokin gets DFSA licence, to grow UAE team to 100 staff",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZUhOeHd1YUdTdkludHd5bDQ2UTdlUUY1RmtaX05XWHN3TnJ6U0QwSUs5QXYxSEswNFA4SEMzT2JGZWdpbzVWaDN2RUd6SkY1d244eTBxbk9idVBya1FaVmtIb2pkUDZoSHNaWk04c0QwNmpCdTZuS3d5dnh1Y3FLWWktT21hVHRvcV9KQTBNTnNYZ3hGUWJlTzd0ONIBqwFBVV95cUxPdERWUV9MY1lZMzhwWnRLUTZNNENGRk9Ma3lRZHBGQXJtaGk0dFBEREhEZThXd1ZHU0JIM0ZJcmhGUzllMUUwTzZpOXI1TTlCaEV0dU9yb1A1N1R2eEJiQ3JUX09uTHVvUlN1M1Q4RU1wSktWRmQ5N3VfOHJHcnJaZlZjYjZKUUVvdXpDMHRQb2NYQ1lYd3JFUjA0c2hQSkhrV3UzckI4WjhxTjA?oc=5",
-      "published": "2026-11-14T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "848512d1ed747e1877",
-      "title": "Spinneys revenue reaches $746m as UAE supermarket chain plans Kuwait and Philippines expansion - Arabian Business",
-      "headline": "Spinneys revenue reaches $746m as UAE supermarket chain plans Kuwait and Philippines expansion",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcTdER29OTDAwY0VWZFlyQ0hCd2FCajVOblgxZlVKRkpJVm9zczVlY04zbmMyLS1udUJDS1loZGt4OHlfWHAwNnhMRGlGMXVjbElKMjA5bnNza0drTkxSc2pzdDByNzMtb0hmc3F4cWEwcFZweTJUVFUwVHBlUUF2OVlwQVFTb3BkUHBxUjBCd0RpeVlIeVE?oc=5",
-      "published": "2026-11-14T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "7ff9eaf83f54752722",
-      "title": "UAE hiring boom: The sectors creating the biggest opportunities - Arabian Business",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRFdOT3JFamZQUUtlWkZhTEdTQnZNXzVvckJCS20xRU85SmtCWDJ6OTd3QmZzbGxwcGN3QkhYclpmVThsYkRZZ19wUXN4M0lJYmRhdjVqMkRIQU5LbWp4YUV0RS0zSkE2eWZXV2VBT2xHNTJ0QVUzeHZ2aFBnNi1vbzFqRGYySXR1X2JnWTNaeDNSQmQ5YVhEUVdFN201V2UxM2c4?oc=5",
-      "published": "2026-11-13T08:00:00+00:00",
-      "query": "\"UAE\" (company OR employer) (\"hiring\" OR \"recruiting\") when:14d",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "20d9e639b739899b2e",
-      "title": "Sokin bets big on Dubai with 100-hire expansion and new office as payment services take off - Arabian Business",
-      "headline": "Sokin bets big on Dubai with 100-hire expansion and new office as payment services take off",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQemlCc1FYQVlhQWxacC1XM1pxSlA2MTI0WkMtMUFSdURTRGp4WjhZYmJyNE9OOHZqdHVfdFY5V0phOWVIRDZwRjh1RTRQYjBiY05fbVJfLWZvMW5NUVo0a2pZenN1RjFsb0hkN0hkZG4yakdoME1oX3R4MzZPQUg1bC00WDJOMmNPSU82c2dWZFVjQ1p0LUIyNWlocExjTDAzN3ZveElTdzB1Z2NrNHE2N1R1RWZUdDBGUWpTbFJMN0VjQTItdEV6YjViRWZnRW9DeGJQM0dn?oc=5",
-      "published": "2026-11-13T08:00:00+00:00",
       "type": "unverified_news_signal"
     }
   ],
