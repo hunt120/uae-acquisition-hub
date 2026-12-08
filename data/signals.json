@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T16:58:18.233996+00:00",
+  "updated_at": "2026-12-08T16:42:25.972065+00:00",
   "feed_successes": 21,
   "daily_target": 40,
   "method": "Gemini headline-only extraction, exact company-name evidence check; all leads unverified",
@@ -8,11 +8,59 @@
   "ai_errors": 0,
   "signals": [
     {
+      "id": "c8555ca15f9d4c27de",
+      "title": "Looking for a job? UAE ranked third globally for hiring in Q1 2027 - Khaleej Times",
+      "headline": "Looking for a job? UAE ranked third globally for hiring in Q1 2027",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ3MyQXpsbDBFUF90b2RKbkl6Yy1uX3VVM0R6eGxRV3VIUXFzcTFsN3hUckNsdE5kbWhvT1g2Y1kzQmc1Q3dFX29aMTNtVWNneDBuX282eVI5UjNQeVMwcEtyUkZQVkZzVTdtcTFOc3B5bzNhY0VLdlNxNGplUDZCNlpKQ01hRkNzaEhGLXcxTHpkanowb1A4YXA5NXlwbm1HMjFsaWV30gGuAUFVX3lxTFA2bzFZNTVRaWRiX1dfMFlPeXVCaFJCeDhWbnM0VHp5YVczU2xsTjF3TEpIandXM0ROSGszYk9oa190U0ZmWC03R25HaTJrNmt3Sng2YjA0ZVI2a2VJZlJHQlRnQTgxSjItR25fTkZzMFoyOXlQUF9ZaW01OFNnZE9TZTY2eXZoQ2lFN1p3VmtlcUswZnVWQWIzYWxmWTA3OVY4VmxvaTBwbzRreUs1Zw?oc=5",
+      "published": "2026-12-08T07:17:25+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "99d01832ede076d9cb",
+      "title": "Dubai-Based VECTOR7 Challenges Traditional Recruitment with Evidence-Based Hiring Technology - TechBullion",
+      "headline": "Dubai-Based VECTOR7 Challenges Traditional Recruitment with Evidence-Based Hiring Technology",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWmRaN3VneDE1ZEFFOUE5ZVRtekhFc19wNm8tM0hjTTJDTEhsdVppQ2sxeFpNWXZjNi1MQmcxdTdFa0JFLWNWY18yUDVnbFhPaDd2dmQxWjR2QXhZTm9BcVF0ZGdkRENWMlF0SWxIY05uOWJnOW9Fc2pLeTZJamxxVGNJM1FiZFpfQWxwbWVodDFUUWVrcHdaSUJvR0JqbEFZVERabWo2UGtXVzU4YUxMZTZHMGpoc3d1?oc=5",
+      "published": "2026-12-08T06:18:41+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "831c5c33a25fbbbe49",
+      "title": "Apollo Go expands Dubai driverless rides to JLT, Dubai Hills and Al Barsha - Gulf Business",
+      "headline": "Apollo Go expands Dubai driverless rides to JLT, Dubai Hills and Al Barsha",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYjFYT01JVHZhbTd3emFmZzhWWTZndXJoMUVzNXdJUjVqY3liVkRiS1pyTHM1WnBJZjR5dXFZdnp4QjF1b0hCcE1VTHB4RzhOVDZub1hyZmpVNFd0My1aSkhSX3NnZDYybkViQnROSHNIdmx1aGxrQjcxd25vYU5SZmppRkFOS2tEWGpldy1jQl9jajBXLXY4ZXQyeVlHQXJGMGRpa3ZCQW1Kb2Rrcmxva2JCTDEyc29G?oc=5",
+      "published": "2026-12-08T04:43:08+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "9cc89cbf340ad71cdc",
+      "title": "UAE business growth hits 32-month high as Dubai expansion slows - Arabian Business",
+      "headline": "UAE business growth hits 32-month high as Dubai expansion slows",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaWJLS2JKMGk4Y2k0SXQycDBYNEpHTmhhNi0tSkZZUzRhd0phendOODA2SkVzclF2bWt6LTkyNnJhc3FnS2lMMWhPYjVqZGRKMFRITHBxR054NV8zUFkyd2F0Zm9seFVlZE4zaE5kdmZUUjcyaXQ2QjA2UElNMmQ3aHN6WkMwNVJkbUs0V1VfOUlwM05CcENmN1VQa012Qm1NSGwtdU9WTQ?oc=5",
+      "published": "2026-12-07T19:34:16+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "cbceba7daa16f09996",
+      "title": "Emaar freezes staff replacements as AI transforms operations, says Alabbar - Construction Week Online",
+      "headline": "Emaar freezes staff replacements as AI transforms operations, says Alabbar",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR20zNXNQM0FURlQzanpzMUFRSWpqSXpQWFkwcm8zMmoxc1ozcmJkVmVFSm84Q29NVDczNlRKVlFiRzRsbU96VGJSSW8yTGVWWmluU20xS1NoWWpxQVdqdXdneXgtdEc4UnA3ckJUT0VzNVVTdWI0SlZsTk5TZFlxXzU2VFdXZW1oQkxpZlpyc3d5S0Rvek9LMDFCVk1la083eHJ3aDVKNjZUR3VJZDN0TERUM0NNVUJq?oc=5",
+      "published": "2026-12-07T12:41:34+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
       "id": "d72a091cf10da00147",
       "title": "Emaar Staff Who Leave Won't Be Replaced as AI Agents Run 45-Minute Job Interviews - Metaintro",
       "headline": "Emaar Staff Who Leave Won't Be Replaced as AI Agents Run 45-Minute Job Interviews",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWDVyV2dwUFBnLVNPZkdSWXNDSzhSTl9OQXdVcXBDRlRWTkNpRWtrd1ZCNzhVYnhVVlhSYjJHczAyMjlxNEd2N1FlRURtT2pGRi03dlBZbG50ZzFDU1huZ3lySWRQVldNTnNxSHZfSWtmX3RPTmZqTTdjNml6N2pTZHp0YkE2aG1vRTQ5aThoSXh6VGZxNU4xQnJqUDZGQXM?oc=5",
       "published": "2026-12-07T12:39:57+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "02d403070c627e1bbb",
+      "title": "UAE's Non-Oil Private Sector Expands In November, Dubai PMI Eases - Forbes Middle East",
+      "headline": "UAE's Non-Oil Private Sector Expands In November, Dubai PMI Eases",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORmpWcE1BeU1BUTJJQXJCTEh4Yy1GZjhhS2IzTElybUloQy1lSjI3b0JkWnp6MWM1Z1NiLWtXb2d4UkRBVDF4aU9aUWRLZmRlUkFIMlJ1amREQjdaWHJOXzg4Zm9Hdi1JTnU2dFhieVNYWUFEOXBydWhTcFpLaVZVRnN1MzFxMTllS3lUbkVOZWJ0SU5XQUtTcElhVUtaZDF0YS1DNVlvdFRTX2I1Q3dJZGh5bkpJYmpNbjN6Mzc2bw?oc=5",
+      "published": "2026-12-07T09:14:58+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -276,30 +324,6 @@
       "headline": "$35bn Al Maktoum Airport Expansion Mobilizes 100,000 Workers for Dubai’s Aviation Megaproject",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaXM1bWFoaUNNako1aWRoTmFta19GLVV6aWg5YVJGTFpKWkxzTzBGWlhacmFVekY5VUNiaE4tZm5ibmpNSGwtT001UW90eUI3UUJReVN3bTJVZFUtM2FVUE5EWlBQc3Z6eVFEcGxnWjhWcnc0bEp6bU5RRmdHOXRyVlVLdTZKVzJPYUNNN2dqeGFjXzRFdXJlMHhLMkUtSkExT3doOFROMVVYTnpXeWZOVFBXUDZpcDJlMzZRMVVrd3lUM1Z1WEVB?oc=5",
       "published": "2026-11-18T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "570f278a0eb33a1d25",
-      "title": "DMW and DataFlow Collaborate to launch Dubai’s DREAM Platform - intlbm",
-      "headline": "DMW and DataFlow Collaborate to launch Dubai’s DREAM Platform",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSUo5UFJUVURwMnd3MzYySEFtNkozX2gwNHliWDdHeXRld1VwSURFd3QzX2NvWkdWV2o5WXBmSTZCazFfX3U4MU5lMG42NVk5cU9XZS1LZXlTd0hTelJjamVvV0FoTFllVzdFT2pPbzNDOEVfX1ZPZHJ1d2NobzZwMlFPOWhydnF2RW1JUFh5QndDSUZhMmc?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "bcbd571358499c8e38",
-      "title": "MTN Group Hiring: Associate – Demand Planning and Working Capital Management in Dubai, United Arab Emirates: Apply By 17 November 2026 - Global South Opportunities",
-      "headline": "MTN Group Hiring: Associate – Demand Planning and Working Capital Management in Dubai, United Arab Emirates: Apply By 17 November 2026",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlTnlWQW42N1NFYnNFdHhMWWtkVkZQOVdzM185V3puVktGQUQzRUgyYkpFMkFPa2tjOFhhRS10Q0plRTlpa2g5RmdWYkVXZk1zOVg3NTFmdEt3UEx3c0E3dHJDUkk4MV9MQmc?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "b461322bc52ce2a7a4",
-      "title": "UAE jobs: LinkedIn reveals 10 fastest-growing occupations as hiring rises across 15 industries - Arabian Business",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTGthMjMtUUg2OTZrZzlLZDY4LVFWMnNoTC1HbUg4N1lMZGt0cXNfVjAxYW1kV3g3amNOT0hWRnNZRU1HN05EdGs5TUtvbG5GYnJJNnNBUWo1eldZVzJncnVrd1dzdGZQblFWa1lvbXVCcDV0SXdEalNCdmU4V1c3LU1zd0IwdS1wdUtWdC1DX0Zvb0dHc3ROeg?oc=5",
-      "published": "2026-11-16T21:31:48+00:00",
-      "query": "\"UAE\" (company OR employer) (\"hiring\" OR \"recruiting\") when:14d",
       "type": "unverified_news_signal"
     }
   ],
