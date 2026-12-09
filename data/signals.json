@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:42:25.972065+00:00",
+  "updated_at": "2026-12-09T18:56:56.460372+00:00",
   "feed_successes": 21,
   "daily_target": 40,
   "method": "Gemini headline-only extraction, exact company-name evidence check; all leads unverified",
@@ -7,6 +7,22 @@
   "ai_batches": 2,
   "ai_errors": 0,
   "signals": [
+    {
+      "id": "3d8806b5afb5cee753",
+      "title": "Pacsun accelerates international growth with new store openings in Dubai and Kuwait - Fashion United",
+      "headline": "Pacsun accelerates international growth with new store openings in Dubai and Kuwait",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZWFpdkFtZmRSRXdIMUNKbG5ZYWY1X050bkdRZ1NBM3ltWWRfWDFRR2diX1l2Z3VfYnZ6VkNmT25saUFnYXJsVHo0LW1wdGQyak5iaW92UkR1dnFsMU5MLVF3N3diVF9JZ3RmZXcwYXJ1dlVwT3o3amh3RUh5MDNXY3FyaVh1SzhZYUlZNnhKQ1BuWDhPbzdlYU5PQnItM0JDWUFhNUpzWnllbnM2WnVJeWlCaENFakhybGZHMC1CZmY5N01wNUZLMG1fRFA4UTg?oc=5",
+      "published": "2026-12-09T05:35:13+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "d4c1dc43905cf09a54",
+      "title": "Vertiv (VRT) opens second busbar factory in Ras Al Khaimah - Mugglehead Investment Magazine",
+      "headline": "Vertiv (VRT) opens second busbar factory in Ras Al Khaimah",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XbGdhXzhiVXZoR1JncDI1VVJDWGNlQkJJd1Y1elQwdnNrVlZXZlc4cXhWQnNuNGE5bEg1UUJqTU1XdFk0NXlLbnZpY1ozNEhZRzhqMU4xYnB4UWRYMWRTVXctMGY5SUlOdGVfeUMwaE5IbUZYVURvV3NkYThuYUE?oc=5",
+      "published": "2026-12-08T21:37:06+00:00",
+      "type": "unverified_news_signal"
+    },
     {
       "id": "c8555ca15f9d4c27de",
       "title": "Looking for a job? UAE ranked third globally for hiring in Q1 2027 - Khaleej Times",
@@ -272,6 +288,14 @@
       "type": "unverified_news_signal"
     },
     {
+      "id": "a9c9f7a92d2625222a",
+      "title": "UAE pension authority steps up Emirati recruitment drive - hrme.economictimes.indiatimes.com",
+      "headline": "UAE pension authority steps up Emirati recruitment drive",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSzdXM25GenBNV00ydGVyQWRFMzR1cW9jS2lGZWdrWEJ0WFBiNVRCTUFjWmhDYWpqWTN6enNPTEZGMFNWMERTVUJXMzVZRFR2bUpXcUY3TXU4bkhFc2RFeDQyd2VYcy1qTE54OVNCQU9DUW8tMkpmbWVTdFAxWmFMNmE3MkgzQ010bHZKSUxVelpnalJrOFpneXVjM1lMcjh4TFVabG1TUGNlLXZrZ3FzemdFcjFnZkgteEZNTDNlUzEzYU9wcTNJbExoa9IB0AFBVV95cUxQN25MZ2FQMk9UUWhYS2ZtZWxTYWFvZE1qa0tpaDBYUEZtSzZ5Q2VheXNSU0cwMjJPdk9QNTBDRnAtanM4QUZyS2NYMF9HT3JxRTJQRTVaTEVwNnFPTFNaUkw5VVIybmxhSXNvYk9vay10b2t4VHY4cTl0dmg0N1Q0bXFDd2Y1N21TelVpY3pqWDZNb19qT2FIZUJjX0ZHUTRCcE9aTkdKZjJUNU13MFlkVlI5UnhJZ0xrb0R4bEVUU2drVi1XTzlKc2UxWTh0YVFU?oc=5",
+      "published": "2026-11-20T08:00:00+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
       "id": "16aac4e36935834fde",
       "title": "Expand North Star 2026 to bring global AI startups, investors to Dubai in December - Gulf Business",
       "headline": "Expand North Star 2026 to bring global AI startups, investors to Dubai in December",
@@ -308,22 +332,6 @@
       "headline": "UAE employees likely to receive salary increases in 2027",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTYWVxMk42dTJKdkdid05JYWxrTXFHZTRIcURoM1F1MTdNa2VjdEUzVUZKU1NZQmZCanl1WGUya2UzVHNBZHhPa3VLMkVqczRrYjlTSlVkRE9UMjdwZndJTlU0RHQtdEo1dHpRZg?oc=5",
       "published": "2026-11-19T14:42:10+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "2761127315efc31a4f",
-      "title": "Sokin expands in the UAE with DFSA license, local AED payment rails and accounts - Macau Business",
-      "headline": "Sokin expands in the UAE with DFSA license, local AED payment rails and accounts",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRFAxMllFa2o4Q004OXQ1ZmtwZFIxNHdwUXZiWk1VdzB5Ukg5bkZ1V1g5VFBkLW1xTWZjZjZsWWZ1cmtMdnlKcm4wdm5yMy0xWm5OdmJTalMzWDl4SE9CRlNuSWZFTmVTR1dOTWx3RWZaMjZUSGRVUi0wTWNldTV4R01qcjNqUzdEV0NKczVRcHhoNDgxdGJJT21tLVBwSXpGdEVaX1NlNHV5Zw?oc=5",
-      "published": "2026-11-18T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "93d5af1c3a18c13725",
-      "title": "$35bn Al Maktoum Airport Expansion Mobilizes 100,000 Workers for Dubai’s Aviation Megaproject - Construction Review",
-      "headline": "$35bn Al Maktoum Airport Expansion Mobilizes 100,000 Workers for Dubai’s Aviation Megaproject",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaXM1bWFoaUNNako1aWRoTmFta19GLVV6aWg5YVJGTFpKWkxzTzBGWlhacmFVekY5VUNiaE4tZm5ibmpNSGwtT001UW90eUI3UUJReVN3bTJVZFUtM2FVUE5EWlBQc3Z6eVFEcGxnWjhWcnc0bEp6bU5RRmdHOXRyVlVLdTZKVzJPYUNNN2dqeGFjXzRFdXJlMHhLMkUtSkExT3doOFROMVVYTnpXeWZOVFBXUDZpcDJlMzZRMVVrd3lUM1Z1WEVB?oc=5",
-      "published": "2026-11-18T08:00:00+00:00",
       "type": "unverified_news_signal"
     }
   ],
