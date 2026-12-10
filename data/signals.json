@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T18:56:56.460372+00:00",
+  "updated_at": "2026-12-10T20:51:53.717080+00:00",
   "feed_successes": 21,
   "daily_target": 40,
   "method": "Gemini headline-only extraction, exact company-name evidence check; all leads unverified",
@@ -7,6 +7,46 @@
   "ai_batches": 2,
   "ai_errors": 0,
   "signals": [
+    {
+      "id": "a73087c6a2237031ef",
+      "title": "Bybit Opens Abu Dhabi Office Alongside Dubai Hub - TradingView",
+      "headline": "Bybit Opens Abu Dhabi Office Alongside Dubai Hub",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdVBqZ1JtREppQmZMeVgwTVZhLXZEVG1URFdpSkVPQUgySjBnWmtkYVdRbmFiTUZsTFJXTzg1WFl1N2diRDVhOEdoU2RocHk3eWE0VlpjNE01MjdlSlVDQXJLbERnaEkyT0RsSVNtMlF5UUxhQkw5QkVmajNZb2xlSnRCV09yV0JCdURFYkZ4VnlYeV9rRHV5TFA5aGh6TWtMdm5kUTVwZENFdUR6emgw?oc=5",
+      "published": "2026-12-10T14:47:23+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "78decbaa3bf842fe8c",
+      "title": "Union Coop unveils AED 100m expansion of Dubai’s Etihad Mall - Construction Week Online",
+      "headline": "Union Coop unveils AED 100m expansion of Dubai’s Etihad Mall",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaDQtMVRPd1h3cHFkcm5HZk8zbmlsN1JsUkNtYTFrM3lETVlvT21KS1FHOXloUEdtLTI0SkJGclJnWjBOcHFkWmxqV08yWjg2ZVUyejVzcWttWjJHQW1BZXR3VU9ZdTRsSzhXajF2QVJBSUw4OFVqZ0o4c1RicHZMQmJ5S0tyYTFZZlhoX1NwNlJhcWUwNktSdkQxTVlBaVQwYzUwWXFB?oc=5",
+      "published": "2026-12-10T12:56:00+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "c8c398203a8b815a69",
+      "title": "ADGT progresses Abu Dhabi expansion - InterGame Online",
+      "headline": "ADGT progresses Abu Dhabi expansion",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTVFrcmtTOVpPcVFVSkUzcnBIaW5UeWlROVpoa1hDQjV0cTBYdUFVamw5bnhpX0piSDk0WnF6UFJBSTFhT0hpS0Vzbl9HeDFGR3pUTlhMOU9JSk1rQnlIdFRpVlpheVVRbnlma1pFUXI5T1BmVXNldXg3UlR2YXNDRHpvb2NvbjlSUGsxSC1VSXdfemY0?oc=5",
+      "published": "2026-12-10T09:06:22+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "b59a929fb6bae8e3e2",
+      "title": "Planet Careers expands business presence across the GCC from Dubai - Khaleej Times",
+      "headline": "Planet Careers expands business presence across the GCC from Dubai",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZEZxODdrTmxOMlp5MENxZllteTc2WU9VYncxN2pMaEdGRkl3RUw2cFlWNF8zbV8wYUw2NDFGUHdXTTUxLV9CRkJ2cElGWHU2ajg2UWJTdU1tNjVRYzFDWVZDVmZ1TVBYWWYyQWFqNGZlZGdiSTdCVkFlTkFZNnNvT09xUGlHNEpvN3QzX0FtZ3RhRDlLclA2VFg1Vm45ODVmcmNMTWxqbnMtd9IBsgFBVV95cUxOS0hUSDlxYTB3bkE0bGJPVkYxZllpYWtFbU9ZWEV6SjlXRTNrSEF2LWVmVUsydVBQT180TzlsRDVkeVhMcTRMSHpFdUd2bUd2ejdwQUk4QUhpbmJfTkZOR3d6c2JBOFZjZGxuMENMRXV1S3J5QW53TnQ4MWtQcTNObVlfZFR1YTlSaVl0eDhabmRSRW54RlJIMEFNR1NKWUxpOGxiMi0yV1UwellCYzgxMFRR?oc=5",
+      "published": "2026-12-10T08:26:08+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "5ca2bbf7a4b96e69ba",
+      "title": "ADGT Advances UAE-Owned Payments Technology with Abu Dhabi Expansion and Manufacturing Plans - aapnews.aap.com.au",
+      "headline": "ADGT Advances UAE-Owned Payments Technology with Abu Dhabi Expansion and Manufacturing Plans",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RUXpWUF9sT0w0cmpFQWtid05nb3pRS3ZXRlMtSGY3Szk1dTEyaWN2c3pNVTdhTm9pc0ZpcE1YNVhKQnZzU1lXbFhqbTg2LTJmSXFSd0ZHQ3NhckVKb2Q4VEpmSVNjVF9MWlNuWQ?oc=5",
+      "published": "2026-12-09T20:25:43+00:00",
+      "type": "unverified_news_signal"
+    },
     {
       "id": "3d8806b5afb5cee753",
       "title": "Pacsun accelerates international growth with new store openings in Dubai and Kuwait - Fashion United",
@@ -28,6 +68,14 @@
       "title": "Looking for a job? UAE ranked third globally for hiring in Q1 2027 - Khaleej Times",
       "headline": "Looking for a job? UAE ranked third globally for hiring in Q1 2027",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ3MyQXpsbDBFUF90b2RKbkl6Yy1uX3VVM0R6eGxRV3VIUXFzcTFsN3hUckNsdE5kbWhvT1g2Y1kzQmc1Q3dFX29aMTNtVWNneDBuX282eVI5UjNQeVMwcEtyUkZQVkZzVTdtcTFOc3B5bzNhY0VLdlNxNGplUDZCNlpKQ01hRkNzaEhGLXcxTHpkanowb1A4YXA5NXlwbm1HMjFsaWV30gGuAUFVX3lxTFA2bzFZNTVRaWRiX1dfMFlPeXVCaFJCeDhWbnM0VHp5YVczU2xsTjF3TEpIandXM0ROSGszYk9oa190U0ZmWC03R25HaTJrNmt3Sng2YjA0ZVI2a2VJZlJHQlRnQTgxSjItR25fTkZzMFoyOXlQUF9ZaW01OFNnZE9TZTY2eXZoQ2lFN1p3VmtlcUswZnVWQWIzYWxmWTA3OVY4VmxvaTBwbzRreUs1Zw?oc=5",
+      "published": "2026-12-08T07:17:25+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "57f22e23b81405606a",
+      "title": "Looking for a job? UAE ranked third globally for hiring in Q1 2027 - Khaleej Times",
+      "headline": "Looking for a job? UAE ranked third globally for hiring in Q1 2027",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNm8xWTU1UWlkYl9XXzBZT3l1QmhSQng4Vm5zNFR6eWFXM1NsbE4xd0xKSGp3VzNETkhrM2JPaGtfdFNGZlgtN0duR2kyazZrd0p4NmIwNGVSNmtlSWZSR0JUZ0E4MUoyLUduX05GczBaMjl5UFBfWWltNThTZ2RPU2U2Nnl2aENpRTdad1ZrZXFLMGZ1VkFiM2FsZlkwNzlWOFZsb2kwcG80a3lLNWfSAa4BQVVfeXFMUDZvMVk1NVFpZGJfV18wWU95dUJoUkJ4OFZuczRUenlhVzNTbGxOMXdMSkhqd1czRE5IazNiT2hrX3RTRmZYLTdHbkdpMms2a3dKeDZiMDRlUjZrZUlmUkdCVGdBODFKMi1Hbl9ORnMwWjI5eVBQX1lpbTU4U2dkT1NlNjZ5dmhDaUU3WndWa2VxSzBmdVZBYjNhbGZZMDc5VjhWbG9pMHBvNGt5SzVn?oc=5",
       "published": "2026-12-08T07:17:25+00:00",
       "type": "unverified_news_signal"
     },
@@ -200,6 +248,14 @@
       "type": "unverified_news_signal"
     },
     {
+      "id": "0e6e7ca4a6de12a849",
+      "title": "Dubai’s Sooner Raises $20M To Expand Homebuyer Financing Platform - Forbes Middle East",
+      "headline": "Dubai’s Sooner Raises $20M To Expand Homebuyer Financing Platform",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ0J0WXYxaklKZ1JLNGJubjZvZy1oaWxyZzU1UThZN2hXTVlkMVdGbEhTbGFXSHhYNVhXbllNdWhlN0xIMEctQ3VpM3h2T2ZoUURqTmJiYm1ZSHFOUmFrZnJsUm5wSXhCMUR3S2lubjNRTExPS1djZHo0c2x2MllSNUx0eER4clhncFBwZmE2MW9SSTlUYnd0ZHJ3RW9UMXFodVc0NkwxODBwUTdPeGxzQVd5YUJsWVlMUTlr?oc=5",
+      "published": "2026-11-25T08:00:00+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
       "id": "58b7ec674e84f9071d",
       "title": "7 out of 10 UAE employees seek new jobs as only 4 out of 10 firms plan pay rises in 2027 - Khaleej Times",
       "headline": "7 out of 10 UAE employees seek new jobs as only 4 out of 10 firms plan pay rises in 2027",
@@ -324,14 +380,6 @@
       "title": "UAE pension authority steps up Emirati recruitment drive - hrme.economictimes.indiatimes.com",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQN25MZ2FQMk9UUWhYS2ZtZWxTYWFvZE1qa0tpaDBYUEZtSzZ5Q2VheXNSU0cwMjJPdk9QNTBDRnAtanM4QUZyS2NYMF9HT3JxRTJQRTVaTEVwNnFPTFNaUkw5VVIybmxhSXNvYk9vay10b2t4VHY4cTl0dmg0N1Q0bXFDd2Y1N21TelVpY3pqWDZNb19qT2FIZUJjX0ZHUTRCcE9aTkdKZjJUNU13MFlkVlI5UnhJZ0xrb0R4bEVUU2drVi1XTzlKc2UxWTh0YVFU0gHQAUFVX3lxTFA3bkxnYVAyT1RRaFhLZm1lbFNhYW9kTWprS2loMFhQRm1LNnlDZWF5c1JTRzAyMk92T1A1MENGcC1qczhBRnJLY1gwX0dPcnFFMlBFNVpMRXA2cU9MU1pSTDlVUjJubGFJc29iT29rLXRva3hUdjhxOXR2aDQ3VDRtcUN3ZjU3bVN6VWljempYNk1vX2pPYUhlQmNfRkdRNEJwT1pOR0pmMlQ1TXcwWWRWUjlSeElnTGtvRHhsRVRTZ2tWLVdPOUpzZTFZOHRhUVQ?oc=5",
       "published": "2026-11-20T02:30:39+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "f59c9a8bcb6b7fe1d2",
-      "title": "UAE employees likely to receive salary increases in 2027 - Pakistan Connect",
-      "headline": "UAE employees likely to receive salary increases in 2027",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTYWVxMk42dTJKdkdid05JYWxrTXFHZTRIcURoM1F1MTdNa2VjdEUzVUZKU1NZQmZCanl1WGUya2UzVHNBZHhPa3VLMkVqczRrYjlTSlVkRE9UMjdwZndJTlU0RHQtdEo1dHpRZg?oc=5",
-      "published": "2026-11-19T14:42:10+00:00",
       "type": "unverified_news_signal"
     }
   ],
