@@ -107,6 +107,25 @@ class ExtractionTests(unittest.TestCase):
             with self.subTest(headline=headline):
                 self.assertEqual(discover.valid_company(name, headline, event), expected)
 
+    def test_rules_when_all_providers_unavailable(self):
+        items = [{'title': 'Imdaad hires workers in Dubai', 'url': 'https://example.invalid/1',
+                  'published': '2026-11-25T00:00:00+00:00'}]
+        with patch('discover.provider_clients', return_value=iter([])):
+            prospects, batches, fallback = discover.ai_extract(items)
+        self.assertEqual((batches, fallback), (0, 1))
+        self.assertEqual(prospects[0]['name'], 'Imdaad')
+        self.assertEqual(prospects[0]['extraction_method'], 'rules')
+
+    def test_switches_provider_after_failure(self):
+        items = [{'title': 'Imdaad hires workers in Dubai', 'url': 'https://example.invalid/1',
+                  'published': '2026-11-25T00:00:00+00:00'}]
+        records = [{'index': 0, 'name': 'Imdaad', 'event': 'hiring', 'confidence': 'high'}]
+        with patch('discover.provider_clients', return_value=iter([('gemini', object()), ('groq', object())])), \
+                patch('discover.gemini_batch', side_effect=[RuntimeError('quota'), records]):
+            prospects, batches, fallback = discover.ai_extract(items)
+        self.assertEqual((batches, fallback), (1, 0))
+        self.assertEqual(prospects[0]['extraction_method'], 'groq')
+
     def test_existing_file_survives_later_batch_failure(self):
         old = b'{"signals":[],"prospects":[{"name":"Imdaad"}]}\n'
         with tempfile.TemporaryDirectory() as directory:
