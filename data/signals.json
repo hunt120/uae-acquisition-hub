@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T20:51:53.717080+00:00",
+  "updated_at": "2026-12-11T21:57:07.008352+00:00",
   "feed_successes": 21,
   "daily_target": 40,
   "method": "Gemini headline-only extraction, exact company-name evidence check; all leads unverified",
@@ -7,6 +7,46 @@
   "ai_batches": 2,
   "ai_errors": 0,
   "signals": [
+    {
+      "id": "fe32ad5fdc97869e6d",
+      "title": "No recruitment fees allowed: UAE lists 9 rules for domestic worker agencies - Tuko News",
+      "headline": "No recruitment fees allowed: UAE lists 9 rules for domestic worker agencies",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbDQ1RDI5MV9STXU5WC1xX1hXYmQyNHI4S3pFY2h1NlFWOGpZLTVzQkV2MEt5UTNoTTBBWXpncFE5QWZYdWUtSGJ2UmdaUWVkUnBGcWJaN1ZDaTZRSXFjWmdXS1ppdHlmN2VzaEFLT25wZjVFdG1GM1Y2OVRYeWdPc1A4YldhWExtNE1CTW13eFJtUjRqTVlObzltdVc2Sm5iTlFza0ZR?oc=5",
+      "published": "2026-12-11T13:14:28+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "86b5204c32520cb362",
+      "title": "UAE ranks third globally for hiring in early 2027 - hrme.economictimes.indiatimes.com",
+      "headline": "UAE ranks third globally for hiring in early 2027",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY3djUGM4NE5pTjd6VWlWb2NLbEREaTB6SU1GVlZLdmNTeUg0Uk9hSW9ubDJwckVTdVVNOTE0QjR4cXJ3Y2dPZ2ZteVBlcUpBTzRwSUF2ZG96ZUR3X0dYQkptSHZkNmhZNDY5dDdJaWtXR3N2M2xiZVl4eWtRblg0UnJ2X1l3WlZSd3J5Q0NYU2ZVTDhVWGxMSUhrR25FZVd0U0tIMHgwVW04QjhkX19INUhUTGxPdUFMaTdndWhZa0FwZ9IBxwFBVV95cUxOeVRVaE4tRS1oLXo2cU9RMnVmbEVVRGw1UWp2cU9lbG1TeDVJUG9kYzBpNnE4TVlMSEsyQ1FSdDVpN1BKcHR6Zml1N3RyVjZkRGY4SW5SOG5KdUZGOGJYemNocDRJQWFPbjRjRmRFOEs3ZUtmZnJQQ2Y4YzV3YUlYNE5rSEZRNUxFNDNJS0F5d3Y3TzVWY1BvZlVFTFNsLVVvb2p2M3hkZ0U3Z2N2WXo0eEEyWDdxYkprN0hzeGVoTS14UklSaUlF?oc=5",
+      "published": "2026-12-11T12:00:00+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "35dce8ddba9ccd91f7",
+      "title": "Just a table and chair on first day: Four employees recall Aster's early years in Dubai - Khaleej Times",
+      "headline": "Just a table and chair on first day: Four employees recall Aster's early years in Dubai",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNG5TSzR2SEtUSS1KTmFQNVhyUmQ0TEJJM0dNSFFaTl9VZUZ3dmlpbUp4aUVLQUtpeDFfMk10eEFXYmNlOFVpRWVQcXRaV2hHTmxKRUpGMjZXYTVDWTNHZmlfZ2lXS1FRMWVyLVVUN2ZibFdBcGkxWDNwbEg4TEJCN0JUemJ2WVpvd1FXU1pqUnZlUG9rbzJYWm5lWjBnV29fVVBrbVVSY21EZndiazBWNnRMY3hkLW9mQ3fSAcIBQVVfeXFMTktXTzVpVlQtRmpGME1FdnUzd2pKT2s0SV9WQ3lyVGxNM25zSXlUQ0JLb0RoRmZVVGFNR01IY2JBX0Q1M3BNTVZxaWRBVWNvNWc0c2JqMlNjVW5uV3JNRFh1Rm5zUWxaQ1FiaXEtTWN0T3dOVkZtN2FZd1o0a3hVOVFmQm5CMEd1Y2trdUtTY3FSOU8xSXJ5V1dqeml5ZUpUQmlkQzY2Z3dJTk9mQWlZY0xUNVFuc2ZOZERJZDFtY1p3WUE?oc=5",
+      "published": "2026-12-11T08:45:23+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "cf0c1b59044befea0e",
+      "title": "Aster DM Healthcare launches advanced robotic neuro-rehabilitation centre in Dubai - Gulf Business",
+      "headline": "Aster DM Healthcare launches advanced robotic neuro-rehabilitation centre in Dubai",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORlozTnBoNUVGM0kxYVhYYmduSGpSTG5FbFRhWGV6YlRTbkI5S3dIUlBIMW1yWXNWaldFWTlBVk1vN3FOWFlKLW1jLS1wa2hiTTU2LUZmTDlvUV9tekJvNXR0TkZkbmZYdHVFb1l6UUdkb3BVeWk2S0s0THN4ZUVBVEE2Z1FvcDFaLXNnVjlPOF90WTJjcm9HZXBHajRQbW1wY2RwQWtpZU9lNE8zdlkxTU9BRVFJZnBkaTFkajY3UjNyenZHQUtj?oc=5",
+      "published": "2026-12-11T07:55:46+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "c0df86370459c3bf3d",
+      "title": "Bybit Eyes Further Middle East Growth With Abu Dhabi Expansion - Finance Magnates",
+      "headline": "Bybit Eyes Further Middle East Growth With Abu Dhabi Expansion",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdGhVV1FacTJQUW5kRTBLRy0zc1VDTlBHNFhscG9wWXVVXzNYMDVPZjRaWHg4bUk5UG9QT2hZamhqQmN1bkN6M3dBRjc0OXdCelJlMEdvR1hEQVhKdGVwQ3A0QngtZjAwNm12c2NXOS10N2trdlNZS2JhMXNsejVnQmhLSUoyVHFuM205UFluZGd4Tzd4N1pEVFdZMGpCREFxWWt1dHlRN2RUdHNldGo5YTQwTVE?oc=5",
+      "published": "2026-12-11T07:31:39+00:00",
+      "type": "unverified_news_signal"
+    },
     {
       "id": "a73087c6a2237031ef",
       "title": "Bybit Opens Abu Dhabi Office Alongside Dubai Hub - TradingView",
@@ -21,6 +61,14 @@
       "headline": "Union Coop unveils AED 100m expansion of Dubai’s Etihad Mall",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaDQtMVRPd1h3cHFkcm5HZk8zbmlsN1JsUkNtYTFrM3lETVlvT21KS1FHOXloUEdtLTI0SkJGclJnWjBOcHFkWmxqV08yWjg2ZVUyejVzcWttWjJHQW1BZXR3VU9ZdTRsSzhXajF2QVJBSUw4OFVqZ0o4c1RicHZMQmJ5S0tyYTFZZlhoX1NwNlJhcWUwNktSdkQxTVlBaVQwYzUwWXFB?oc=5",
       "published": "2026-12-10T12:56:00+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "305b5f7e64803a8546",
+      "title": "Meta launches personal AI agent Muse in the UAE, partners with Careem, noon and other local brands - Gulf Business",
+      "headline": "Meta launches personal AI agent Muse in the UAE, partners with Careem, noon and other local brands",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTGRnSE01b2Y0dUFhVG9LTlZWLVA4SHpSdTJGbk0yaWFWVFZOZmFsYVFWSXk1RndPbEIyY3dXd1loVWxTd0JhY29YakUtYnJTRlNfS1M0MWV1WUt0NXo1R0psV1ZWTjRtQ0dzbW5vT2FQV280V1lHdWtoZ1ZGNVlWSXhqZFBRcUpnNVBnU1NVOVo3VEhBelFrNUtYb05aWUVGWkhiOW9vSVBVa2RUT01Zcm51YzMtQWpRRUczMjFuZXIycjlxWjg1cnhKc3ZQd3Jn?oc=5",
+      "published": "2026-12-10T09:08:41+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -57,8 +105,8 @@
     },
     {
       "id": "d4c1dc43905cf09a54",
-      "title": "Vertiv (VRT) opens second busbar factory in Ras Al Khaimah - Mugglehead Investment Magazine",
-      "headline": "Vertiv (VRT) opens second busbar factory in Ras Al Khaimah",
+      "title": "Vertiv opens second Ras Al Khaimah plant, expects 120% more regional busbar capacity - Mugglehead Investment Magazine",
+      "headline": "Vertiv opens second Ras Al Khaimah plant, expects 120% more regional busbar capacity",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XbGdhXzhiVXZoR1JncDI1VVJDWGNlQkJJd1Y1elQwdnNrVlZXZlc4cXhWQnNuNGE5bEg1UUJqTU1XdFk0NXlLbnZpY1ozNEhZRzhqMU4xYnB4UWRYMWRTVXctMGY5SUlOdGVfeUMwaE5IbUZYVURvV3NkYThuYUE?oc=5",
       "published": "2026-12-08T21:37:06+00:00",
       "type": "unverified_news_signal"
@@ -333,53 +381,6 @@
       "headline": "Expand North Star 2026 to bring global AI startups, investors to Dubai in December",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON09PY2VTcjN4OFBzaGVzdWR6cUVxYVhPQXhDbmZOMUdoYXJlLXItRHZoUUktUnotUFJKU0hOQ2tsMlFzMmczYThFUGJpMTZRTXJNa1l3c3MwNXlrNF9JN2dZdTdPWWNPMWlOX0dtNVFLSFVid19BeG5nbks2MXV2X29aSVdHa1dwVW05cjU4N2dtYmxWNEZmaTRBcE5pRVoya3l0c2c1SGJzNE9DMl93NG5xa0R6U1BOaS1z?oc=5",
       "published": "2026-11-22T19:32:48+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "3c541071b377bd67e1",
-      "title": "New hiring rules: Canada, Australia, Saudi Arabia and UAE update work policies - Tuko News",
-      "headline": "New hiring rules: Canada, Australia, Saudi Arabia and UAE update work policies",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZmZkSng1N0s0R0ZBOWxTcnp6c2tGUHpEUi12S3ZDU19yQmhSMExod3VCaDlad2dFcVVlYlk4OXY3RWZkRktTLUFWLUNja3JfM0VTWHRHb2JEbldFaHFtaHppNVRqVGttSzJ4ZVJNa3ZVdG5tTFRBZ3hxTTk4UFRMSDR5WThVQkZIQTdBMFd3NU5EcGxEM0NvU253ZkdvVjhjY19zTU5yM1NDU1ZW?oc=5",
-      "published": "2026-11-20T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "a9c9f7a92d2625222a",
-      "title": "UAE pension authority steps up Emirati recruitment drive - hrme.economictimes.indiatimes.com",
-      "headline": "UAE pension authority steps up Emirati recruitment drive",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSzdXM25GenBNV00ydGVyQWRFMzR1cW9jS2lGZWdrWEJ0WFBiNVRCTUFjWmhDYWpqWTN6enNPTEZGMFNWMERTVUJXMzVZRFR2bUpXcUY3TXU4bkhFc2RFeDQyd2VYcy1qTE54OVNCQU9DUW8tMkpmbWVTdFAxWmFMNmE3MkgzQ010bHZKSUxVelpnalJrOFpneXVjM1lMcjh4TFVabG1TUGNlLXZrZ3FzemdFcjFnZkgteEZNTDNlUzEzYU9wcTNJbExoa9IB0AFBVV95cUxQN25MZ2FQMk9UUWhYS2ZtZWxTYWFvZE1qa0tpaDBYUEZtSzZ5Q2VheXNSU0cwMjJPdk9QNTBDRnAtanM4QUZyS2NYMF9HT3JxRTJQRTVaTEVwNnFPTFNaUkw5VVIybmxhSXNvYk9vay10b2t4VHY4cTl0dmg0N1Q0bXFDd2Y1N21TelVpY3pqWDZNb19qT2FIZUJjX0ZHUTRCcE9aTkdKZjJUNU13MFlkVlI5UnhJZ0xrb0R4bEVUU2drVi1XTzlKc2UxWTh0YVFU?oc=5",
-      "published": "2026-11-20T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "16aac4e36935834fde",
-      "title": "Expand North Star 2026 to bring global AI startups, investors to Dubai in December - Gulf Business",
-      "headline": "Expand North Star 2026 to bring global AI startups, investors to Dubai in December",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcnR4aXh0dmhNay04RGJFQkY1ZWgtVGhra2dhU20xamxRRlVUMkJ4ODlNbGVWUUNraWdrQ290QVRrcEs2aDZhcENkUkg0ZkxublNmUEVJSFA0dFRtaVMybEwyalRhYk5iRm51Z293ZEs0NlotOEFoalZoS2hrLXBubFZyLUJ0YUFTa2pZUjdGNmtyWnJ3OWw0aG9oYjRzaWdPQzhQNV9vTjJvMEVFUjFSa1pFck1pUWZZU18zWGRwQQ?oc=5",
-      "published": "2026-11-20T07:02:02+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "c5b1d73ef74a30ab5e",
-      "title": "UAE pension authority steps up Emirati recruitment drive - hrme.economictimes.indiatimes.com",
-      "headline": "UAE pension authority steps up Emirati recruitment drive",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNjBMQTdRazdVUEY1YXB3UlJpY2VoRUtyb1dWSEZoWVp3WlotS0dVX1ZfSmd2TW41ZzhGYkxMekp2TS1ob3FuNjhaZDdxeUttZHl3U2cyT3l1aU5iU08wbDNTOWx1V3hkd2xsS3phUkMwVGdyYUw3YXByNEdiSkU5UV9MM1RiZjEtWU1iMUNsLWEzOC1nOUVuRDJ3SUxqazVBajBKRk5oWUVCSGYzVzExVUlITDNKZlI2M290azVZTkhWWnRfdUd0NkFDSdIB0AFBVV95cUxNLWtMSEZrZjU2ZS1kZjZTZ2Zvc24zY1ptSmktNEpfMzM0RVdsNVU5UlpwODhURDZNZHVNdXNQSTFpVVpRZTVCSzFPSkRJdkM2QWY2Z2cwS0hha1lPbC1oU1c2VVVjd19SRlpodDVTNGV6czV2b1k2eG00QWJqYVZHU3JJbmxxVHVfamR6bjBEVFAzSnRmSmRReEN4ZzBveld5bHBrdjZnREF0blpFbkxmR01PT0M0TjhUODExOVJ4amRTUDExcy1xUXR3eHRmbHNW?oc=5",
-      "published": "2026-11-20T02:36:06+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "f1316eefb59450e856",
-      "title": "UAE pension authority steps up Emirati recruitment drive - hrme.economictimes.indiatimes.com",
-      "headline": "UAE pension authority steps up Emirati recruitment drive",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLWtMSEZrZjU2ZS1kZjZTZ2Zvc24zY1ptSmktNEpfMzM0RVdsNVU5UlpwODhURDZNZHVNdXNQSTFpVVpRZTVCSzFPSkRJdkM2QWY2Z2cwS0hha1lPbC1oU1c2VVVjd19SRlpodDVTNGV6czV2b1k2eG00QWJqYVZHU3JJbmxxVHVfamR6bjBEVFAzSnRmSmRReEN4ZzBveld5bHBrdjZnREF0blpFbkxmR01PT0M0TjhUODExOVJ4amRTUDExcy1xUXR3eHRmbHNW0gHQAUFVX3lxTE0ta0xIRmtmNTZlLWRmNlNnZm9zbjNjWm1KaS00Sl8zMzRFV2w1VTlSWnA4OFRENk1kdU11c1BJMWlVWlFlNUJLMU9KREl2QzZBZjZnZzBLSGFrWU9sLWhTVzZVVWN3X1JGWmh0NVM0ZXpzNXZvWTZ4bTRBYmphVkdTcklubHFUdV9qZHpuMERUUDNKdGZKZFF4Q3hnMG96V3lscGt2NmdEQXRuWkVuTGZHTU9PQzROOFQ4MTE5UnhqZFNQMTFzLXFRdHd4dGZsc1Y?oc=5",
-      "published": "2026-11-20T02:36:06+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "1a7caa61ae4a1e9a66",
-      "title": "UAE pension authority steps up Emirati recruitment drive - hrme.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQN25MZ2FQMk9UUWhYS2ZtZWxTYWFvZE1qa0tpaDBYUEZtSzZ5Q2VheXNSU0cwMjJPdk9QNTBDRnAtanM4QUZyS2NYMF9HT3JxRTJQRTVaTEVwNnFPTFNaUkw5VVIybmxhSXNvYk9vay10b2t4VHY4cTl0dmg0N1Q0bXFDd2Y1N21TelVpY3pqWDZNb19qT2FIZUJjX0ZHUTRCcE9aTkdKZjJUNU13MFlkVlI5UnhJZ0xrb0R4bEVUU2drVi1XTzlKc2UxWTh0YVFU0gHQAUFVX3lxTFA3bkxnYVAyT1RRaFhLZm1lbFNhYW9kTWprS2loMFhQRm1LNnlDZWF5c1JTRzAyMk92T1A1MENGcC1qczhBRnJLY1gwX0dPcnFFMlBFNVpMRXA2cU9MU1pSTDlVUjJubGFJc29iT29rLXRva3hUdjhxOXR2aDQ3VDRtcUN3ZjU3bVN6VWljempYNk1vX2pPYUhlQmNfRkdRNEJwT1pOR0pmMlQ1TXcwWWRWUjlSeElnTGtvRHhsRVRTZ2tWLVdPOUpzZTFZOHRhUVQ?oc=5",
-      "published": "2026-11-20T02:30:39+00:00",
       "type": "unverified_news_signal"
     }
   ],
