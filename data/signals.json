@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T21:57:07.008352+00:00",
+  "updated_at": "2026-12-14T22:35:41.339169+00:00",
   "feed_successes": 21,
   "daily_target": 40,
   "method": "Gemini headline-only extraction, exact company-name evidence check; all leads unverified",
@@ -7,6 +7,30 @@
   "ai_batches": 2,
   "ai_errors": 0,
   "signals": [
+    {
+      "id": "1d3aecd88096c5462d",
+      "title": "Emirates plans new residential community for employees near Dubai’s Al Maktoum International Airport - Gulf News",
+      "headline": "Emirates plans new residential community for employees near Dubai’s Al Maktoum International Airport",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObk1ObkQwVHZnLVlncU5TZFh1bkhtemJQX0pSbGdfQ2JKWDlSWkIyMF9CRTNYNGNhNTcwRzdHbjk5dXFLRGNwRnE3eUxhclNBQXZNdEJONTFrMUZ1QU55b0gxSW9RcnpValc4TG12dVV6QmdzQ25sN1g2cXFSR2FIRE5UMlBpVFJOSTEteXVza3pia2pqdjV2aU9uTUd6Q2NxSU8tMnE1MWlMb0NCYy1qNzdzT0VuR0psaWNQX2FUZU8weHZ0RXNWSHB6S3FmMFdBSUJvdlpNcHNkTmJtaXZEZmpHVlnSAfcBQVVfeXFMTmNNS1k4dnJRek4yOEJGRllvUnpycEh4QlZpMTNlQ3lpWWl1bi16NFlfTzJYeGxxRVlBWW42cXU1Z240eGpwdGpfYnlyWHcwdjhnenBxMEZOWXR4aFNxNTZZVmdxRXpXM1VKSXBsVU9pS3h4NkVtR2psNjlIMU52RlBlNEw1c0VVZkJ4UzFUTE1qcWxiLTFjdDhRYzVqallpU1g1R0Vyb09rWUV4dF9BX3llR2Y4Sl9SRUZWTVFDWDlraFYxTE5weHNMYy1XRWRpVjl4ZTVodzYwWUp5TElTODdoSlhaNVJISEl1SGVTeDlBbl9EdEcwMA?oc=5",
+      "published": "2026-12-14T10:27:22+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "e81db8183d8631679d",
+      "title": "Bybit Opens Abu Dhabi Office and Doubles Down on UAE Hiring and Licensing - Briefs Finance",
+      "headline": "Bybit Opens Abu Dhabi Office and Doubles Down on UAE Hiring and Licensing",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVXo3Wkl1TVFtWXhtU3FQb0xPMERoR2xUYVM4NklKMWlmLTdjQzREQW9FM3MyMUdQZUNJNjVZVXpwWjR4c2llMlZwMnV0OERTanFpWUZfVFFMSXFsMEpLSVVydXIzQ2V2T0VLMldsOC0zM3A1dTQ2Tk41WGU0Z0RQenJqd1d4bGlqaXhVUTR6NnI?oc=5",
+      "published": "2026-12-13T12:30:00+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "71c938d0aeae0be391",
+      "title": "Hiring a maid in the UAE through an agency? Rules employers should follow - Khaleej Times",
+      "headline": "Hiring a maid in the UAE through an agency? Rules employers should follow",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTkhKbnJxVXJsc1M3NEEzazJmOXBqbXFpLVl0VGV4bGUwczY3RE82VzJfak4weFRWZk5DaGZwWEYzWHRmTUJzeEF4SURUcXZaUGtQaVdEQzhOMlM0UzFUbXNZamtpQkV3bHJZMTEydXJXUjNycXJVRU05czJlWDloUi03M0hFV3JsWk44ekpsZ0jSAZgBQVVfeXFMTXZOYXhSdXJ4SExjYmhuZ1Bmczk2RFFiSzVIVHJaaW9GNVprUnVpZm9taURud3RJcEhYeHpMaDZBUlROQWw1U1B2TndXd3JIbEFqdzJZVjRWTE4xd3dhRmZ2a2RxbzVnRy00V1lhSzBhVjhjMGdMS0txVEVGdUNBR2p4MzdqU3JHTnd3UGR1WGs2NXVUdHdvQnc?oc=5",
+      "published": "2026-12-13T04:38:42+00:00",
+      "type": "unverified_news_signal"
+    },
     {
       "id": "fe32ad5fdc97869e6d",
       "title": "No recruitment fees allowed: UAE lists 9 rules for domestic worker agencies - Tuko News",
@@ -37,6 +61,14 @@
       "headline": "Aster DM Healthcare launches advanced robotic neuro-rehabilitation centre in Dubai",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORlozTnBoNUVGM0kxYVhYYmduSGpSTG5FbFRhWGV6YlRTbkI5S3dIUlBIMW1yWXNWaldFWTlBVk1vN3FOWFlKLW1jLS1wa2hiTTU2LUZmTDlvUV9tekJvNXR0TkZkbmZYdHVFb1l6UUdkb3BVeWk2S0s0THN4ZUVBVEE2Z1FvcDFaLXNnVjlPOF90WTJjcm9HZXBHajRQbW1wY2RwQWtpZU9lNE8zdlkxTU9BRVFJZnBkaTFkajY3UjNyenZHQUtj?oc=5",
       "published": "2026-12-11T07:55:46+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "f118f1dbc0ce70e766",
+      "title": "Kusum Pharmaceuticals invests AED 55 MILLION in Jafza to expand UAE pharmaceutical manufacturing - EU Reporter",
+      "headline": "Kusum Pharmaceuticals invests AED 55 MILLION in Jafza to expand UAE pharmaceutical manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQ1UyWFBYdjNRNEJYcUpVSU5TZVdpU210cDg0c2IxdURUWEFwWllHbnpVcHhoTFFkNjUwVlZJbENocjNNS3did1VMMXVsc1RfZjhMamZDYXREVm9mVGl2amVHTEdYc25pdkYyekdtX09pVDQ0c0dnMlpXR2Y1NV9jSlF2c18taGJvejdldGg2MmRDRWFfd2pjVVlZdG0wMnROTm1iTDBaT0diZzRZVzJfb3dicmRxNHFHUldGbUpiem9ZeXNTbi0ydjIxNFZyOE9EYkg0aHNGU2dURDlIcnNpRWR4YVM?oc=5",
+      "published": "2026-12-11T07:40:29+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -212,7 +244,15 @@
       "title": "Nestlé to invest another Dh50 million to expand chocolate production in Dubai - Gulf News",
       "headline": "Nestlé to invest another Dh50 million to expand chocolate production in Dubai",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc2ZpRnVpd1NuNGlHb0VGQXZwakZwdXBQN29Yd05UT0YtZkRoZTBGOXpSbVFDVDM1N1gtOTNoY1JNNURBMkFna2xudkFQU2NlcWhrdWNFSzhFcE8zSzkxV1pFajVLOVNyeE81TUlRLWVBWXI2dmgtSWZYMGpMWXNoTXZidkFxNkVWZUs4eC1tV29PUUtOd2p3a2o5bzlZbE1tNkZYTkp2SzVxazJySFREa2VtSm5CdXJ6dnVjeW5QWEdGTjdSN2RoUHBlc9IB3gFBVV95cUxNaVNZM1BVUDR5aHlTQmMxOVZtZ1N2TUFRS1dWX1pQVVpMYlZnYUFoQjI3bVJIVVVHTnVrM1ExVjJUa0xmSUduMFBPS0J4SlVBaDMzdUpBYWtIVXRJTS1ZMlNobkhubFltT3dHak5nU2VYZTJSTnFLa0h2Ny1ub1lxQUhIWnBDS2RlT0xRdUpTNElYVXY5OTBRaVVOQURrRHpmVjlibUx3c0hLLWktQ3BaUkJHQ0hOVHdpTFJ1a3RCZDJrS0dQaFNoN01DQ3hGRFl2TWp2NGtZb2U5U2VEd0E?oc=5",
-      "published": "2026-12-03T18:12:54+00:00",
+      "published": "2026-12-03T08:00:00+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "37e7b53ae36519683f",
+      "title": "Byd Uae Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs",
+      "headline": "Byd Uae Number of Employees 2026 | Employee Count & Headcount Data",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00YVM1a3M2aXB6d3BUbDR1SWlTYUVCSzJPTVZORUxQbVRnVFRRWmF2eURESEVCVEVRQ2szaTlaM3JPWjdEVmVjUFl5T3ZmYXdUbUdaMlNNb0M3NWZaQUl2cTliTWFsUQ?oc=5",
+      "published": "2026-12-03T08:00:00+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -264,22 +304,6 @@
       "type": "unverified_news_signal"
     },
     {
-      "id": "ac507163ede57cdbb8",
-      "title": "Ansar-VDP opens new overseas job opportunities for 100 members in Dubai - The Daily Tribunal",
-      "headline": "Ansar-VDP opens new overseas job opportunities for 100 members in Dubai",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcGtZYVhIM3pLMGRpa0ZuUDlrRno1cy11VDktcHItc2d2ZlVFckNMTDU3ZzVSZzNWakJXTVRXc2l6cnBDSDlRT3B5QjdnSTE4bkd1RGlrNnpsSHJGOE1HSHVNMU9QakxMeU5tM0d3eklZeFV6YjhmbGRLdkFKYjh2bGRKLXEteEd6WjFxRzF0cDVVenlObkZuSHd1cnNmSFB4WXNEbFV3?oc=5",
-      "published": "2026-11-25T12:44:37+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "5c548bf7f5727886f1",
-      "title": "UAE construction sector faces evolving hiring and retention challenges in 2027 - Construction Week Online",
-      "headline": "UAE construction sector faces evolving hiring and retention challenges in 2027",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWXQ2aVJ4SktpWEhCZ1NaRDVhYV84eG9DZHZ0UzVULU9FODhfUkFuX1A4X1lOUk45MllMMlc4cGJ1UW9DVm8wWU9hSklUX0doSGp5cGtabFZDcFRpVmQtSWFXc0FkM0c5ckF1T0JaenFTel85MzBpdHdBVDBpT1hTMkF1ZVJQVTFCY1ZlOF8xSkFOSF9HQVA3bndmaDBKempsVmFFODhuYlZpNEplZ05JcktQT3BVWnR4RkgteW5fNmlwaGQy?oc=5",
-      "published": "2026-11-25T12:05:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
       "id": "57a0aa909ed4ed877b",
       "title": "Dubai’s Sooner Raises $20M To Expand Homebuyer Financing Platform - Forbes Middle East",
       "headline": "Dubai’s Sooner Raises $20M To Expand Homebuyer Financing Platform",
@@ -293,6 +317,22 @@
       "headline": "Dubai-Based PrettyJobs Combines Video Resumes and AI to Rethink Recruitment While Keeping Humans in Charge",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNU2I5WGJRQzRubEJFMDFic3R4ZVB1TFltNDZkcHpMQ0VjRlJZbmgza01lZ0pNaEgxanJRMm04QUpmZDZ5a0lGcWJSWktuOHJRUUZ0RmxmdUY0cVBzVmFkM082NmhwNm9JWWZUOUJXaEt4NWQwcHh0MFdHR2pDaXFUZndGTEUtOEJGSTdsWkF3M3g0M2hZR05qVlJibjdFWHNKNDhLWlJ5dkp6ZGhseWNNQnltZC1Xb3VlSTN2a29qSnkyZzNBLWNoYm1ZTXJTWlpvQ2dXYkxxWmQwZ2pu?oc=5",
       "published": "2026-11-25T08:18:39+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "ac507163ede57cdbb8",
+      "title": "Ansar-VDP opens new overseas job opportunities for 100 members in Dubai - The Daily Tribunal",
+      "headline": "Ansar-VDP opens new overseas job opportunities for 100 members in Dubai",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcGtZYVhIM3pLMGRpa0ZuUDlrRno1cy11VDktcHItc2d2ZlVFckNMTDU3ZzVSZzNWakJXTVRXc2l6cnBDSDlRT3B5QjdnSTE4bkd1RGlrNnpsSHJGOE1HSHVNMU9QakxMeU5tM0d3eklZeFV6YjhmbGRLdkFKYjh2bGRKLXEteEd6WjFxRzF0cDVVenlObkZuSHd1cnNmSFB4WXNEbFV3?oc=5",
+      "published": "2026-11-25T08:00:00+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "5c548bf7f5727886f1",
+      "title": "UAE construction sector faces evolving hiring and retention challenges in 2027 - Construction Week Online",
+      "headline": "UAE construction sector faces evolving hiring and retention challenges in 2027",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWXQ2aVJ4SktpWEhCZ1NaRDVhYV84eG9DZHZ0UzVULU9FODhfUkFuX1A4X1lOUk45MllMMlc4cGJ1UW9DVm8wWU9hSklUX0doSGp5cGtabFZDcFRpVmQtSWFXc0FkM0c5ckF1T0JaenFTel85MzBpdHdBVDBpT1hTMkF1ZVJQVTFCY1ZlOF8xSkFOSF9HQVA3bndmaDBKempsVmFFODhuYlZpNEplZ05JcktQT3BVWnR4RkgteW5fNmlwaGQy?oc=5",
+      "published": "2026-11-25T08:00:00+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -341,46 +381,6 @@
       "headline": "Max Healthcare and Clemenceau Hospital Dubai partner to expand specialist care in UAE",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcTZWVEwyODgyUUhXOV8ydmhkNkN6bVRiNmZGNXhJNzUwRzIzM01mOEtqbEtqcUw2WWRBRHk5SXp3XzlzNThZeUJsMkpINFpqZjc5OF92ZDNYeTh4NzMzMmNuTFljSnhjNExXbi1XV1V2TVFVN3FaVVlmMWpBVkVvMnIzbm52UlFDTkxHNWJZM1poT3ZaNEpDLXFfbXN3Rmg0WVBKVnJPdDIzUDJKQlg4My1FSUxuYWxJU3RWZXBDQ0VVRmfSAcsBQVVfeXFMTWtya0pzbnlubGVJNVlDMlBpa2Y2Y0RWYmFvV3I4NlRUa3I2Wm5KT3ZJZjZwOVE2Nmx3V0kyekgwWTFXSjF4WUNnUUNLQ010c0JEZFdZLVdYVDdKVFdGNlRuV1hWYUF4UXlSS1dQMk55OGNodGVxZDIxM3c2djZGZTVjSWk2eUZKdnBjZlBtWko5NjdYQ0lKZUM3TUhTdVh6TGx1Vk8wMktYSnJWaGtsLWh5WEdneW1rN3h0MDh0YmNjTHdqYTZ3RUthbHM?oc=5",
       "published": "2026-11-24T07:26:24+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "2bc26befd024ef67b6",
-      "title": "Seers joins KOSDAQ 150 and expands in UAE as earnings falter - Chosunbiz",
-      "headline": "Seers joins KOSDAQ 150 and expands in UAE as earnings falter",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEVJUVhzczJDeF9uNUFSNHJYR1hUMDBqTU83bmJnUEc3a05iMERhS2RYZEZIR0ZvQ1Juci1vMzU0RXhoUC1iR3pIZ3J6clE0Ykt2YlZSeWtHTDhiOGJVQTNodHBDNXVkTXV6NkhadUxHUEZBN0JRb2syZDJGNHpLQ9IBlAFBVV95cUxOWXJJd3c1a3dmdjRIa24wZm5ZVnpNb0g4Tm5mXzlEa3JMWnpKTWVhQ09TSkhtcGlyT1dhOXJUWWVzc292MkV3eExIY3hmVmdkaVFSNXp4cVFEYTdxUVBta1lFbF9YMk9oRXg2NncxT01hN3UwRE45QXlTSVZYYll1OUVWX0NDU2VUTjVfS1V1dnZrYlRx?oc=5",
-      "published": "2026-11-23T21:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "989dd911a1c3a38682",
-      "title": "The Hoxton to open its first Abu Dhabi hotel and debut branded residences - Hotelier Middle East",
-      "headline": "The Hoxton to open its first Abu Dhabi hotel and debut branded residences",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOUx6QXpzanFPYW9OLTU2UTZPTERlUVVQS2RFQWtoN0I4WHlRQlZKdmh2MmRha3dHWHdQWUloMlVub1RsNGpCOU1VZElpbGxWZk5yUzdzQlVveHctaWIwZmplOVJVU2F4NXZIWlVWM1lEMV92YmdOVW9yTTdDR1NfZ0NXMk9yMElZZnUyTGxaMjlJTG51VW5vZDR4aE9OVWlIekdtX1c0elZvWjF0TU4zMzBIcw?oc=5",
-      "published": "2026-11-23T13:20:41+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "c694ba7930627a595a",
-      "title": "VP Yadav urges UAE to expand skilled jobs, flights; Amb Al Shamsi reaffirms support - radionepalonline.com",
-      "headline": "VP Yadav urges UAE to expand skilled jobs, flights; Amb Al Shamsi reaffirms support",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcG8wMU13Zld2SWVjTTA4WnpOdG9NMWV1UkFEQTlLVlJFTlA2NE9weWVsYmNKZEswYVlrMDNwNmExWm1tLXFhdnpLaHZpVzVfUzcyQ2YzU3lXU1dPVFFkTnp6SWY?oc=5",
-      "published": "2026-11-23T11:43:51+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "8761f3121f6b6e2719",
-      "title": "Dubai’s work-from-park initiative to expand to other parks following successful pilot - Khaleej Times",
-      "headline": "Dubai’s work-from-park initiative to expand to other parks following successful pilot",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOczBTamxlMldPbEdReG8yQTNwU1ZwaWtjWnlDYVZhempzbmtIeVVIYUVVeHppOEJxcTIxTEFrMnhudHlJem5HS01ZdWp2bjA3clN1NUpXWUVRSG0zX2ZpdEx2ZWdOdDNYVldrc3Y0dGlsaUkwaFhkaXJVU0FmQTdaS0Q0NUhEVHBvYlpja0gtTWNZSXE1dDhuTXF1MkhsdWVNRGIxcnRyOERycHd0OGlOeFc4VHdiN2ZxWUR3eHVHdXTSAcABQVVfeXFMTnMwU2psZTJXT2xHUXhvMkEzcFNWcGlrY1p5Q2FWYXpqc25rSHlVSGFFVXh6aThCcXEyMUxBazJ4bnR5SXpuR0tNWXVqdm4wN3JTdTVKV1lFUUhtM19maXRMdmVnTnQzWFZXa3N2NHRpbGlJMGhYZGlyVVNBZkE3WktENDVIRFRwb2JaY2tILU1jWUlxNXQ4bk1xdTJIbHVlTURiMXJ0cjhEcnB3dDhpTnhXOFR3YjdmcVlEd3h1R3V0?oc=5",
-      "published": "2026-11-23T09:48:03+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "f7079a038289d9b904",
-      "title": "Expand North Star 2026 to bring global AI startups, investors to Dubai in December - Gulf Business",
-      "headline": "Expand North Star 2026 to bring global AI startups, investors to Dubai in December",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON09PY2VTcjN4OFBzaGVzdWR6cUVxYVhPQXhDbmZOMUdoYXJlLXItRHZoUUktUnotUFJKU0hOQ2tsMlFzMmczYThFUGJpMTZRTXJNa1l3c3MwNXlrNF9JN2dZdTdPWWNPMWlOX0dtNVFLSFVid19BeG5nbks2MXV2X29aSVdHa1dwVW05cjU4N2dtYmxWNEZmaTRBcE5pRVoya3l0c2c1SGJzNE9DMl93NG5xa0R6U1BOaS1z?oc=5",
-      "published": "2026-11-22T19:32:48+00:00",
       "type": "unverified_news_signal"
     }
   ],
