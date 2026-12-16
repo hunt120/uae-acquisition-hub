@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T22:35:41.339169+00:00",
+  "updated_at": "2026-12-16T01:08:51.519756+00:00",
   "feed_successes": 21,
   "daily_target": 40,
   "method": "Gemini headline-only extraction, exact company-name evidence check; all leads unverified",
@@ -7,6 +7,22 @@
   "ai_batches": 2,
   "ai_errors": 0,
   "signals": [
+    {
+      "id": "b1c6e2893a2728fb51",
+      "title": "KSh 42m pay: Dubai's Emirates Airline announces vacancies, lists requirements - Tuko News",
+      "headline": "KSh 42m pay: Dubai's Emirates Airline announces vacancies, lists requirements",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUkRVb2xoRjRQRkJ0OGlGb2lJakJKRVhuV0l5TXdQNHE3eWhReWZadGVJQUpxZVRZWW1VZWJQZldFeGZNVkc1UEhkMGN1Mm9abnd1dXN5UThJTHZpR2dfdjR2dlgwenNhSUpLZ2llSll0VDhwdjRyaUpfM3JaWU1TUjhqd3U0V3g0REUtSWdrQV81ejE5eXpzcjgySDFZM1pJMmFnOHVKOVFDZEZYdVdFRVVBcmJ6WmZWUzJjUk4tOWV2NDRodU9TTHB1MjB2QQ?oc=5",
+      "published": "2026-12-15T09:59:00+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "4c53601731ec1b1366",
+      "title": "Emirates is hiring in Dubai: Salaries, benefits and where to meet recruiters in 2027 - Gulf News",
+      "headline": "Emirates is hiring in Dubai: Salaries, benefits and where to meet recruiters in 2027",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVDVwVTJLY2k0c1dvUjRKclZfSEoxZTQxbl9WeGJzMjhfaGttQzdFcWZIcERJSHF1a0l0UG1ITjVHT2M1MjJFdlh1YXZnOGdVT29fQnNGTHBMQ09nRm4xRTQ2aE0yaDN4cUJxR2JleWw1Mzg1TXRLZS1zeGVkM1d2ZnN1UTFiVzg3RDVDeVBkWDBOVjlwZGo3RXAtZ3FzUXN6Z2U2WTMweUdXLXF3RDZBS2dGaGlKSjN2SlFYUnRaLXVYSk9HUG5kWkJLc2RDeDdNdVJvWGZXd9IB6gFBVV95cUxNdnMyZjdCNEV4azl5X0JFNTdsNGFfa2liZ2lzWm0xU090WDFEMVlPVHF2cXMwUzQ4eDdCY21KNURLVm1pdXMwRk5Tb2M2a1RKa3UxZHNncUlrYmJHT1VRZUJUbzlpSGRYX2NDN1NFZ0wyN04za1hvYTN5MTNwNmZZRlZ3TmVOVHlwLXVfREFtYmtWTEJBTXlnZmYxcDF6LVVpYmJmeHM2YkltVEhueHk3TmEzT1Vfa0dBcloxcTBWQTh6cVM3NFE2eFFFcUVZUjJSZ1gxMlkyVGlSRTczQVE5YmJpQUtybkJ0Qnc?oc=5",
+      "published": "2026-12-15T02:00:00+00:00",
+      "type": "unverified_news_signal"
+    },
     {
       "id": "1d3aecd88096c5462d",
       "title": "Emirates plans new residential community for employees near Dubai’s Al Maktoum International Airport - Gulf News",
@@ -349,38 +365,6 @@
       "headline": "7 out of 10 UAE employees seek new jobs as only 4 out of 10 firms plan pay rises in 2027",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTHlIZHNrcUNxa3JSYTFpOEotTE5YTHp6NkFfakw4eVpHbkJ1ZTRFLURxQ19SN1Q4MXJxRE53b3lzTFhybHlrUlBQSVVwMENCdHlJZm4tZFp1WFBaM3JEcDlCLWlDY3lqeTZuekgzbFE3WVA1RWp2cjN0R213dDJNV0N6M2tzMnpINkw1aE9LRmVRekctYi1JS21kQldLNXBJNkcxMmpOZDBNZzNDSld2dUxSNFpMUDZOUDVCTzlncklUek5J0gHMAUFVX3lxTE85RHpMM1pwYklLeHp6TEVsbWRNdDF3bF9vbEtPdjlScWxoeHV0LURGbS03ZmJHckVLcGdJaVpnbjUybURySU1DcHRzbjlzV3RaUVljRXYxMG4zd09wekJqb2lIQUZGVTRIcFE3NTE5eDJQaG9tbDdLSHFITUEwZGx4eWJZLWZQQXhVQ1F4WV9Gb2JHZU5SRERZcU5hS2tmNEN4eE1HS2FTY0M3aW5ra0ZLZWYzWkNDaVhjT1pUX3p4VDAwNFViYVBxWGxjdQ?oc=5",
       "published": "2026-11-25T07:10:25+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "65afdf6b0a42f487fc",
-      "title": "UAE Announces Multiple Job Vacancies in Different Fields - Bloom Pakistan",
-      "headline": "UAE Announces Multiple Job Vacancies in Different Fields",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWFpHX25DZEJiaWtkSEdjN0lMOVg5aktwY242enBnVkpZQTU2Q3YtcTk0OXQzaFh6ZHVWa1lKekJkSXMwc1NkY05vMzhyVjhMWW5RQXgzeHY1bEkwV3UxTm5DTlRkUV90NHVGYW1waFB6LW9YckY3bnhubWtCbFVGbHBFWUNFRjRXZTNv?oc=5",
-      "published": "2026-11-24T18:38:13+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "914e112d77235581d3",
-      "title": "Dubai’s $35 Billion Al Maktoum Airport Expansion Advances with 100,000 Workers on Site - https://megaproject.com/",
-      "headline": "Dubai’s $35 Billion Al Maktoum Airport Expansion Advances with 100,000 Workers on Site",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQnlyUHB5bWRQNG1EUVRibjYwR2REdU0yY0w3ZU5HMDVvcFcyXzRKendhVFJBanRmWFJIQ3YyYVdQWWlaV1VaSmxqV3FmSVh1Y0R4V3pHbzBTYU8yUk5ONGZwTEhrY0hqWVJoc1l2RGdxWjZfX2huOGxneS15MEVLZnB4WjlsOXpUcFU4alI5ZW1jelV2NDRqbDlvMTFHRkh1QnY3LXFHTXliZ0NsNUdoWTNtRkZkbHdUSVdmUw?oc=5",
-      "published": "2026-11-24T14:22:43+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "748cc6d0a564b25c2d",
-      "title": "Emirates Group Launches Major Crew and Pilot Recruitment - Wisevoter",
-      "headline": "Emirates Group Launches Major Crew and Pilot Recruitment",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRm1QVjZ5TGtUcFRDU3JrQUlfaDBYSG4wQTRyRWdLdHk0ZDFjWnVGQWpZVXVhZHgyTGtycVVRRU1CUDl4aENxVzgxWjlKR2U1VUZaeThVU2Z3WWprTU5WdWVYZ2VIN0RGWEtyMFFnYVpDaURoZEY4YjBfbzFSbFQ1QzJVWjJQemF3dkE?oc=5",
-      "published": "2026-11-24T07:56:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "f0c248fc7d58d135f2",
-      "title": "Max Healthcare and Clemenceau Hospital Dubai partner to expand specialist care in UAE - Khaleej Times",
-      "headline": "Max Healthcare and Clemenceau Hospital Dubai partner to expand specialist care in UAE",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcTZWVEwyODgyUUhXOV8ydmhkNkN6bVRiNmZGNXhJNzUwRzIzM01mOEtqbEtqcUw2WWRBRHk5SXp3XzlzNThZeUJsMkpINFpqZjc5OF92ZDNYeTh4NzMzMmNuTFljSnhjNExXbi1XV1V2TVFVN3FaVVlmMWpBVkVvMnIzbm52UlFDTkxHNWJZM1poT3ZaNEpDLXFfbXN3Rmg0WVBKVnJPdDIzUDJKQlg4My1FSUxuYWxJU3RWZXBDQ0VVRmfSAcsBQVVfeXFMTWtya0pzbnlubGVJNVlDMlBpa2Y2Y0RWYmFvV3I4NlRUa3I2Wm5KT3ZJZjZwOVE2Nmx3V0kyekgwWTFXSjF4WUNnUUNLQ010c0JEZFdZLVdYVDdKVFdGNlRuV1hWYUF4UXlSS1dQMk55OGNodGVxZDIxM3c2djZGZTVjSWk2eUZKdnBjZlBtWko5NjdYQ0lKZUM3TUhTdVh6TGx1Vk8wMktYSnJWaGtsLWh5WEdneW1rN3h0MDh0YmNjTHdqYTZ3RUthbHM?oc=5",
-      "published": "2026-11-24T07:26:24+00:00",
       "type": "unverified_news_signal"
     }
   ],
