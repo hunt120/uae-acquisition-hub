@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:57:37.891378+00:00",
+  "updated_at": "2026-12-17T11:39:47.720745+00:00",
   "feed_successes": 21,
   "daily_target": 40,
   "method": "Gemini headline-only extraction, exact company-name evidence check; all leads unverified",
@@ -7,6 +7,22 @@
   "ai_batches": 2,
   "ai_errors": 0,
   "signals": [
+    {
+      "id": "c6986723d16f17a65d",
+      "title": "UOS, Dubai Investments open career doors for Emirati students - Sharjah24",
+      "headline": "UOS, Dubai Investments open career doors for Emirati students",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kSUpBNEFqMFhmSmNkcWkwUW12LWNrbHhOOE9DU1VpQ0xQNjVFdjB3WVhWbGd2c2JRNEE5ZXdwR1JCUUdQZlU2eEIzRW1VaDMzclEtaGVFdFQ1VlE?oc=5",
+      "published": "2026-12-17T08:42:10+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "a7616e82882f2db52f",
+      "title": "Time Homes Real Estate Opens New JVC Office and Plans UK Launch to Connect Investors with UAE Property - www.newswire.com",
+      "headline": "Time Homes Real Estate Opens New JVC Office and Plans UK Launch to Connect Investors with UAE Property",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN0dob3lLLUd2MXNnM3E3SEJHQTVKSGJpcnFHN2dmTldvdWZ3eW5ZSGI1eFlmc0lvdTJjRV9PMkd6Y3Bkb0Nsek5qMm9vUUF3TURXeUpGTjZMNlNMNENWVG0zd2NwdnQ5WlJxSHZrdXVKWk1SaXNSN2NaY2lYRzB4SnYyT1l5TDN5WXgzU0RKM19yUmZQMElIc2F1endxVlN1QkRmTXZxd0p4c2IzUVZSaUt6MlFsOWk0QnBZUFRQcE9kamx6V1RMNTdoemlvTXA5YUd4Y3k1LW0tSW1KaWt4TGJMUjU?oc=5",
+      "published": "2026-12-17T08:20:00+00:00",
+      "type": "unverified_news_signal"
+    },
     {
       "id": "b1c6e2893a2728fb51",
       "title": "KSh 42m pay: Dubai's Emirates Airline announces vacancies, lists requirements - Tuko News",
@@ -200,22 +216,6 @@
       "type": "unverified_news_signal"
     },
     {
-      "id": "cbceba7daa16f09996",
-      "title": "Emaar freezes staff replacements as AI transforms operations, says Alabbar - Construction Week Online",
-      "headline": "Emaar freezes staff replacements as AI transforms operations, says Alabbar",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR20zNXNQM0FURlQzanpzMUFRSWpqSXpQWFkwcm8zMmoxc1ozcmJkVmVFSm84Q29NVDczNlRKVlFiRzRsbU96VGJSSW8yTGVWWmluU20xS1NoWWpxQVdqdXdneXgtdEc4UnA3ckJUT0VzNVVTdWI0SlZsTk5TZFlxXzU2VFdXZW1oQkxpZlpyc3d5S0Rvek9LMDFCVk1la083eHJ3aDVKNjZUR3VJZDN0TERUM0NNVUJq?oc=5",
-      "published": "2026-12-07T12:41:34+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "d72a091cf10da00147",
-      "title": "Emaar Staff Who Leave Won't Be Replaced as AI Agents Run 45-Minute Job Interviews - Metaintro",
-      "headline": "Emaar Staff Who Leave Won't Be Replaced as AI Agents Run 45-Minute Job Interviews",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWDVyV2dwUFBnLVNPZkdSWXNDSzhSTl9OQXdVcXBDRlRWTkNpRWtrd1ZCNzhVYnhVVlhSYjJHczAyMjlxNEd2N1FlRURtT2pGRi03dlBZbG50ZzFDU1huZ3lySWRQVldNTnNxSHZfSWtmX3RPTmZqTTdjNml6N2pTZHp0YkE2aG1vRTQ5aThoSXh6VGZxNU4xQnJqUDZGQXM?oc=5",
-      "published": "2026-12-07T12:39:57+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
       "id": "02d403070c627e1bbb",
       "title": "UAE's Non-Oil Private Sector Expands In November, Dubai PMI Eases - Forbes Middle East",
       "headline": "UAE's Non-Oil Private Sector Expands In November, Dubai PMI Eases",
@@ -224,11 +224,27 @@
       "type": "unverified_news_signal"
     },
     {
+      "id": "cbceba7daa16f09996",
+      "title": "Emaar freezes staff replacements as AI transforms operations, says Alabbar - Construction Week Online",
+      "headline": "Emaar freezes staff replacements as AI transforms operations, says Alabbar",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR20zNXNQM0FURlQzanpzMUFRSWpqSXpQWFkwcm8zMmoxc1ozcmJkVmVFSm84Q29NVDczNlRKVlFiRzRsbU96VGJSSW8yTGVWWmluU20xS1NoWWpxQVdqdXdneXgtdEc4UnA3ckJUT0VzNVVTdWI0SlZsTk5TZFlxXzU2VFdXZW1oQkxpZlpyc3d5S0Rvek9LMDFCVk1la083eHJ3aDVKNjZUR3VJZDN0TERUM0NNVUJq?oc=5",
+      "published": "2026-12-07T08:00:00+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "d72a091cf10da00147",
+      "title": "Emaar Staff Who Leave Won't Be Replaced as AI Agents Run 45-Minute Job Interviews - Metaintro",
+      "headline": "Emaar Staff Who Leave Won't Be Replaced as AI Agents Run 45-Minute Job Interviews",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWDVyV2dwUFBnLVNPZkdSWXNDSzhSTl9OQXdVcXBDRlRWTkNpRWtrd1ZCNzhVYnhVVlhSYjJHczAyMjlxNEd2N1FlRURtT2pGRi03dlBZbG50ZzFDU1huZ3lySWRQVldNTnNxSHZfSWtmX3RPTmZqTTdjNml6N2pTZHp0YkE2aG1vRTQ5aThoSXh6VGZxNU4xQnJqUDZGQXM?oc=5",
+      "published": "2026-12-07T08:00:00+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
       "id": "22790e91f1b9b3ce70",
       "title": "UAE jobs: AI vacancies surge 86% as overall job advertisements fall 10% - Arabian Business",
       "headline": "UAE jobs: AI vacancies surge 86% as overall job advertisements fall 10%",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY2xZU29MM0phSnhiUWxzYUtfb0k2TVVuUThudWhDcWxTdzRzNEVWSlg1VWkyR2tyQ1ZmRzF6U2NFOFdraUdNbWhGdTg1ZEJCNU13MVdzcXBTQlYya1ZuOHVmU1FESm1abTBUT3pQdjNIWFhEVmlFTkN5aDdWdHoxbHJKY1otQ3Q3LVJmUkkzZ3NIY3JMSDVpaDFKLVZEbDBJZGY2b0xKamwzTHl1RXc?oc=5",
-      "published": "2026-12-06T06:00:00+00:00",
+      "published": "2026-12-06T08:00:00+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -236,7 +252,7 @@
       "title": "Jobs in RAK’s Free Zone: Where to Look and How Hiring Works - WOW-RAK",
       "headline": "Jobs in RAK’s Free Zone: Where to Look and How Hiring Works",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTR05tbWdiSDJnbmhUa1hhM2lLZFowdTBsYkdacjhnTHltbVJrakRYVEJzZlM3eWF2Y3hpMjRVN2dXdHpIMFhVWWVYVW9jVHVF?oc=5",
-      "published": "2026-12-06T02:57:56+00:00",
+      "published": "2026-12-06T08:00:00+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -252,7 +268,7 @@
       "title": "UBL Now Hiring a Head of Operational Risk After UAE Disaster - ProPakistani",
       "headline": "UBL Now Hiring a Head of Operational Risk After UAE Disaster",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNVBlWHBIM3FOODY3UVI5RTQ5ajI4a0pMS2xJaEpoZ19oaDkyMWVEZzVKZzJBTmp6NzBCSDJtSElmdWhHYl93bXFQME10Nk0xZzJ3OEdUYXVKUnZyMmxZRGlfcEdTaFBabmZQUDRPNjNuU29Mb2VidVhDSVo0b3lseUQxdHF1NlM3TmtGbWpaTVB3YzNHallrOFpzY0XSAaIBQVVfeXFMT1FBVkNwb1FuZG5uVEdENEpraHZoSlJ5aS1PbXBYcWlLR0lfTXhKSDhzTHdPYU84aHU3Y0tWNFRRWTdtQV9TUEg4MEdjU2N1UWhSNnBUSG40ZzRFSVEzY3ktbEVtekNsWnltTFBLZE1zbTljVlJWSnFyQVdnYjdJWW5Ib0s1emFSWFoyWjlHUmFEcTVJTDJmcHRvTEVWYUQwOEJ3?oc=5",
-      "published": "2026-12-04T08:59:29+00:00",
+      "published": "2026-12-04T08:00:00+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -301,14 +317,6 @@
       "headline": "UAE: Wynn Al Marjan Island draws 280,000 job applicants as September 2027 opening nears",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZkQ2MlptNjRldTFrVDkyTUJleTJISkJXSlQ0OVJONjNrd0tMZEhWeFpLckdVNk52UkJoSHJIZzRiVGU1VFhfTnk1ZkJiRDB4TlFGbU5tTGFBTlRWWW1BZ3RET24zNHJEVjVXMkduQUQ0eVBhN3g0djYzMEFlSTJpUzlTRXFMUkViY2JxUjFZV19uRHFJZmFxR0xWdkN1Mm9mOWU1dWxwQm9fMXh6WG1QU195UWR6UGJoVG1MZkRkMEJhMkw3X0Rkanozdk9ncVRZ0gHjAUFVX3lxTFBXMWoxYllLLXc5bElmaWVBdzNtd3kxZjVCSFd2UkhEOWJTMnFVY25VQmJPSzNpbEtsdDU0bHNJMnl0R2lyLV9PWm5nSVU5WEtVb1lDRlNwNE5McVVpV0h6TWNaUkM0bkxfYlA0OXFMa3Utb1pVZzZFU1IxMDc3NmRfeWdOSWtJNVdhOVo3YWs2SExNUUVRV0ZuSGtCYXFXdDlkZW9KdnEtMVZ6TjJwWkRXazdCOUVpRGFtTFVmN0l2WUJjRDJnZjN0NGprUFR3akZpUHdvMDRpejNaMEhvQWt1TWs4?oc=5",
       "published": "2026-11-27T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "07b88f99a989d3f9b6",
-      "title": "Ansar-VDP opens new horizons in skilled manpower export to Dubai - https://dailyasianage.com/",
-      "headline": "Ansar-VDP opens new horizons in skilled manpower export to Dubai",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZDFlZjVjdWVMNjVrSVhIMHJNVS16Vkp6c1Q2T3JRaVNIcC1wWTV0UEg3YUFGWGl1UHFxUE5jeDFNNFdhRWF2TUdXLThoeFdfbmVNa0Ntb0EtMndVbDZaaDhRXzdCN244TnI5Y0FUc3A5MWlBMUNyUmFNcTloSHhIZFNkTHd2T3dMUnR4NWVpLXpyX1FKUGVlTWJuYTlEM053ckR5Mw?oc=5",
-      "published": "2026-11-25T22:57:25+00:00",
       "type": "unverified_news_signal"
     }
   ],
