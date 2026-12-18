@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:39:47.720745+00:00",
+  "updated_at": "2026-12-18T11:17:13.473527+00:00",
   "feed_successes": 21,
   "daily_target": 40,
   "method": "Gemini headline-only extraction, exact company-name evidence check; all leads unverified",
@@ -7,6 +7,22 @@
   "ai_batches": 2,
   "ai_errors": 0,
   "signals": [
+    {
+      "id": "f6d0665a1c93b888a9",
+      "title": "Bitget Secures Full Dubai VARA License, Targets MENA Expansion - Coin Edition",
+      "headline": "Bitget Secures Full Dubai VARA License, Targets MENA Expansion",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZEFSTkVfMW00dk43ZG5CVExlai1XNzRsNTNXZlBEdUU4YlVMU1JyOElvNm8zRVp3TE1uV3A3QTRZbHJNLTJWSzUtM00tT3VlZlpoZ0k4d0U5Z20taVAyMTRYV21VeGl6TkNoZjZxMVQ1LTFmMnF3M3VZcXdMaEJnMkFBZWpTTkZPMERaNG5jSQ?oc=5",
+      "published": "2026-12-18T10:16:54+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "9888f9a95eae69c420",
+      "title": "Octane Rent Expands in Dubai With a New Branch Near Dubai International Airport - Business Insider",
+      "headline": "Octane Rent Expands in Dubai With a New Branch Near Dubai International Airport",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVVYyMkY4bDFxRlhSUkxjMlpHQXk0cTc3cU9kcENhQmZGVGI2Umx6Smtub1NUSnFGd2dPSW5PaEYwbVRMOWgzSEN1Tk1kelVQNm9hdlcxRGJGMEZSc3g0S3JyaElvRUFxakJZOWFuNjNITWxhbGhmZDFfaUVVbVJsT251MF9iWXROM2NKRHlMUzFTTFhIejJuRzN4VVI5Q3c4SERxeU1iSjlXMlRJWXJLMmlPSUVKeXgtRlBKcUV4dGM0MllkMDA2OWdLWmZDU3pKblRR?oc=5",
+      "published": "2026-12-17T12:17:00+00:00",
+      "type": "unverified_news_signal"
+    },
     {
       "id": "c6986723d16f17a65d",
       "title": "UOS, Dubai Investments open career doors for Emirati students - Sharjah24",
@@ -17,7 +33,7 @@
     },
     {
       "id": "a7616e82882f2db52f",
-      "title": "Time Homes Real Estate Opens New JVC Office and Plans UK Launch to Connect Investors with UAE Property - www.newswire.com",
+      "title": "Time Homes Real Estate Opens New JVC Office and Plans UK Launch to Connect Investors with UAE Property - Newswire",
       "headline": "Time Homes Real Estate Opens New JVC Office and Plans UK Launch to Connect Investors with UAE Property",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN0dob3lLLUd2MXNnM3E3SEJHQTVKSGJpcnFHN2dmTldvdWZ3eW5ZSGI1eFlmc0lvdTJjRV9PMkd6Y3Bkb0Nsek5qMm9vUUF3TURXeUpGTjZMNlNMNENWVG0zd2NwdnQ5WlJxSHZrdXVKWk1SaXNSN2NaY2lYRzB4SnYyT1l5TDN5WXgzU0RKM19yUmZQMElIc2F1endxVlN1QkRmTXZxd0p4c2IzUVZSaUt6MlFsOWk0QnBZUFRQcE9kamx6V1RMNTdoemlvTXA5YUd4Y3k1LW0tSW1KaWt4TGJMUjU?oc=5",
       "published": "2026-12-17T08:20:00+00:00",
@@ -61,6 +77,14 @@
       "headline": "Hiring a maid in the UAE through an agency? Rules employers should follow",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTkhKbnJxVXJsc1M3NEEzazJmOXBqbXFpLVl0VGV4bGUwczY3RE82VzJfak4weFRWZk5DaGZwWEYzWHRmTUJzeEF4SURUcXZaUGtQaVdEQzhOMlM0UzFUbXNZamtpQkV3bHJZMTEydXJXUjNycXJVRU05czJlWDloUi03M0hFV3JsWk44ekpsZ0jSAZgBQVVfeXFMTXZOYXhSdXJ4SExjYmhuZ1Bmczk2RFFiSzVIVHJaaW9GNVprUnVpZm9taURud3RJcEhYeHpMaDZBUlROQWw1U1B2TndXd3JIbEFqdzJZVjRWTE4xd3dhRmZ2a2RxbzVnRy00V1lhSzBhVjhjMGdMS0txVEVGdUNBR2p4MzdqU3JHTnd3UGR1WGs2NXVUdHdvQnc?oc=5",
       "published": "2026-12-13T04:38:42+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "dfa1e7e390b45f2577",
+      "title": "30 exciting new restaurants opening in Dubai in 2027 - Time Out Dubai",
+      "headline": "30 exciting new restaurants opening in Dubai in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSjBDcFQwUUZHVXlBSkh2SDhiRTByb285V1RGNUxVTjNtZnA2dVVfYk96Z1Vsa0xJU0czSmRsX2NXYWZqZDRiU0FwWlhvejQ0RXFvanBabm9ZV1pwUzJKUWt2b0NGNEl5UGxTdmRDb2ZldVVMZFZodklBM3RmWF9nR2NR?oc=5",
+      "published": "2026-12-12T20:05:27+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -301,22 +325,6 @@
       "headline": "Emiratisation Recruitment Agency in Dubai: How to Hire Emiratis Without the Last-Minute Rush",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOamx6eTJTU0tuc1pRTFZZUWtjQzFFaTV2T1ZVRjdickJWZjhDUVd2SjVycW1QWU5ZODRrSEhESmwwTU9KZDdxY3J0dnctWUhHRUhxTjJDN0dfMkhxNnJaZTAzTkZKTVV4T1ZqMlc4dGFZX1Bzbm9kVndUc2RwQjIzYkxJemRfUXRZZHZlWGVERVVOYmlw?oc=5",
       "published": "2026-11-30T09:06:24+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "42be2179937da460f3",
-      "title": "Dubai's Next Infrastructure Expansion - Business News This Week",
-      "headline": "Dubai's Next Infrastructure Expansion",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdC1vRjVXLVYzZFBMNWFoNk5MUURWeEM2OF9ISGRNMHpsTmlPa0diNHpXTlNOTE5KU2I1RkFDNU9QSlVLQm1JN0VkQXFEWF9IWnlGMWVJZU96czdQMm51S0NxS1RQd1JqQzI4amRZZmktTmZuLU1pY2xXZ0FnMnNORVlJZENPRmJQMk5WVDlkM0p6cENDcGkwTzRUc1ZYQnNtWlozaFVKRmR1QnVOdkZZMHBQZnA5TWJURm5ZLS12MS0xVEFSYVNVQjFqMVhxcVQzempWTi1zY0kwdzFBWms1cEVLMG43a0ZTX2JIQTk0Q0tDRWNCVG50ckxn?oc=5",
-      "published": "2026-11-27T09:44:08+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "88b3817a1b8a481041",
-      "title": "UAE: Wynn Al Marjan Island draws 280,000 job applicants as September 2027 opening nears - Gulf News",
-      "headline": "UAE: Wynn Al Marjan Island draws 280,000 job applicants as September 2027 opening nears",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZkQ2MlptNjRldTFrVDkyTUJleTJISkJXSlQ0OVJONjNrd0tMZEhWeFpLckdVNk52UkJoSHJIZzRiVGU1VFhfTnk1ZkJiRDB4TlFGbU5tTGFBTlRWWW1BZ3RET24zNHJEVjVXMkduQUQ0eVBhN3g0djYzMEFlSTJpUzlTRXFMUkViY2JxUjFZV19uRHFJZmFxR0xWdkN1Mm9mOWU1dWxwQm9fMXh6WG1QU195UWR6UGJoVG1MZkRkMEJhMkw3X0Rkanozdk9ncVRZ0gHjAUFVX3lxTFBXMWoxYllLLXc5bElmaWVBdzNtd3kxZjVCSFd2UkhEOWJTMnFVY25VQmJPSzNpbEtsdDU0bHNJMnl0R2lyLV9PWm5nSVU5WEtVb1lDRlNwNE5McVVpV0h6TWNaUkM0bkxfYlA0OXFMa3Utb1pVZzZFU1IxMDc3NmRfeWdOSWtJNVdhOVo3YWs2SExNUUVRV0ZuSGtCYXFXdDlkZW9KdnEtMVZ6TjJwWkRXazdCOUVpRGFtTFVmN0l2WUJjRDJnZjN0NGprUFR3akZpUHdvMDRpejNaMEhvQWt1TWs4?oc=5",
-      "published": "2026-11-27T08:00:00+00:00",
       "type": "unverified_news_signal"
     }
   ],
