@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:17:13.473527+00:00",
+  "updated_at": "2026-12-21T12:57:30.082945+00:00",
   "feed_successes": 21,
   "daily_target": 40,
   "method": "Gemini headline-only extraction, exact company-name evidence check; all leads unverified",
@@ -7,6 +7,54 @@
   "ai_batches": 2,
   "ai_errors": 0,
   "signals": [
+    {
+      "id": "50d20158c0b9e72c69",
+      "title": "Moving to the UAE? Now open your account before you get here - Gulf News",
+      "headline": "Moving to the UAE? Now open your account before you get here",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdnRBeHl6YlhKdjQ2MG1vdTZsb2RaZ3g5cDlOQXRIS0VTZmQ3RzBqOUtnMnprQmM1cWI1RDlkR2g2eUo5UXRuUnNhTlNHYU8xSW9pRnM0U1ZKLTdFUHFRY3JLZHAxc2hIaGUzVUJ4LW9MY2J3ajJySHVPUWYwR0JFM1ZLcXpVVWkwa3ZvRWVROExRMzRsaXd2dWQzcTdlSzRTbEg3RG5RbG1PUTh4SHfSAcABQVVfeXFMTjRIS2FVV080ZFlQaERiQTFibnJ3MUowYmtfVkRsTWl2NkZodjE1SHFHVmUyczhaRTR2YUdJVndKY0VpX1Q0VzRmNmlCdkdYRzdjNXc3b0lFcF92b21WWF91TlRpR1pQbWJXbWVrOXBnNTRhVThIYkdMSHlMQVFhRHVJbExIUnR6TUtzSjVmY0M0cEw0b0c0bmlGV2pwRExIV296U3g1WVFoV3pGc0I1MTVTbHJsNVBoYzJ2aXhSQjNx?oc=5",
+      "published": "2026-12-21T12:22:08+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "e26f6aa7edc50f549a",
+      "title": "From chocolates to careers: Dubai initiative opens doors for people with autism - Emirates 24|7",
+      "headline": "From chocolates to careers: Dubai initiative opens doors for people with autism",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMzU5MmQ3RU9qcU01TDVoT053Ung4X3dRTVdpNjAtckpTOEdNbDg0RjZtV0dra1p2cmxTSHVyVlZvUWlYX1ZrY1dvOV9iU2ZaTU5CODRuQ0RXa0h0MTltYk1DTGtoX084OW1tM0VadFRYOHU2aV96X2ZuMFNURmZjeDlWOW1KVGVTLTdHWkMyaTZ3UERES3RWclIzUFBqaDNydmFWVWUxS1BRV2xRUllyVk5BTFpEd9IB0AFBVV95cUxQcVNWWmxzN0pyWEtvcUNtSmVBZ2RET001MzJSX01SZFR2dUk0N0FrOHBac0Q5S0VuNmY1aXA0LVJmZjZYdXRkMTUxWUFybndIX3AyM1M1dDdoa0tyU3JWbXptaGFJVGk3aFU0RGhTaklycVBLeXZKUnpXSUNXX1lyTXNHaU1Bdi13S0p2MzhBZWZmX3BsUnJ5Vk5zUE1aUWpDQXh3T3VXTF9JM0R5bHdtZ18tRDhNU2c1eEJGa3labmRHRkJnWG14OGN6LVFMUW5Z?oc=5",
+      "published": "2026-12-21T09:34:00+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "8503f569bae77b1c12",
+      "title": "Dubai’s Al Khawaneej gets a green makeover: 7 new parks open, with another coming in 2027 - Gulf Business",
+      "headline": "Dubai’s Al Khawaneej gets a green makeover: 7 new parks open, with another coming in 2027",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMlZXa1UtdkR2UWNnNDRlSXMwUk1uUGg3ZU5mZW05Y3AwTWxUX3dQbGh5S1ZISUY4Q0RxcW43TTE5RmRJOUpjQnVIRFhSLURLQU85bUdYem04d1pJcEMzNHd4Tnc0VXotYWt3NHhORzRFX3NlM3dGQXBrQ2l2N29mSHpHVmdhSnFIb0x2VkVqc1pvTnhvM0dzdWZMcmRybkFmbUd2WkZLNnRrRkZ2VnBuaXBXYjFTdnMyTnRFS2FCSTFtYkwz?oc=5",
+      "published": "2026-12-21T06:09:24+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "1ea10085560942c764",
+      "title": "Startup wrap: Sully opens Dubai office; Mnzil raises $61.4m - Arab News",
+      "headline": "Startup wrap: Sully opens Dubai office; Mnzil raises $61.4m",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcVUtZlBIZU9VczFjTEdoU2E2VW0zSjU3STZpWVJSVDh5N1lRdUtva0RoV3RxUUlZT3pHdGowdlI5SVdRSzlsSE02RktfNUxvZEhzSzJkVHV5RV9HSlB3UnNxSW1PNHhsMFlHbHg3NTFyMEZ1ZXNwLWkzZEU3UnQ3M3ZKaEFuSEdxbmVMbzBMalRBc3A4d3F0QWx3RGgwQQ?oc=5",
+      "published": "2026-12-19T12:06:00+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "83edff887a41842c5b",
+      "title": "Guggenheim Cuts 36 Jobs at New York Museum After Abu Dhabi Opening - La Voce di New York",
+      "headline": "Guggenheim Cuts 36 Jobs at New York Museum After Abu Dhabi Opening",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbHlqTUlZMnA0anFZSXVra2J3MGI4TW52b0xMQWNrQ1pyVjAwMy1BaWxhREtyR01QSEdqQXRWbDFEQ3kwLWxWcTZTcXBkSWJrMWlaQzlMelJQbE1mekRSa0h3ektsRVhkMVFJMWE2U2YxQTl6QjB3cll4cV9fYWRvbDh2U1Fub2g3TUtJNnZwODI1cmRsUXQtS3BScTg4UnhlRXNtTjVmb3JDU0c2MzJoby1LOHBZR3prM1E?oc=5",
+      "published": "2026-12-18T21:21:54+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "c0a8a930d170fc1406",
+      "title": "Guggenheim to Cut New York Staff as Museum Expands in Abu Dhabi - Bloomberg.com",
+      "headline": "Guggenheim to Cut New York Staff as Museum Expands in Abu Dhabi",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaGxYS0pUUUt5a0V5c1pSVDZhQ0hWRVp1ZFl2YzlCaVl0Y1hxVVRYUGRyZC13MFcyYmRrT1BmMlpDbkFBcHZ6OFBzM2ZBOGFmVFBkODgxS21CTjQ2UDBlQWktdHpiMW1yeER5WGVZTXVWMlBlTkNXUFF3c2ppdnMyeDRwNl9hb3hjRXFxay1WcXVoWFFMSU5Xa3VEanNxOVQtZDdDc0NIUGZxRE8wU1lNYWt2b0s?oc=5",
+      "published": "2026-12-18T17:48:58+00:00",
+      "type": "unverified_news_signal"
+    },
     {
       "id": "f6d0665a1c93b888a9",
       "title": "Bitget Secures Full Dubai VARA License, Targets MENA Expansion - Coin Edition",
@@ -68,7 +116,7 @@
       "title": "Bybit Opens Abu Dhabi Office and Doubles Down on UAE Hiring and Licensing - Briefs Finance",
       "headline": "Bybit Opens Abu Dhabi Office and Doubles Down on UAE Hiring and Licensing",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVXo3Wkl1TVFtWXhtU3FQb0xPMERoR2xUYVM4NklKMWlmLTdjQzREQW9FM3MyMUdQZUNJNjVZVXpwWjR4c2llMlZwMnV0OERTanFpWUZfVFFMSXFsMEpLSVVydXIzQ2V2T0VLMldsOC0zM3A1dTQ2Tk41WGU0Z0RQenJqd1d4bGlqaXhVUTR6NnI?oc=5",
-      "published": "2026-12-13T12:30:00+00:00",
+      "published": "2026-12-13T08:00:00+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -88,19 +136,19 @@
       "type": "unverified_news_signal"
     },
     {
+      "id": "86b5204c32520cb362",
+      "title": "UAE ranks third globally for hiring in early 2027 - hrme.economictimes.indiatimes.com",
+      "headline": "UAE ranks third globally for hiring in early 2027",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY3djUGM4NE5pTjd6VWlWb2NLbEREaTB6SU1GVlZLdmNTeUg0Uk9hSW9ubDJwckVTdVVNOTE0QjR4cXJ3Y2dPZ2ZteVBlcUpBTzRwSUF2ZG96ZUR3X0dYQkptSHZkNmhZNDY5dDdJaWtXR3N2M2xiZVl4eWtRblg0UnJ2X1l3WlZSd3J5Q0NYU2ZVTDhVWGxMSUhrR25FZVd0U0tIMHgwVW04QjhkX19INUhUTGxPdUFMaTdndWhZa0FwZ9IBxwFBVV95cUxOeVRVaE4tRS1oLXo2cU9RMnVmbEVVRGw1UWp2cU9lbG1TeDVJUG9kYzBpNnE4TVlMSEsyQ1FSdDVpN1BKcHR6Zml1N3RyVjZkRGY4SW5SOG5KdUZGOGJYemNocDRJQWFPbjRjRmRFOEs3ZUtmZnJQQ2Y4YzV3YUlYNE5rSEZRNUxFNDNJS0F5d3Y3TzVWY1BvZlVFTFNsLVVvb2p2M3hkZ0U3Z2N2WXo0eEEyWDdxYkprN0hzeGVoTS14UklSaUlF?oc=5",
+      "published": "2026-12-12T08:00:00+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
       "id": "fe32ad5fdc97869e6d",
       "title": "No recruitment fees allowed: UAE lists 9 rules for domestic worker agencies - Tuko News",
       "headline": "No recruitment fees allowed: UAE lists 9 rules for domestic worker agencies",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbDQ1RDI5MV9STXU5WC1xX1hXYmQyNHI4S3pFY2h1NlFWOGpZLTVzQkV2MEt5UTNoTTBBWXpncFE5QWZYdWUtSGJ2UmdaUWVkUnBGcWJaN1ZDaTZRSXFjWmdXS1ppdHlmN2VzaEFLT25wZjVFdG1GM1Y2OVRYeWdPc1A4YldhWExtNE1CTW13eFJtUjRqTVlObzltdVc2Sm5iTlFza0ZR?oc=5",
       "published": "2026-12-11T13:14:28+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "86b5204c32520cb362",
-      "title": "UAE ranks third globally for hiring in early 2027 - hrme.economictimes.indiatimes.com",
-      "headline": "UAE ranks third globally for hiring in early 2027",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY3djUGM4NE5pTjd6VWlWb2NLbEREaTB6SU1GVlZLdmNTeUg0Uk9hSW9ubDJwckVTdVVNOTE0QjR4cXJ3Y2dPZ2ZteVBlcUpBTzRwSUF2ZG96ZUR3X0dYQkptSHZkNmhZNDY5dDdJaWtXR3N2M2xiZVl4eWtRblg0UnJ2X1l3WlZSd3J5Q0NYU2ZVTDhVWGxMSUhrR25FZVd0U0tIMHgwVW04QjhkX19INUhUTGxPdUFMaTdndWhZa0FwZ9IBxwFBVV95cUxOeVRVaE4tRS1oLXo2cU9RMnVmbEVVRGw1UWp2cU9lbG1TeDVJUG9kYzBpNnE4TVlMSEsyQ1FSdDVpN1BKcHR6Zml1N3RyVjZkRGY4SW5SOG5KdUZGOGJYemNocDRJQWFPbjRjRmRFOEs3ZUtmZnJQQ2Y4YzV3YUlYNE5rSEZRNUxFNDNJS0F5d3Y3TzVWY1BvZlVFTFNsLVVvb2p2M3hkZ0U3Z2N2WXo0eEEyWDdxYkprN0hzeGVoTS14UklSaUlF?oc=5",
-      "published": "2026-12-11T12:00:00+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -317,14 +365,6 @@
       "headline": "GEMS Education to recruit more than 100 Emiratis over the next three years",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMF9JNkhOZ3VyR0tadmpqanIxWk8xTTdXU0VNN1pTVnBPck5CUVlBd3NfWkNySFlZQlBPcXVURzg4b1JzYTZTYS1IV0s5NncxNFB1VW4xMjRDN3dJWUtTZ29ZWHZiODRfWWdqMDJwa2VOWXhPaXJiMjN1WmxXZFptUDlxVlZVQ1lqRzJ1aXNpeF9kWnNtR3Bzb2tOOTRNMXNPbkYteW5mV29vQQ?oc=5",
       "published": "2026-12-01T11:14:30+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "2851c15f582ce80062",
-      "title": "Emiratisation Recruitment Agency in Dubai: How to Hire Emiratis Without the Last-Minute Rush - oneworldnews.com",
-      "headline": "Emiratisation Recruitment Agency in Dubai: How to Hire Emiratis Without the Last-Minute Rush",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOamx6eTJTU0tuc1pRTFZZUWtjQzFFaTV2T1ZVRjdickJWZjhDUVd2SjVycW1QWU5ZODRrSEhESmwwTU9KZDdxY3J0dnctWUhHRUhxTjJDN0dfMkhxNnJaZTAzTkZKTVV4T1ZqMlc4dGFZX1Bzbm9kVndUc2RwQjIzYkxJemRfUXRZZHZlWGVERVVOYmlw?oc=5",
-      "published": "2026-11-30T09:06:24+00:00",
       "type": "unverified_news_signal"
     }
   ],
