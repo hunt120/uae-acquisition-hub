@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T12:57:30.082945+00:00",
+  "updated_at": "2026-12-22T12:41:28.670795+00:00",
   "feed_successes": 21,
   "daily_target": 40,
   "method": "Gemini headline-only extraction, exact company-name evidence check; all leads unverified",
@@ -28,6 +28,14 @@
       "title": "Dubai’s Al Khawaneej gets a green makeover: 7 new parks open, with another coming in 2027 - Gulf Business",
       "headline": "Dubai’s Al Khawaneej gets a green makeover: 7 new parks open, with another coming in 2027",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMlZXa1UtdkR2UWNnNDRlSXMwUk1uUGg3ZU5mZW05Y3AwTWxUX3dQbGh5S1ZISUY4Q0RxcW43TTE5RmRJOUpjQnVIRFhSLURLQU85bUdYem04d1pJcEMzNHd4Tnc0VXotYWt3NHhORzRFX3NlM3dGQXBrQ2l2N29mSHpHVmdhSnFIb0x2VkVqc1pvTnhvM0dzdWZMcmRybkFmbUd2WkZLNnRrRkZ2VnBuaXBXYjFTdnMyTnRFS2FCSTFtYkwz?oc=5",
+      "published": "2026-12-21T06:09:24+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "20bedb30cdcd8772ec",
+      "title": "Dubai’s Al Khawaneej gets a green makeover: 7 new parks open, with another coming in 2027 - Gulf Business",
+      "headline": "Dubai’s Al Khawaneej gets a green makeover: 7 new parks open, with another coming in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS09LUFRCUk1KdmdUMDhMQVZlX1pHRm5qY21ORlRhUUs5ellwYThyWFdCOFpuclhvVjcwa1hMNHpWVDZIOEs3WEROYUhlczVGU2NESVJBeVFqS3pDQlJjT2U2V1o2OUdMZkFSOFVMZ3NJWldFN2lhYjdDYWlaby10M3VpSXNyTDlqMnNDNHQ0S1pRd1N5VmhjbzRrOGtVOHJ5VWVTN2NoV2Y3SUlHRXBVaFJiUUpoNzhhYXpRUTZod2E?oc=5",
       "published": "2026-12-21T06:09:24+00:00",
       "type": "unverified_news_signal"
     },
@@ -120,19 +128,19 @@
       "type": "unverified_news_signal"
     },
     {
+      "id": "dfa1e7e390b45f2577",
+      "title": "32 exciting new restaurants opening in Dubai in 2027 - Time Out Dubai",
+      "headline": "32 exciting new restaurants opening in Dubai in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSjBDcFQwUUZHVXlBSkh2SDhiRTByb285V1RGNUxVTjNtZnA2dVVfYk96Z1Vsa0xJU0czSmRsX2NXYWZqZDRiU0FwWlhvejQ0RXFvanBabm9ZV1pwUzJKUWt2b0NGNEl5UGxTdmRDb2ZldVVMZFZodklBM3RmWF9nR2NR?oc=5",
+      "published": "2026-12-13T08:00:00+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
       "id": "71c938d0aeae0be391",
       "title": "Hiring a maid in the UAE through an agency? Rules employers should follow - Khaleej Times",
       "headline": "Hiring a maid in the UAE through an agency? Rules employers should follow",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTkhKbnJxVXJsc1M3NEEzazJmOXBqbXFpLVl0VGV4bGUwczY3RE82VzJfak4weFRWZk5DaGZwWEYzWHRmTUJzeEF4SURUcXZaUGtQaVdEQzhOMlM0UzFUbXNZamtpQkV3bHJZMTEydXJXUjNycXJVRU05czJlWDloUi03M0hFV3JsWk44ekpsZ0jSAZgBQVVfeXFMTXZOYXhSdXJ4SExjYmhuZ1Bmczk2RFFiSzVIVHJaaW9GNVprUnVpZm9taURud3RJcEhYeHpMaDZBUlROQWw1U1B2TndXd3JIbEFqdzJZVjRWTE4xd3dhRmZ2a2RxbzVnRy00V1lhSzBhVjhjMGdMS0txVEVGdUNBR2p4MzdqU3JHTnd3UGR1WGs2NXVUdHdvQnc?oc=5",
       "published": "2026-12-13T04:38:42+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "dfa1e7e390b45f2577",
-      "title": "30 exciting new restaurants opening in Dubai in 2027 - Time Out Dubai",
-      "headline": "30 exciting new restaurants opening in Dubai in 2027",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSjBDcFQwUUZHVXlBSkh2SDhiRTByb285V1RGNUxVTjNtZnA2dVVfYk96Z1Vsa0xJU0czSmRsX2NXYWZqZDRiU0FwWlhvejQ0RXFvanBabm9ZV1pwUzJKUWt2b0NGNEl5UGxTdmRDb2ZldVVMZFZodklBM3RmWF9nR2NR?oc=5",
-      "published": "2026-12-12T20:05:27+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -157,6 +165,14 @@
       "headline": "Just a table and chair on first day: Four employees recall Aster's early years in Dubai",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNG5TSzR2SEtUSS1KTmFQNVhyUmQ0TEJJM0dNSFFaTl9VZUZ3dmlpbUp4aUVLQUtpeDFfMk10eEFXYmNlOFVpRWVQcXRaV2hHTmxKRUpGMjZXYTVDWTNHZmlfZ2lXS1FRMWVyLVVUN2ZibFdBcGkxWDNwbEg4TEJCN0JUemJ2WVpvd1FXU1pqUnZlUG9rbzJYWm5lWjBnV29fVVBrbVVSY21EZndiazBWNnRMY3hkLW9mQ3fSAcIBQVVfeXFMTktXTzVpVlQtRmpGME1FdnUzd2pKT2s0SV9WQ3lyVGxNM25zSXlUQ0JLb0RoRmZVVGFNR01IY2JBX0Q1M3BNTVZxaWRBVWNvNWc0c2JqMlNjVW5uV3JNRFh1Rm5zUWxaQ1FiaXEtTWN0T3dOVkZtN2FZd1o0a3hVOVFmQm5CMEd1Y2trdUtTY3FSOU8xSXJ5V1dqeml5ZUpUQmlkQzY2Z3dJTk9mQWlZY0xUNVFuc2ZOZERJZDFtY1p3WUE?oc=5",
       "published": "2026-12-11T08:45:23+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "dc87463957b30ee51f",
+      "title": "PAGCOR staff may get jobs at Wynn UAE - Daily Tribune",
+      "headline": "PAGCOR staff may get jobs at Wynn UAE",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13bWMxbjhYTlNGUVhrZ0ZjaVc0MDRTRjQxdnUxUHFHRXlBbWtEQ09Wc0FycWkzekViUHk0N0htdTYtSnlBeGQwUVc3UEhWRERKdHltSWVYa1J5dkNEanByWmExdC00Ymx1LUdod3h3eFQxZUoxYkdYYkhGUQ?oc=5",
+      "published": "2026-12-11T08:00:00+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -358,32 +374,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00YVM1a3M2aXB6d3BUbDR1SWlTYUVCSzJPTVZORUxQbVRnVFRRWmF2eURESEVCVEVRQ2szaTlaM3JPWjdEVmVjUFl5T3ZmYXdUbUdaMlNNb0M3NWZaQUl2cTliTWFsUQ?oc=5",
       "published": "2026-12-03T08:00:00+00:00",
       "type": "unverified_news_signal"
-    },
-    {
-      "id": "091c77944064ba3107",
-      "title": "GEMS Education to recruit more than 100 Emiratis over the next three years - Fast Company Middle East",
-      "headline": "GEMS Education to recruit more than 100 Emiratis over the next three years",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMF9JNkhOZ3VyR0tadmpqanIxWk8xTTdXU0VNN1pTVnBPck5CUVlBd3NfWkNySFlZQlBPcXVURzg4b1JzYTZTYS1IV0s5NncxNFB1VW4xMjRDN3dJWUtTZ29ZWHZiODRfWWdqMDJwa2VOWXhPaXJiMjN1WmxXZFptUDlxVlZVQ1lqRzJ1aXNpeF9kWnNtR3Bzb2tOOTRNMXNPbkYteW5mV29vQQ?oc=5",
-      "published": "2026-12-01T11:14:30+00:00",
-      "type": "unverified_news_signal"
     }
   ],
-  "prospects": [
-    {
-      "id": "c26598b369563708",
-      "name": "GEMS Education",
-      "emirate": "UAE — emirate unverified",
-      "score": 65,
-      "confidence": "AI-screened headline; employer and UAE payroll relevance require verification",
-      "extraction_method": "gemini",
-      "event": "hiring",
-      "evidence": [
-        {
-          "title": "GEMS Education to recruit more than 100 Emiratis over the next three years - Fast Company Middle East",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMF9JNkhOZ3VyR0tadmpqanIxWk8xTTdXU0VNN1pTVnBPck5CUVlBd3NfWkNySFlZQlBPcXVURzg4b1JzYTZTYS1IV0s5NncxNFB1VW4xMjRDN3dJWUtTZ29ZWHZiODRfWWdqMDJwa2VOWXhPaXJiMjN1WmxXZFptUDlxVlZVQ1lqRzJ1aXNpeF9kWnNtR3Bzb2tOOTRNMXNPbkYteW5mV29vQQ?oc=5",
-          "published": "2026-12-01T11:14:30+00:00"
-        }
-      ]
-    }
-  ]
+  "prospects": []
 }
