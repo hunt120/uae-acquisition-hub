@@ -1,12 +1,20 @@
 {
-  "updated_at": "2026-12-22T12:41:28.670795+00:00",
+  "updated_at": "2026-12-23T12:17:52.702767+00:00",
   "feed_successes": 21,
   "daily_target": 40,
   "method": "Gemini headline-only extraction, exact company-name evidence check; all leads unverified",
   "ai_status": "ok",
-  "ai_batches": 2,
+  "ai_batches": 3,
   "ai_errors": 0,
   "signals": [
+    {
+      "id": "e0784b4f2ba3ecfe12",
+      "title": "Abu Dhabi expands medical device manufacturing with Shaily facility - Technical Review Middle East",
+      "headline": "Abu Dhabi expands medical device manufacturing with Shaily facility",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYjBzSXZxSTZJVTFmUDNuUWM2N00wNjdhZ003YmlvZ3prV1JtRm1aVnB5eHNoWmczbUxJQ2xCRkh6bDBjZlRWMjZaNzYycXJLX0x0ejA4c1dMX2pPRGQ3Z3BPVmJxcmFLOExYc0lFQmhoYzY1NFoxWmZMTmRtUk80MUJBTjRoVVJfYXczTWhsU1NxcEpsNkpVN284ME9TcUpZc0lnM3FjR1hkbjdBdVg1djlxZnlKRWZld1VZ?oc=5",
+      "published": "2026-12-23T08:59:41+00:00",
+      "type": "unverified_news_signal"
+    },
     {
       "id": "50d20158c0b9e72c69",
       "title": "Moving to the UAE? Now open your account before you get here - Gulf News",
@@ -164,7 +172,7 @@
       "title": "Just a table and chair on first day: Four employees recall Aster's early years in Dubai - Khaleej Times",
       "headline": "Just a table and chair on first day: Four employees recall Aster's early years in Dubai",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNG5TSzR2SEtUSS1KTmFQNVhyUmQ0TEJJM0dNSFFaTl9VZUZ3dmlpbUp4aUVLQUtpeDFfMk10eEFXYmNlOFVpRWVQcXRaV2hHTmxKRUpGMjZXYTVDWTNHZmlfZ2lXS1FRMWVyLVVUN2ZibFdBcGkxWDNwbEg4TEJCN0JUemJ2WVpvd1FXU1pqUnZlUG9rbzJYWm5lWjBnV29fVVBrbVVSY21EZndiazBWNnRMY3hkLW9mQ3fSAcIBQVVfeXFMTktXTzVpVlQtRmpGME1FdnUzd2pKT2s0SV9WQ3lyVGxNM25zSXlUQ0JLb0RoRmZVVGFNR01IY2JBX0Q1M3BNTVZxaWRBVWNvNWc0c2JqMlNjVW5uV3JNRFh1Rm5zUWxaQ1FiaXEtTWN0T3dOVkZtN2FZd1o0a3hVOVFmQm5CMEd1Y2trdUtTY3FSOU8xSXJ5V1dqeml5ZUpUQmlkQzY2Z3dJTk9mQWlZY0xUNVFuc2ZOZERJZDFtY1p3WUE?oc=5",
-      "published": "2026-12-11T08:45:23+00:00",
+      "published": "2026-12-11T08:00:00+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -224,14 +232,6 @@
       "type": "unverified_news_signal"
     },
     {
-      "id": "c8c398203a8b815a69",
-      "title": "ADGT progresses Abu Dhabi expansion - InterGame Online",
-      "headline": "ADGT progresses Abu Dhabi expansion",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTVFrcmtTOVpPcVFVSkUzcnBIaW5UeWlROVpoa1hDQjV0cTBYdUFVamw5bnhpX0piSDk0WnF6UFJBSTFhT0hpS0Vzbl9HeDFGR3pUTlhMOU9JSk1rQnlIdFRpVlpheVVRbnlma1pFUXI5T1BmVXNldXg3UlR2YXNDRHpvb2NvbjlSUGsxSC1VSXdfemY0?oc=5",
-      "published": "2026-12-10T09:06:22+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
       "id": "b59a929fb6bae8e3e2",
       "title": "Planet Careers expands business presence across the GCC from Dubai - Khaleej Times",
       "headline": "Planet Careers expands business presence across the GCC from Dubai",
@@ -240,11 +240,27 @@
       "type": "unverified_news_signal"
     },
     {
+      "id": "c8c398203a8b815a69",
+      "title": "ADGT progresses Abu Dhabi expansion - InterGame Online",
+      "headline": "ADGT progresses Abu Dhabi expansion",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTVFrcmtTOVpPcVFVSkUzcnBIaW5UeWlROVpoa1hDQjV0cTBYdUFVamw5bnhpX0piSDk0WnF6UFJBSTFhT0hpS0Vzbl9HeDFGR3pUTlhMOU9JSk1rQnlIdFRpVlpheVVRbnlma1pFUXI5T1BmVXNldXg3UlR2YXNDRHpvb2NvbjlSUGsxSC1VSXdfemY0?oc=5",
+      "published": "2026-12-10T08:00:00+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
       "id": "5ca2bbf7a4b96e69ba",
       "title": "ADGT Advances UAE-Owned Payments Technology with Abu Dhabi Expansion and Manufacturing Plans - aapnews.aap.com.au",
       "headline": "ADGT Advances UAE-Owned Payments Technology with Abu Dhabi Expansion and Manufacturing Plans",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RUXpWUF9sT0w0cmpFQWtid05nb3pRS3ZXRlMtSGY3Szk1dTEyaWN2c3pNVTdhTm9pc0ZpcE1YNVhKQnZzU1lXbFhqbTg2LTJmSXFSd0ZHQ3NhckVKb2Q4VEpmSVNjVF9MWlNuWQ?oc=5",
       "published": "2026-12-09T20:25:43+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "2c754c63f48ffb1f8b",
+      "title": "Dubai Walk-In Interviews 2026 🇦🇪 | 20+ Companies Hiring Freshers | Free Employment Visa | No Charges - YouTube",
+      "headline": "Dubai Walk-In Interviews 2026 🇦🇪 | 20+ Companies Hiring Freshers | Free Employment Visa | No Charges",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9vY2E0b1JySUh0QXRGaFlMWW54MjAzeDBpZ1VnaDUwSURCY3YtQ3lMU2lVWDMwLTEwZldNMUtFVmpIQQ?oc=5",
+      "published": "2026-12-09T13:14:09+00:00",
       "type": "unverified_news_signal"
     },
     {
