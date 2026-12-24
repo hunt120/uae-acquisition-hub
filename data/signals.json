@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23T12:17:52.702767+00:00",
-  "feed_successes": 21,
+  "updated_at": "2026-12-24T12:26:09.925187+00:00",
+  "feed_successes": 19,
   "daily_target": 40,
   "method": "Gemini headline-only extraction, exact company-name evidence check; all leads unverified",
   "ai_status": "ok",
-  "ai_batches": 3,
+  "ai_batches": 2,
   "ai_errors": 0,
   "signals": [
     {
@@ -13,6 +13,14 @@
       "headline": "Abu Dhabi expands medical device manufacturing with Shaily facility",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYjBzSXZxSTZJVTFmUDNuUWM2N00wNjdhZ003YmlvZ3prV1JtRm1aVnB5eHNoWmczbUxJQ2xCRkh6bDBjZlRWMjZaNzYycXJLX0x0ejA4c1dMX2pPRGQ3Z3BPVmJxcmFLOExYc0lFQmhoYzY1NFoxWmZMTmRtUk80MUJBTjRoVVJfYXczTWhsU1NxcEpsNkpVN284ME9TcUpZc0lnM3FjR1hkbjdBdVg1djlxZnlKRWZld1VZ?oc=5",
       "published": "2026-12-23T08:59:41+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "001a7bf2d01b142be0",
+      "title": "Dubai NYE 2027: Working on December 31? What employees should know - Gulf News",
+      "headline": "Dubai NYE 2027: Working on December 31? What employees should know",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQVFBVGZoNVVudkZ6QVdyV3NjRUduczZPQ1RWcExWXy1MUy1fcndmYm5wd09NZFQ3b21OZ3k2aC14R1ZtcWtuWndPTXVBQVBBSHhtaThEc2xDeHJlZXJtTi1XalBma1V0SVMzbkFRdXNsbXZsbWl4UWpGNlhQekV1QU02bUtUREx1NHpWNHJnUGdnLVhpYjU5bFpGWGJPclFQX1NQZ1ZOZllyMkHSAb4BQVVfeXFMTnhlbm1EalN4NkktX0dtcjdtN25VaEJpcXFTSFdOMnF4RjdLaTZOT3BDaVREcDUwQjU0OEtOeVdRZHd1dmNaRmdLRWpDbE5JRU4wQzNGODZTdVhhOXJZclVWZ2k0MC1NN0JaWkRrd0RVTzhKMDRVQmQxMTZ2cjRrZzF2ZGhGU3gzR1RDXy10UXZOaW5HR1V4eWpLVS1RNE83TUltckRlS2dpRmp2SWloMTNTV0piMzlIVDVYVXlCQQ?oc=5",
+      "published": "2026-12-23T02:00:00+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -108,7 +116,7 @@
       "title": "KSh 42m pay: Dubai's Emirates Airline announces vacancies, lists requirements - Tuko News",
       "headline": "KSh 42m pay: Dubai's Emirates Airline announces vacancies, lists requirements",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUkRVb2xoRjRQRkJ0OGlGb2lJakJKRVhuV0l5TXdQNHE3eWhReWZadGVJQUpxZVRZWW1VZWJQZldFeGZNVkc1UEhkMGN1Mm9abnd1dXN5UThJTHZpR2dfdjR2dlgwenNhSUpLZ2llSll0VDhwdjRyaUpfM3JaWU1TUjhqd3U0V3g0REUtSWdrQV81ejE5eXpzcjgySDFZM1pJMmFnOHVKOVFDZEZYdVdFRVVBcmJ6WmZWUzJjUk4tOWV2NDRodU9TTHB1MjB2QQ?oc=5",
-      "published": "2026-12-15T09:59:00+00:00",
+      "published": "2026-12-15T08:00:00+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -116,7 +124,7 @@
       "title": "Emirates is hiring in Dubai: Salaries, benefits and where to meet recruiters in 2027 - Gulf News",
       "headline": "Emirates is hiring in Dubai: Salaries, benefits and where to meet recruiters in 2027",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVDVwVTJLY2k0c1dvUjRKclZfSEoxZTQxbl9WeGJzMjhfaGttQzdFcWZIcERJSHF1a0l0UG1ITjVHT2M1MjJFdlh1YXZnOGdVT29fQnNGTHBMQ09nRm4xRTQ2aE0yaDN4cUJxR2JleWw1Mzg1TXRLZS1zeGVkM1d2ZnN1UTFiVzg3RDVDeVBkWDBOVjlwZGo3RXAtZ3FzUXN6Z2U2WTMweUdXLXF3RDZBS2dGaGlKSjN2SlFYUnRaLXVYSk9HUG5kWkJLc2RDeDdNdVJvWGZXd9IB6gFBVV95cUxNdnMyZjdCNEV4azl5X0JFNTdsNGFfa2liZ2lzWm0xU090WDFEMVlPVHF2cXMwUzQ4eDdCY21KNURLVm1pdXMwRk5Tb2M2a1RKa3UxZHNncUlrYmJHT1VRZUJUbzlpSGRYX2NDN1NFZ0wyN04za1hvYTN5MTNwNmZZRlZ3TmVOVHlwLXVfREFtYmtWTEJBTXlnZmYxcDF6LVVpYmJmeHM2YkltVEhueHk3TmEzT1Vfa0dBcloxcTBWQTh6cVM3NFE2eFFFcUVZUjJSZ1gxMlkyVGlSRTczQVE5YmJpQUtybkJ0Qnc?oc=5",
-      "published": "2026-12-15T02:00:00+00:00",
+      "published": "2026-12-15T08:00:00+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -373,22 +381,6 @@
       "headline": "UBL Now Hiring a Head of Operational Risk After UAE Disaster",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNVBlWHBIM3FOODY3UVI5RTQ5ajI4a0pMS2xJaEpoZ19oaDkyMWVEZzVKZzJBTmp6NzBCSDJtSElmdWhHYl93bXFQME10Nk0xZzJ3OEdUYXVKUnZyMmxZRGlfcEdTaFBabmZQUDRPNjNuU29Mb2VidVhDSVo0b3lseUQxdHF1NlM3TmtGbWpaTVB3YzNHallrOFpzY0XSAaIBQVVfeXFMT1FBVkNwb1FuZG5uVEdENEpraHZoSlJ5aS1PbXBYcWlLR0lfTXhKSDhzTHdPYU84aHU3Y0tWNFRRWTdtQV9TUEg4MEdjU2N1UWhSNnBUSG40ZzRFSVEzY3ktbEVtekNsWnltTFBLZE1zbTljVlJWSnFyQVdnYjdJWW5Ib0s1emFSWFoyWjlHUmFEcTVJTDJmcHRvTEVWYUQwOEJ3?oc=5",
       "published": "2026-12-04T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "3d7f032ed2fa6258a9",
-      "title": "Nestlé to invest another Dh50 million to expand chocolate production in Dubai - Gulf News",
-      "headline": "Nestlé to invest another Dh50 million to expand chocolate production in Dubai",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc2ZpRnVpd1NuNGlHb0VGQXZwakZwdXBQN29Yd05UT0YtZkRoZTBGOXpSbVFDVDM1N1gtOTNoY1JNNURBMkFna2xudkFQU2NlcWhrdWNFSzhFcE8zSzkxV1pFajVLOVNyeE81TUlRLWVBWXI2dmgtSWZYMGpMWXNoTXZidkFxNkVWZUs4eC1tV29PUUtOd2p3a2o5bzlZbE1tNkZYTkp2SzVxazJySFREa2VtSm5CdXJ6dnVjeW5QWEdGTjdSN2RoUHBlc9IB3gFBVV95cUxNaVNZM1BVUDR5aHlTQmMxOVZtZ1N2TUFRS1dWX1pQVVpMYlZnYUFoQjI3bVJIVVVHTnVrM1ExVjJUa0xmSUduMFBPS0J4SlVBaDMzdUpBYWtIVXRJTS1ZMlNobkhubFltT3dHak5nU2VYZTJSTnFLa0h2Ny1ub1lxQUhIWnBDS2RlT0xRdUpTNElYVXY5OTBRaVVOQURrRHpmVjlibUx3c0hLLWktQ3BaUkJHQ0hOVHdpTFJ1a3RCZDJrS0dQaFNoN01DQ3hGRFl2TWp2NGtZb2U5U2VEd0E?oc=5",
-      "published": "2026-12-03T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "37e7b53ae36519683f",
-      "title": "Byd Uae Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs",
-      "headline": "Byd Uae Number of Employees 2026 | Employee Count & Headcount Data",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00YVM1a3M2aXB6d3BUbDR1SWlTYUVCSzJPTVZORUxQbVRnVFRRWmF2eURESEVCVEVRQ2szaTlaM3JPWjdEVmVjUFl5T3ZmYXdUbUdaMlNNb0M3NWZaQUl2cTliTWFsUQ?oc=5",
-      "published": "2026-12-03T08:00:00+00:00",
       "type": "unverified_news_signal"
     }
   ],
