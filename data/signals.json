@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T12:26:09.925187+00:00",
-  "feed_successes": 19,
+  "updated_at": "2026-12-25T12:11:44.330025+00:00",
+  "feed_successes": 21,
   "daily_target": 40,
   "method": "Gemini headline-only extraction, exact company-name evidence check; all leads unverified",
   "ai_status": "ok",
@@ -137,8 +137,8 @@
     },
     {
       "id": "e81db8183d8631679d",
-      "title": "Bybit Opens Abu Dhabi Office and Doubles Down on UAE Hiring and Licensing - Briefs Finance",
-      "headline": "Bybit Opens Abu Dhabi Office and Doubles Down on UAE Hiring and Licensing",
+      "title": "Bybit Opens Abu Dhabi Office, Boosts UAE Hiring - Briefs Finance",
+      "headline": "Bybit Opens Abu Dhabi Office, Boosts UAE Hiring",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVXo3Wkl1TVFtWXhtU3FQb0xPMERoR2xUYVM4NklKMWlmLTdjQzREQW9FM3MyMUdQZUNJNjVZVXpwWjR4c2llMlZwMnV0OERTanFpWUZfVFFMSXFsMEpLSVVydXIzQ2V2T0VLMldsOC0zM3A1dTQ2Tk41WGU0Z0RQenJqd1d4bGlqaXhVUTR6NnI?oc=5",
       "published": "2026-12-13T08:00:00+00:00",
       "type": "unverified_news_signal"
@@ -365,22 +365,6 @@
       "headline": "Jobs in RAK’s Free Zone: Where to Look and How Hiring Works",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTR05tbWdiSDJnbmhUa1hhM2lLZFowdTBsYkdacjhnTHltbVJrakRYVEJzZlM3eWF2Y3hpMjRVN2dXdHpIMFhVWWVYVW9jVHVF?oc=5",
       "published": "2026-12-06T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "0b12cd7e8d9ada3b93",
-      "title": "The Top 10 Best Recruitment Agencies In Dubai 2026: - Nubia Magazine!",
-      "headline": "The Top 10 Best Recruitment Agencies In Dubai 2026:",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NWXR1Z0Iwb2pic3JHeW9tQUxDRi1EQ1NiYS1oN0h4SmpnNGNkTjhJeGpGcTJ4V1l2VW5qQW5zOUFwUnFaOFhiZVZiblZLMWFRNHdrV1FGaFB6YzBiV1VkY2x2RTdIRFpjTG5iM0lXaVNTUQ?oc=5",
-      "published": "2026-12-04T11:23:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "b02a42d3c60e521374",
-      "title": "UBL Now Hiring a Head of Operational Risk After UAE Disaster - ProPakistani",
-      "headline": "UBL Now Hiring a Head of Operational Risk After UAE Disaster",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNVBlWHBIM3FOODY3UVI5RTQ5ajI4a0pMS2xJaEpoZ19oaDkyMWVEZzVKZzJBTmp6NzBCSDJtSElmdWhHYl93bXFQME10Nk0xZzJ3OEdUYXVKUnZyMmxZRGlfcEdTaFBabmZQUDRPNjNuU29Mb2VidVhDSVo0b3lseUQxdHF1NlM3TmtGbWpaTVB3YzNHallrOFpzY0XSAaIBQVVfeXFMT1FBVkNwb1FuZG5uVEdENEpraHZoSlJ5aS1PbXBYcWlLR0lfTXhKSDhzTHdPYU84aHU3Y0tWNFRRWTdtQV9TUEg4MEdjU2N1UWhSNnBUSG40ZzRFSVEzY3ktbEVtekNsWnltTFBLZE1zbTljVlJWSnFyQVdnYjdJWW5Ib0s1emFSWFoyWjlHUmFEcTVJTDJmcHRvTEVWYUQwOEJ3?oc=5",
-      "published": "2026-12-04T08:00:00+00:00",
       "type": "unverified_news_signal"
     }
   ],
