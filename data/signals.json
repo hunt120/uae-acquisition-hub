@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:14:27.134376+00:00",
+  "updated_at": "2026-12-29T13:30:22.450623+00:00",
   "feed_successes": 21,
   "daily_target": 40,
   "method": "Gemini headline-only extraction, exact company-name evidence check; all leads unverified",
@@ -8,11 +8,35 @@
   "ai_errors": 0,
   "signals": [
     {
+      "id": "2c809707cc3ab770e5",
+      "title": "Western Overseas Wins IDP IELTS Premium Business Partner Recognition, Hosts Canada-Australia PR Seminars and Dubai Job Opening Week in December 2026 - Loktej English",
+      "headline": "Western Overseas Wins IDP IELTS Premium Business Partner Recognition, Hosts Canada-Australia PR Seminars and Dubai Job Opening Week in December 2026",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNaXBrc25DOElUcF9EN2VCWllvd0xfQlp5cDdHVlA2Q0ZpVGgzZ2x2YWpySkJpZDRVTUdZM3lPU3NFZUlzcHIwQ3lYRFRnZl90NnR5UlZwOXQtZDZldi1YM2JVMWhMRFFOZ0FJWHlRX3V4Y05NSWxvdkVMdVJkQ21seFZSWU5rV1h2YnhUeVVTNVQ4ZV9DT1ZpNW9iV0lZaWdSZ1VEVTBSYTVLRERidUdVRElGTnZ3M19zZkc4M1NMMHJmNWI1NDNLR290WjBnM0lzNHlnWUs4SlhaOTdia3JyY3RrZEhTcFNYeXhHNHhYSFFFTWtpWmRDRFA2QURlNjloNlViaUo4UzhFdWF5NHZzXzlhZXBPamtv?oc=5",
+      "published": "2026-12-29T06:30:31+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "2ed52ac242311daedc",
+      "title": "UAE Business: RAMRE opens new window on Dubai property - Gulf Daily News (Bahrain)",
+      "headline": "UAE Business: RAMRE opens new window on Dubai property",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQWkxcW1xY1d1Q1FxZE5SUFB6SzUyb0tBSlNtZzROMDVfbWI1M1B0NXRyeUIzdmtfOUNmSE03RWJwd0w2NkJraDk2RDFJRzhhcG93My1odEJSR0JHblR2WnpwbnNNYzk1OVp1TC1vSDB0QUc1RGxsQ1lQTm1rNHhHSGdYdkxaMTdXTFE?oc=5",
+      "published": "2026-12-28T07:10:31+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
       "id": "28fc5eb7565fb88737",
       "title": "UAE Business: RAMRE opens new window on Dubai property - Gulf Daily News (Bahrain)",
       "headline": "UAE Business: RAMRE opens new window on Dubai property",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4dFZZZXdTSzZSbjVaRVAteExacXN6WXZ1VXJaUVQzNzYwcW9KU1pTWWdFWTlVZ3A5ZF9PaHVkbV9BcEtBaEZ1dDVaVUhCVTFHV29z?oc=5",
       "published": "2026-12-28T07:05:14+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "b4ba949947b0ae83f6",
+      "title": "UAE firms shouldn't be paying staff based on nationality, recruiters stress - The National",
+      "headline": "UAE firms shouldn't be paying staff based on nationality, recruiters stress",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2hXVF9HdVRsbkN1U1MyMlNMSkpxZG1wUHlHYzVna2xFQXNMQjdRTG9xeUtmdzROMC1Yb3FjdnJHZEdFZ2tMTWNTOV9Tdkp3REZQem5EMVNLY1htRzRFS0RGUHVScFEzVjRoZ0dRcFFSUjRkcU5QTUtYOGFDYzNpdUxTUXlNcjRUR3M1ckZwX0JEN09jNlVFVExydW1qQWlWSkRIYmJlaW41R3BjSW9USGY2czNhbkVScXZqNzNMUjNJY1kxZG5YY1Y1aFQ?oc=5",
+      "published": "2026-12-25T16:51:25+00:00",
       "type": "unverified_news_signal"
     },
     {
@@ -293,46 +317,6 @@
       "headline": "Vertiv opens second Ras Al Khaimah plant, expects 120% more regional busbar capacity",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XbGdhXzhiVXZoR1JncDI1VVJDWGNlQkJJd1Y1elQwdnNrVlZXZlc4cXhWQnNuNGE5bEg1UUJqTU1XdFk0NXlLbnZpY1ozNEhZRzhqMU4xYnB4UWRYMWRTVXctMGY5SUlOdGVfeUMwaE5IbUZYVURvV3NkYThuYUE?oc=5",
       "published": "2026-12-08T21:37:06+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "c8555ca15f9d4c27de",
-      "title": "Looking for a job? UAE ranked third globally for hiring in Q1 2027 - Khaleej Times",
-      "headline": "Looking for a job? UAE ranked third globally for hiring in Q1 2027",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ3MyQXpsbDBFUF90b2RKbkl6Yy1uX3VVM0R6eGxRV3VIUXFzcTFsN3hUckNsdE5kbWhvT1g2Y1kzQmc1Q3dFX29aMTNtVWNneDBuX282eVI5UjNQeVMwcEtyUkZQVkZzVTdtcTFOc3B5bzNhY0VLdlNxNGplUDZCNlpKQ01hRkNzaEhGLXcxTHpkanowb1A4YXA5NXlwbm1HMjFsaWV30gGuAUFVX3lxTFA2bzFZNTVRaWRiX1dfMFlPeXVCaFJCeDhWbnM0VHp5YVczU2xsTjF3TEpIandXM0ROSGszYk9oa190U0ZmWC03R25HaTJrNmt3Sng2YjA0ZVI2a2VJZlJHQlRnQTgxSjItR25fTkZzMFoyOXlQUF9ZaW01OFNnZE9TZTY2eXZoQ2lFN1p3VmtlcUswZnVWQWIzYWxmWTA3OVY4VmxvaTBwbzRreUs1Zw?oc=5",
-      "published": "2026-12-08T07:17:25+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "57f22e23b81405606a",
-      "title": "Looking for a job? UAE ranked third globally for hiring in Q1 2027 - Khaleej Times",
-      "headline": "Looking for a job? UAE ranked third globally for hiring in Q1 2027",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNm8xWTU1UWlkYl9XXzBZT3l1QmhSQng4Vm5zNFR6eWFXM1NsbE4xd0xKSGp3VzNETkhrM2JPaGtfdFNGZlgtN0duR2kyazZrd0p4NmIwNGVSNmtlSWZSR0JUZ0E4MUoyLUduX05GczBaMjl5UFBfWWltNThTZ2RPU2U2Nnl2aENpRTdad1ZrZXFLMGZ1VkFiM2FsZlkwNzlWOFZsb2kwcG80a3lLNWfSAa4BQVVfeXFMUDZvMVk1NVFpZGJfV18wWU95dUJoUkJ4OFZuczRUenlhVzNTbGxOMXdMSkhqd1czRE5IazNiT2hrX3RTRmZYLTdHbkdpMms2a3dKeDZiMDRlUjZrZUlmUkdCVGdBODFKMi1Hbl9ORnMwWjI5eVBQX1lpbTU4U2dkT1NlNjZ5dmhDaUU3WndWa2VxSzBmdVZBYjNhbGZZMDc5VjhWbG9pMHBvNGt5SzVn?oc=5",
-      "published": "2026-12-08T07:17:25+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "99d01832ede076d9cb",
-      "title": "Dubai-Based VECTOR7 Challenges Traditional Recruitment with Evidence-Based Hiring Technology - TechBullion",
-      "headline": "Dubai-Based VECTOR7 Challenges Traditional Recruitment with Evidence-Based Hiring Technology",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWmRaN3VneDE1ZEFFOUE5ZVRtekhFc19wNm8tM0hjTTJDTEhsdVppQ2sxeFpNWXZjNi1MQmcxdTdFa0JFLWNWY18yUDVnbFhPaDd2dmQxWjR2QXhZTm9BcVF0ZGdkRENWMlF0SWxIY05uOWJnOW9Fc2pLeTZJamxxVGNJM1FiZFpfQWxwbWVodDFUUWVrcHdaSUJvR0JqbEFZVERabWo2UGtXVzU4YUxMZTZHMGpoc3d1?oc=5",
-      "published": "2026-12-08T06:18:41+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "831c5c33a25fbbbe49",
-      "title": "Apollo Go expands Dubai driverless rides to JLT, Dubai Hills and Al Barsha - Gulf Business",
-      "headline": "Apollo Go expands Dubai driverless rides to JLT, Dubai Hills and Al Barsha",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYjFYT01JVHZhbTd3emFmZzhWWTZndXJoMUVzNXdJUjVqY3liVkRiS1pyTHM1WnBJZjR5dXFZdnp4QjF1b0hCcE1VTHB4RzhOVDZub1hyZmpVNFd0My1aSkhSX3NnZDYybkViQnROSHNIdmx1aGxrQjcxd25vYU5SZmppRkFOS2tEWGpldy1jQl9jajBXLXY4ZXQyeVlHQXJGMGRpa3ZCQW1Kb2Rrcmxva2JCTDEyc29G?oc=5",
-      "published": "2026-12-08T04:43:08+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "9cc89cbf340ad71cdc",
-      "title": "UAE business growth hits 32-month high as Dubai expansion slows - Arabian Business",
-      "headline": "UAE business growth hits 32-month high as Dubai expansion slows",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaWJLS2JKMGk4Y2k0SXQycDBYNEpHTmhhNi0tSkZZUzRhd0phendOODA2SkVzclF2bWt6LTkyNnJhc3FnS2lMMWhPYjVqZGRKMFRITHBxR054NV8zUFkyd2F0Zm9seFVlZE4zaE5kdmZUUjcyaXQ2QjA2UElNMmQ3aHN6WkMwNVJkbUs0V1VfOUlwM05CcENmN1VQa012Qm1NSGwtdU9WTQ?oc=5",
-      "published": "2026-12-07T19:34:16+00:00",
       "type": "unverified_news_signal"
     }
   ],
