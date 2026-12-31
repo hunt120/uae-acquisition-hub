@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:49:40.384618+00:00",
+  "updated_at": "2026-12-31T13:04:39.977690+00:00",
   "feed_successes": 21,
   "daily_target": 40,
   "method": "Gemini headline-only extraction, exact company-name evidence check; all leads unverified",
@@ -7,6 +7,30 @@
   "ai_batches": 2,
   "ai_errors": 0,
   "signals": [
+    {
+      "id": "5b6f960cf10f6dc603",
+      "title": "Want a new job in 2027? 10 New Year's practices UAE recruiters recommend - Khaleej Times",
+      "headline": "Want a new job in 2027? 10 New Year's practices UAE recruiters recommend",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByNjZJMUZoSWlWN2VBaDdyV2lNNEs3d29PMUw0dkc3OE5MQ0xrOVNzQkpfel9JbVJPRzZpaEt1MWVaNmQteGpmMW00akpjanBfV1ZVSS1Kd3NMOTI5cXdmR1pRQktOSUx3bVB1aG9lMTNrekoz0gF8QVVfeXFMT1BTTnRqMHptZS1SRXk4Nm9QTHBRTDNDaDR0U0xvaEpSbU5SNmp2RzJ5UU54U3pidm9odTFFSzlTVS14Z1d6U1poMWhjTkExTEVfY1JVeGdTaXlnZDh4c1lSc1E2LXlkbHVqYVc3ZjhEWk9GUGtMNXJVSzNRTQ?oc=5",
+      "published": "2026-12-31T06:42:21+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "8abeab7f8991ee2150",
+      "title": "Western Overseas Wins IDP IELTS Premium Business Partner Recognition, Hosts Canada-Australia PR Seminars and Dubai Job Opening Week in December 2026 - The Blunt Times",
+      "headline": "Western Overseas Wins IDP IELTS Premium Business Partner Recognition, Hosts Canada-Australia PR Seminars and Dubai Job Opening Week in December 2026",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbG9xYVJ2V2xRU0tTUFZkLWI5S3YweEFvVWpEZ3ZVRVE3SHM3aGhsNXVhNUQxMGJzbUZYR19mWW8wTjk0dFkzbWNsUkVTaXItME5OVF9jQk5LV3RfTlR5VkRNR0VSUjZ5WDlGYjhOVFRvSlVGUVZtc2hOYXM3QkJicHVfXzBDRllqbVRJM3FqYkk1WFY2MF9ITkZiY1RqNXlOSVJnU1ZTejUtYWZraE1fWmI0Q3ZnaDJtM0c1djVlZWlrZjBCNVg5OFZGbkd1V1BNUk93SzI5eUs4a0Vwd003QmdIdWpQbmNCcDM4eEROYjF0N1oxbFFyOFV4UEJGcTVublk0MXRUcnlEcDA?oc=5",
+      "published": "2026-12-31T06:10:26+00:00",
+      "type": "unverified_news_signal"
+    },
+    {
+      "id": "9ea6aa70ff50345fe8",
+      "title": "The illegal recruiter who lured overseas Filipino workers (OFWs) to the Russian military has transferred to another country, the Department of Migrant Workers (DMW) said. \n\nPrincess Nicole Cruz is a Dubai-based recruiter who has five outsta",
+      "headline": "The illegal recruiter who lured overseas Filipino workers (OFWs) to the Russian military has transferred to another country, the Department of Migrant Workers (DMW) said. \n\nPrincess Nicole Cruz is a Dubai-based recruiter who has five outsta",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQT1BRc2xLb05maTJ5ekpkeVBWdXR2Zkdid2NFRXZtdHpmZjRMZ2FZUE1HdWZOZ2VHMHZUU3QzQVc3b3hyNEQxQXQzZnhxNEdhMzM5dVZvWXN0UlNOT21NRmw5X3JwWTN2d2tLSmhKZnM1eVVjWGVaNHhYdXJLODEyckNQSV9YcjhBLVIzRmxZb2F6MkVaSy11bFNZTE5ObjFUa3ZvMGwtYXgtekoxRU1lQ1VRMXF6M3owdkJZUFVLWGZzY1ZoNkNCTXRYNUZJR3FFdU1MYlZRY2Q?oc=5",
+      "published": "2026-12-30T15:30:01+00:00",
+      "type": "unverified_news_signal"
+    },
     {
       "id": "2c809707cc3ab770e5",
       "title": "Western Overseas Wins IDP IELTS Premium Business Partner Recognition, Hosts Canada-Australia PR Seminars and Dubai Job Opening Week in December 2026 - Loktej English",
@@ -253,54 +277,6 @@
       "headline": "Bybit Opens Abu Dhabi Office Alongside Dubai Hub",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdVBqZ1JtREppQmZMeVgwTVZhLXZEVG1URFdpSkVPQUgySjBnWmtkYVdRbmFiTUZsTFJXTzg1WFl1N2diRDVhOEdoU2RocHk3eWE0VlpjNE01MjdlSlVDQXJLbERnaEkyT0RsSVNtMlF5UUxhQkw5QkVmajNZb2xlSnRCV09yV0JCdURFYkZ4VnlYeV9rRHV5TFA5aGh6TWtMdm5kUTVwZENFdUR6emgw?oc=5",
       "published": "2026-12-10T14:47:23+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "78decbaa3bf842fe8c",
-      "title": "Union Coop unveils AED 100m expansion of Dubai’s Etihad Mall - Construction Week Online",
-      "headline": "Union Coop unveils AED 100m expansion of Dubai’s Etihad Mall",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaDQtMVRPd1h3cHFkcm5HZk8zbmlsN1JsUkNtYTFrM3lETVlvT21KS1FHOXloUEdtLTI0SkJGclJnWjBOcHFkWmxqV08yWjg2ZVUyejVzcWttWjJHQW1BZXR3VU9ZdTRsSzhXajF2QVJBSUw4OFVqZ0o4c1RicHZMQmJ5S0tyYTFZZlhoX1NwNlJhcWUwNktSdkQxTVlBaVQwYzUwWXFB?oc=5",
-      "published": "2026-12-10T12:56:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "305b5f7e64803a8546",
-      "title": "Meta launches personal AI agent Muse in the UAE, partners with Careem, noon and other local brands - Gulf Business",
-      "headline": "Meta launches personal AI agent Muse in the UAE, partners with Careem, noon and other local brands",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTGRnSE01b2Y0dUFhVG9LTlZWLVA4SHpSdTJGbk0yaWFWVFZOZmFsYVFWSXk1RndPbEIyY3dXd1loVWxTd0JhY29YakUtYnJTRlNfS1M0MWV1WUt0NXo1R0psV1ZWTjRtQ0dzbW5vT2FQV280V1lHdWtoZ1ZGNVlWSXhqZFBRcUpnNVBnU1NVOVo3VEhBelFrNUtYb05aWUVGWkhiOW9vSVBVa2RUT01Zcm51YzMtQWpRRUczMjFuZXIycjlxWjg1cnhKc3ZQd3Jn?oc=5",
-      "published": "2026-12-10T09:08:41+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "b59a929fb6bae8e3e2",
-      "title": "Planet Careers expands business presence across the GCC from Dubai - Khaleej Times",
-      "headline": "Planet Careers expands business presence across the GCC from Dubai",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZEZxODdrTmxOMlp5MENxZllteTc2WU9VYncxN2pMaEdGRkl3RUw2cFlWNF8zbV8wYUw2NDFGUHdXTTUxLV9CRkJ2cElGWHU2ajg2UWJTdU1tNjVRYzFDWVZDVmZ1TVBYWWYyQWFqNGZlZGdiSTdCVkFlTkFZNnNvT09xUGlHNEpvN3QzX0FtZ3RhRDlLclA2VFg1Vm45ODVmcmNMTWxqbnMtd9IBsgFBVV95cUxOS0hUSDlxYTB3bkE0bGJPVkYxZllpYWtFbU9ZWEV6SjlXRTNrSEF2LWVmVUsydVBQT180TzlsRDVkeVhMcTRMSHpFdUd2bUd2ejdwQUk4QUhpbmJfTkZOR3d6c2JBOFZjZGxuMENMRXV1S3J5QW53TnQ4MWtQcTNObVlfZFR1YTlSaVl0eDhabmRSRW54RlJIMEFNR1NKWUxpOGxiMi0yV1UwellCYzgxMFRR?oc=5",
-      "published": "2026-12-10T08:26:08+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "c8c398203a8b815a69",
-      "title": "ADGT progresses Abu Dhabi expansion - InterGame Online",
-      "headline": "ADGT progresses Abu Dhabi expansion",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTVFrcmtTOVpPcVFVSkUzcnBIaW5UeWlROVpoa1hDQjV0cTBYdUFVamw5bnhpX0piSDk0WnF6UFJBSTFhT0hpS0Vzbl9HeDFGR3pUTlhMOU9JSk1rQnlIdFRpVlpheVVRbnlma1pFUXI5T1BmVXNldXg3UlR2YXNDRHpvb2NvbjlSUGsxSC1VSXdfemY0?oc=5",
-      "published": "2026-12-10T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "5ca2bbf7a4b96e69ba",
-      "title": "ADGT Advances UAE-Owned Payments Technology with Abu Dhabi Expansion and Manufacturing Plans - aapnews.aap.com.au",
-      "headline": "ADGT Advances UAE-Owned Payments Technology with Abu Dhabi Expansion and Manufacturing Plans",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RUXpWUF9sT0w0cmpFQWtid05nb3pRS3ZXRlMtSGY3Szk1dTEyaWN2c3pNVTdhTm9pc0ZpcE1YNVhKQnZzU1lXbFhqbTg2LTJmSXFSd0ZHQ3NhckVKb2Q4VEpmSVNjVF9MWlNuWQ?oc=5",
-      "published": "2026-12-09T20:25:43+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "2c754c63f48ffb1f8b",
-      "title": "Dubai Walk-In Interviews 2026 🇦🇪 | 20+ Companies Hiring Freshers | Free Employment Visa | No Charges - YouTube",
-      "headline": "Dubai Walk-In Interviews 2026 🇦🇪 | 20+ Companies Hiring Freshers | Free Employment Visa | No Charges",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9vY2E0b1JySUh0QXRGaFlMWW54MjAzeDBpZ1VnaDUwSURCY3YtQ3lMU2lVWDMwLTEwZldNMUtFVmpIQQ?oc=5",
-      "published": "2026-12-09T13:14:09+00:00",
       "type": "unverified_news_signal"
     }
   ],
