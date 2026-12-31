@@ -242,6 +242,63 @@ class Gemini:
         raise RuntimeError(f'Gemini catalog model attempts failed. Last error: {last_error}') from None
 
 
+class CompatibleProvider:
+    """Optional OpenAI-compatible backup. Explicit model required; no paid use by default."""
+    def __init__(self, provider, endpoint, key, model):
+        self.provider, self.endpoint, self.key, self.model = provider, endpoint, key, model
+
+    def generate(self, body):
+        messages = [
+            {'role': 'system', 'content': body['system_instruction']['parts'][0]['text']},
+            {'role': 'user', 'content': body['contents'][0]['parts'][0]['text']},
+        ]
+        payload = {'model': self.model, 'messages': messages,
+                   'response_format': {'type': 'json_object'}, 'max_tokens': 4096}
+        req = urllib.request.Request(self.endpoint, data=json.dumps(payload).encode(),
+            headers={'Authorization': 'Bearer ' + self.key, 'Content-Type': 'application/json'})
+        try:
+            with urllib.request.urlopen(req, timeout=45) as response:
+                choice = json.load(response)['choices'][0]
+            if choice.get('finish_reason') != 'stop':
+                raise ValueError('incomplete generation')
+            return {'candidates': [{'finishReason': 'STOP', 'content': {
+                'parts': [{'text': choice['message']['content']}]}}]}
+        except urllib.error.HTTPError as exc:
+            raise RuntimeError(f'{self.provider} HTTP {exc.code}') from None
+        except (OSError, ValueError, KeyError, IndexError, TypeError):
+            raise RuntimeError(f'{self.provider} request or response failed') from None
+
+
+def provider_clients():
+    # Credentials are optional; never send them to a user-configured URL.
+    try:
+        yield 'gemini', Gemini()
+    except RuntimeError as exc:
+        print(f'Gemini unavailable: {exc}', flush=True)
+    for name, endpoint in (
+        ('groq', 'https://api.groq.com/openai/v1/chat/completions'),
+        ('openrouter', 'https://openrouter.ai/api/v1/chat/completions'),
+        ('openai', 'https://api.openai.com/v1/chat/completions'),
+    ):
+        key = os.environ.get(name.upper() + '_API_KEY', '').strip()
+        model = os.environ.get(name.upper() + '_MODEL', '').strip()
+        if not key or not model:
+            continue
+        if os.environ.get('ALLOW_PAID_AI') != '1':
+            if name == 'openai' or (name == 'openrouter' and not model.endswith(':free')):
+                continue
+        yield name, CompatibleProvider(name, endpoint, key, model)
+
+
+def rule_records(items):
+    # Only known employers with an explicit qualifying headline action.
+    for i, item in enumerate(items):
+        for name in KNOWN_EMPLOYERS:
+            for event in ('hiring', 'expansion'):
+                if valid_company(name, headline_text(item), event):
+                    yield {'index': i, 'name': name, 'event': event, 'confidence': 'medium'}
+
+
 def gemini_batch(client, items):
     # Return indices into the provided batch; no invented article references.
     compact=[{'index':i,'headline':headline_text(x)} for i,x in enumerate(items)]
@@ -290,15 +347,28 @@ def ai_extract(signals):
     grouped = {}
     eligible = [item for item in signals if ACTION_STRONG.search(headline_text(item))]
     eligible = eligible[:MAX_AI_ITEMS]
-    client = Gemini()
+    clients = iter(provider_clients())
+    active = None
     batches = 0
+    fallback_batches = 0
     for pos in range(0, len(eligible), BATCH_SIZE):
         chunk = eligible[pos:pos + BATCH_SIZE]
-        try:
-            records = gemini_batch(client, chunk)
-        except RuntimeError as exc:
-            raise RuntimeError(f'AI batch {batches + 1} failed: {exc}') from None
-        batches += 1
+        while True:
+            if active is None:
+                active = next(clients, None)
+            if active is None:
+                method = 'rules'
+                records = list(rule_records(chunk))
+                fallback_batches += 1
+                break
+            method, client = active
+            try:
+                records = gemini_batch(client, chunk)
+                batches += 1
+                break
+            except RuntimeError as exc:
+                print(f'{method} unavailable: {exc}', flush=True)
+                active = None
         for rec in records:
             item = chunk[rec['index']]
             name = ' '.join(rec['name'].split())
@@ -312,13 +382,13 @@ def ai_extract(signals):
             if key not in grouped:
                 grouped[key]={'id':hashlib.sha256(key.encode()).hexdigest()[:16],
                   'name':name,'emirate':emirate,'score':points,
-                  'confidence':'AI-screened headline; employer and UAE payroll relevance require verification',
-                  'extraction_method':'gemini','event':rec['event'],'evidence':[evidence]}
+                  'confidence':('Rule-based unverified headline' if method == 'rules' else 'AI-screened headline; employer and UAE payroll relevance require verification'),
+                  'extraction_method':method,'event':rec['event'],'evidence':[evidence]}
             else:
                 old=grouped[key]
                 if all(e['url']!=item['url'] for e in old['evidence']) and len(old['evidence'])<5:old['evidence'].append(evidence)
                 old['score']=max(old['score'],points)
-    return sorted(grouped.values(),key=lambda p:(-p['score'],p['name'].lower()))[:150], batches
+    return sorted(grouped.values(),key=lambda p:(-p['score'],p['name'].lower()))[:150], batches, fallback_batches
 
 def main():
     now=datetime.now(timezone.utc)
@@ -353,13 +423,21 @@ def main():
     if successes==0:raise SystemExit('No feeds accessible; existing data left unchanged')
     signals=sorted(found.values(),key=lambda x:x['published'],reverse=True)[:250]
     try:
-        prospects, ai_batches = ai_extract(signals)
+        prospects, ai_batches, fallback_batches = ai_extract(signals)
     except RuntimeError as exc:
         raise SystemExit(f'Employer discovery failed: {exc}. Existing signals left unchanged.') from None
+    if fallback_batches:
+        # Preserve previously published prospects when AI screening is degraded.
+        by_id = {p['id']: p for p in prospects}
+        for p in previous.get('prospects', []):
+            if isinstance(p, dict) and p.get('id'):
+                by_id.setdefault(p['id'], p)
+        prospects = sorted(by_id.values(), key=lambda p: (-p.get('score', 0), p.get('name', '')))[:150]
     payload={'updated_at':now.isoformat(),'feed_successes':successes,'daily_target':TARGET,
-        'method':'Gemini headline-only extraction, exact company-name evidence check; all leads unverified',
-        'ai_status':'ok' if ai_batches else 'no_eligible_signals',
-        'ai_batches':ai_batches,'ai_errors':0,
+        'method':'Multi-provider headline screening with conservative rule fallback; all leads unverified',
+        'ai_status':('partial' if ai_batches else 'unavailable') if fallback_batches else ('ok' if ai_batches else 'no_eligible_signals'),
+        'fallback_batches':fallback_batches,
+        'ai_batches':ai_batches,'ai_errors':fallback_batches,
         'signals':signals,'prospects':prospects}
     OUT.parent.mkdir(parents=True,exist_ok=True)
     # Publish only after every AI batch has finished and the whole JSON is on disk.
