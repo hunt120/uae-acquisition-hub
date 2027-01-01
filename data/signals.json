@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:04:39.977690+00:00",
+  "updated_at": "2027-01-01T13:38:44.629293+00:00",
   "feed_successes": 21,
   "daily_target": 40,
   "method": "Gemini headline-only extraction, exact company-name evidence check; all leads unverified",
@@ -221,62 +221,6 @@
       "headline": "UAE ranks third globally for hiring in early 2027",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY3djUGM4NE5pTjd6VWlWb2NLbEREaTB6SU1GVlZLdmNTeUg0Uk9hSW9ubDJwckVTdVVNOTE0QjR4cXJ3Y2dPZ2ZteVBlcUpBTzRwSUF2ZG96ZUR3X0dYQkptSHZkNmhZNDY5dDdJaWtXR3N2M2xiZVl4eWtRblg0UnJ2X1l3WlZSd3J5Q0NYU2ZVTDhVWGxMSUhrR25FZVd0U0tIMHgwVW04QjhkX19INUhUTGxPdUFMaTdndWhZa0FwZ9IBxwFBVV95cUxOeVRVaE4tRS1oLXo2cU9RMnVmbEVVRGw1UWp2cU9lbG1TeDVJUG9kYzBpNnE4TVlMSEsyQ1FSdDVpN1BKcHR6Zml1N3RyVjZkRGY4SW5SOG5KdUZGOGJYemNocDRJQWFPbjRjRmRFOEs3ZUtmZnJQQ2Y4YzV3YUlYNE5rSEZRNUxFNDNJS0F5d3Y3TzVWY1BvZlVFTFNsLVVvb2p2M3hkZ0U3Z2N2WXo0eEEyWDdxYkprN0hzeGVoTS14UklSaUlF?oc=5",
       "published": "2026-12-12T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "fe32ad5fdc97869e6d",
-      "title": "No recruitment fees allowed: UAE lists 9 rules for domestic worker agencies - Tuko News",
-      "headline": "No recruitment fees allowed: UAE lists 9 rules for domestic worker agencies",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbDQ1RDI5MV9STXU5WC1xX1hXYmQyNHI4S3pFY2h1NlFWOGpZLTVzQkV2MEt5UTNoTTBBWXpncFE5QWZYdWUtSGJ2UmdaUWVkUnBGcWJaN1ZDaTZRSXFjWmdXS1ppdHlmN2VzaEFLT25wZjVFdG1GM1Y2OVRYeWdPc1A4YldhWExtNE1CTW13eFJtUjRqTVlObzltdVc2Sm5iTlFza0ZR?oc=5",
-      "published": "2026-12-11T13:14:28+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "35dce8ddba9ccd91f7",
-      "title": "Just a table and chair on first day: Four employees recall Aster's early years in Dubai - Khaleej Times",
-      "headline": "Just a table and chair on first day: Four employees recall Aster's early years in Dubai",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNG5TSzR2SEtUSS1KTmFQNVhyUmQ0TEJJM0dNSFFaTl9VZUZ3dmlpbUp4aUVLQUtpeDFfMk10eEFXYmNlOFVpRWVQcXRaV2hHTmxKRUpGMjZXYTVDWTNHZmlfZ2lXS1FRMWVyLVVUN2ZibFdBcGkxWDNwbEg4TEJCN0JUemJ2WVpvd1FXU1pqUnZlUG9rbzJYWm5lWjBnV29fVVBrbVVSY21EZndiazBWNnRMY3hkLW9mQ3fSAcIBQVVfeXFMTktXTzVpVlQtRmpGME1FdnUzd2pKT2s0SV9WQ3lyVGxNM25zSXlUQ0JLb0RoRmZVVGFNR01IY2JBX0Q1M3BNTVZxaWRBVWNvNWc0c2JqMlNjVW5uV3JNRFh1Rm5zUWxaQ1FiaXEtTWN0T3dOVkZtN2FZd1o0a3hVOVFmQm5CMEd1Y2trdUtTY3FSOU8xSXJ5V1dqeml5ZUpUQmlkQzY2Z3dJTk9mQWlZY0xUNVFuc2ZOZERJZDFtY1p3WUE?oc=5",
-      "published": "2026-12-11T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "dc87463957b30ee51f",
-      "title": "PAGCOR staff may get jobs at Wynn UAE - Daily Tribune",
-      "headline": "PAGCOR staff may get jobs at Wynn UAE",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13bWMxbjhYTlNGUVhrZ0ZjaVc0MDRTRjQxdnUxUHFHRXlBbWtEQ09Wc0FycWkzekViUHk0N0htdTYtSnlBeGQwUVc3UEhWRERKdHltSWVYa1J5dkNEanByWmExdC00Ymx1LUdod3h3eFQxZUoxYkdYYkhGUQ?oc=5",
-      "published": "2026-12-11T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "cf0c1b59044befea0e",
-      "title": "Aster DM Healthcare launches advanced robotic neuro-rehabilitation centre in Dubai - Gulf Business",
-      "headline": "Aster DM Healthcare launches advanced robotic neuro-rehabilitation centre in Dubai",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORlozTnBoNUVGM0kxYVhYYmduSGpSTG5FbFRhWGV6YlRTbkI5S3dIUlBIMW1yWXNWaldFWTlBVk1vN3FOWFlKLW1jLS1wa2hiTTU2LUZmTDlvUV9tekJvNXR0TkZkbmZYdHVFb1l6UUdkb3BVeWk2S0s0THN4ZUVBVEE2Z1FvcDFaLXNnVjlPOF90WTJjcm9HZXBHajRQbW1wY2RwQWtpZU9lNE8zdlkxTU9BRVFJZnBkaTFkajY3UjNyenZHQUtj?oc=5",
-      "published": "2026-12-11T08:00:00+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "f118f1dbc0ce70e766",
-      "title": "Kusum Pharmaceuticals invests AED 55 MILLION in Jafza to expand UAE pharmaceutical manufacturing - EU Reporter",
-      "headline": "Kusum Pharmaceuticals invests AED 55 MILLION in Jafza to expand UAE pharmaceutical manufacturing",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQ1UyWFBYdjNRNEJYcUpVSU5TZVdpU210cDg0c2IxdURUWEFwWllHbnpVcHhoTFFkNjUwVlZJbENocjNNS3did1VMMXVsc1RfZjhMamZDYXREVm9mVGl2amVHTEdYc25pdkYyekdtX09pVDQ0c0dnMlpXR2Y1NV9jSlF2c18taGJvejdldGg2MmRDRWFfd2pjVVlZdG0wMnROTm1iTDBaT0diZzRZVzJfb3dicmRxNHFHUldGbUpiem9ZeXNTbi0ydjIxNFZyOE9EYkg0aHNGU2dURDlIcnNpRWR4YVM?oc=5",
-      "published": "2026-12-11T07:40:29+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "c0df86370459c3bf3d",
-      "title": "Bybit Eyes Further Middle East Growth With Abu Dhabi Expansion - Finance Magnates",
-      "headline": "Bybit Eyes Further Middle East Growth With Abu Dhabi Expansion",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdGhVV1FacTJQUW5kRTBLRy0zc1VDTlBHNFhscG9wWXVVXzNYMDVPZjRaWHg4bUk5UG9QT2hZamhqQmN1bkN6M3dBRjc0OXdCelJlMEdvR1hEQVhKdGVwQ3A0QngtZjAwNm12c2NXOS10N2trdlNZS2JhMXNsejVnQmhLSUoyVHFuM205UFluZGd4Tzd4N1pEVFdZMGpCREFxWWt1dHlRN2RUdHNldGo5YTQwTVE?oc=5",
-      "published": "2026-12-11T07:31:39+00:00",
-      "type": "unverified_news_signal"
-    },
-    {
-      "id": "a73087c6a2237031ef",
-      "title": "Bybit Opens Abu Dhabi Office Alongside Dubai Hub - TradingView",
-      "headline": "Bybit Opens Abu Dhabi Office Alongside Dubai Hub",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdVBqZ1JtREppQmZMeVgwTVZhLXZEVG1URFdpSkVPQUgySjBnWmtkYVdRbmFiTUZsTFJXTzg1WFl1N2diRDVhOEdoU2RocHk3eWE0VlpjNE01MjdlSlVDQXJLbERnaEkyT0RsSVNtMlF5UUxhQkw5QkVmajNZb2xlSnRCV09yV0JCdURFYkZ4VnlYeV9rRHV5TFA5aGh6TWtMdm5kUTVwZENFdUR6emgw?oc=5",
-      "published": "2026-12-10T14:47:23+00:00",
       "type": "unverified_news_signal"
     }
   ],
